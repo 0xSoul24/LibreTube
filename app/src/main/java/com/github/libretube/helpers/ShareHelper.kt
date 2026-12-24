@@ -16,12 +16,11 @@ import com.github.libretube.obj.ShareData
 import com.github.libretube.ui.dialogs.ShareDialog
 import com.github.libretube.ui.dialogs.ShareDialog.Companion.YOUTUBE_FRONTEND_URL
 import kotlinx.coroutines.Dispatchers
-import kotlinx.coroutines.runBlocking
 import kotlinx.coroutines.withContext
 import java.io.File
 
 object ShareHelper {
-    fun shareLink(
+    suspend fun shareLink(
         fragmentManager: FragmentManager,
         context: Context,
         id: String,
@@ -51,7 +50,7 @@ object ShareHelper {
         )
     }
 
-    fun shareLink(context: Context, url: String, title: String?, previewImageUrl: String?) {
+    suspend fun shareLink(context: Context, url: String, title: String?, previewImageUrl: String?) {
         val shareIntent = Intent.createChooser(
             Intent().apply {
                 action = Intent.ACTION_SEND
@@ -60,7 +59,7 @@ object ShareHelper {
                 putExtra(Intent.EXTRA_TITLE, title)
 
                 previewImageUrl?.let {
-                    val uri = runBlocking { generatePreviewUri(context, it) }
+                    val uri = generatePreviewUri(context, it)
                     clipData = ClipData.newRawUri(null, uri)
                     data = uri
                     addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)

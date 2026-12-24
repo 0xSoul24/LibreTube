@@ -14,7 +14,6 @@ import com.github.libretube.ui.dialogs.ShareDialog
 import com.google.protobuf.ByteString
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.delay
-import kotlinx.coroutines.runBlocking
 import kotlinx.coroutines.withContext
 import misc.Common.FormatId
 import okhttp3.MediaType.Companion.toMediaType
@@ -162,6 +161,8 @@ class SabrClient private constructor(
     private var poTokenGenerator = PoTokenGenerator()
     /** Po (Proof of Origin) Token. */
     private var poToken: ByteString? = null
+    /** Whether the server requested a new [poToken] for the next request. */
+    private var shouldRefreshPoToken = false
 
     private var fatalError: SabrError? = null
     private val dispatcher = Dispatchers.IO.limitedParallelism(1)
@@ -288,7 +289,7 @@ class SabrClient private constructor(
      * Returns the segment specified in [playbackRequest].
      * Segments are usually of a length between 2 and 10 seconds.
      */
-    fun getNextSegment(playbackRequest: PlaybackRequest): Segment? {
+    suspend fun getNextSegment(playbackRequest: PlaybackRequest): Segment? {
         if (fatalError != null) {
             throw Exception("SABR error: ${fatalError!!.type}")
         }
@@ -307,26 +308,24 @@ class SabrClient private constructor(
         // synchronize buffered segments with the actually buffered segments from the player
         initializedFormats[itag]?.bufferedSegments?.keys?.retainAll(playbackRequest.bufferedSegments.toSet())
 
-        return runBlocking {
-            // ensure that the data is only ever accessed by a single thread
-            withContext(dispatcher) {
-                var format = initializedFormats[itag]
-                if (format == null || !format.hasSegment(playbackRequest.segment)) {
-                    // remove segments that where downloaded, but never requested by the player
-                    // (e.g. due to seeking), to avoid keeping them around forever and thus leaking memory
-                    format?.downloadedSegments?.clear()
+        // ensure that the data is only ever accessed by a single thread
+        return withContext(dispatcher) {
+            var format = initializedFormats[itag]
+            if (format == null || !format.hasSegment(playbackRequest.segment)) {
+                // remove segments that where downloaded, but never requested by the player
+                // (e.g. due to seeking), to avoid keeping them around forever and thus leaking memory
+                format?.downloadedSegments?.clear()
 
-                    // fetch new data
-                    media(playbackRequest)
+                // fetch new data
+                media(playbackRequest)
 
-                    // clear previous formats to prevent advertising stale data to the server/buffering them
-                    // we only dio this after requesting new data, to avoid accidentally clearing to the currently selected format,
-                    // e.g. killing the current buffer
-                    initializedFormats.keys.retainAll { audioFormat?.stream?.itag == it || videoFormat?.stream?.itag == it }
-                }
-                format = format ?: initializedFormats[itag]
-                return@withContext format?.getSegment(playbackRequest.segment)
+                // clear previous formats to prevent advertising stale data to the server/buffering them
+                // we only dio this after requesting new data, to avoid accidentally clearing to the currently selected format,
+                // e.g. killing the current buffer
+                initializedFormats.keys.retainAll { audioFormat?.stream?.itag == it || videoFormat?.stream?.itag == it }
             }
+            format = format ?: initializedFormats[itag]
+            format?.getSegment(playbackRequest.segment)
         }
     }
 
@@ -346,6 +345,13 @@ class SabrClient private constructor(
             processPart(part)
         }
         assert(parser.data().isEmpty()) { "Parser has left-over data" }
+
+        // Must not happen while processing the parts: generating the token suspends, which would allow
+        // an other request to modify the partial segments in the meantime.
+        if (shouldRefreshPoToken) {
+            shouldRefreshPoToken = false
+            poToken = generatePoToken()
+        }
     }
 
     /**
@@ -608,7 +614,7 @@ class SabrClient private constructor(
                     2 -> {
                         Log.i(TAG, "processPart: [StreamProtectionStatus] Attestation pending.")
                         // try to regenerate the poToken for the next request
-                        poToken = generatePoToken()
+                        shouldRefreshPoToken = true
                     }
                     // we assume that we got an attestation pending warning before and already tried to regenerate the token,
                     // but it's not accepted, so we bail
@@ -635,8 +641,8 @@ class SabrClient private constructor(
      *
      * NOTE: This should use the same client used for the requests made for the server
      */
-    fun generatePoToken() : ByteString? {
-        val poTokenResult = poTokenGenerator.getWebClientPoToken(videoId) ?: return null
+    private suspend fun generatePoToken(): ByteString? {
+        val poTokenResult = poTokenGenerator.generateWebClientPoToken(videoId) ?: return null
         return ByteString.copyFrom(poTokenResult.streamingDataPoToken!!.toByteArray())
     }
 

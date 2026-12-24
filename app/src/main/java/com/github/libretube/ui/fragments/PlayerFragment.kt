@@ -723,17 +723,19 @@ class PlayerFragment : Fragment(R.layout.fragment_player), CustomPlayerCallback 
         // share button
         binding.relPlayerShare.setOnClickListener {
             if (!this::streams.isInitialized) return@setOnClickListener
-            ShareHelper.shareLink(
-                childFragmentManager,
-                requireContext(),
-                videoId,
-                ShareObjectType.VIDEO,
-                ShareData(
-                    title = streams.title,
-                    previewImageUrl = streams.thumbnailUrl,
-                    currentPosition = playerController.currentPosition / 1000
+            viewLifecycleOwner.lifecycleScope.launch {
+                ShareHelper.shareLink(
+                    childFragmentManager,
+                    requireContext(),
+                    videoId,
+                    ShareObjectType.VIDEO,
+                    ShareData(
+                        title = streams.title,
+                        previewImageUrl = streams.thumbnailUrl,
+                        currentPosition = playerController.currentPosition / 1000
+                    )
                 )
-            )
+            }
         }
 
         binding.relPlayerBackground.setOnClickListener {

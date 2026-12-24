@@ -78,12 +78,17 @@ class ShareDialog : DialogFragment() {
             .setTitle(getString(R.string.share))
             .setView(binding.root)
             .setPositiveButton(R.string.share) { _, _ ->
-                ShareHelper.shareLink(
-                    requireContext(),
-                    generateLinkText(binding),
-                    shareData.title,
-                    shareData.previewImageUrl
-                )
+                val activity = requireActivity()
+                val link = generateLinkText(binding)
+                // the dialog is dismissed immediately, hence its own scope can't be used here
+                activity.lifecycleScope.launch {
+                    ShareHelper.shareLink(
+                        activity,
+                        link,
+                        shareData.title,
+                        shareData.previewImageUrl
+                    )
+                }
             }
             .setNegativeButton(R.string.cancel, null)
             .show()

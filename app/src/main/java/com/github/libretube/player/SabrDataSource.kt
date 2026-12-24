@@ -11,6 +11,7 @@ import androidx.media3.datasource.DataSpec
 import com.github.libretube.player.parser.CompositeBuffer
 import com.github.libretube.player.parser.PlaybackRequest
 import com.github.libretube.player.parser.SabrClient
+import kotlinx.coroutines.runBlocking
 import java.io.IOException
 
 @UnstableApi
@@ -31,7 +32,8 @@ class SabrDataSource(
         transferInitializing(dataSpec)
         transferStarted(dataSpec)
         val segment = try {
-            sabrClient.getNextSegment(playbackRequest!!)!!
+            // called by ExoPlayer on its loader thread, which expects this method to be blocking
+            runBlocking { sabrClient.getNextSegment(playbackRequest!!) }!!
         } catch (e: Exception) {
             Log.e(
                 SabrClient::class.java.name,

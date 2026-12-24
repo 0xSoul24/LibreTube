@@ -6,18 +6,22 @@ import android.util.Log
 import android.webkit.CookieManager
 import com.github.libretube.BuildConfig
 import com.github.libretube.LibreTubeApp
+import kotlinx.coroutines.NonCancellable
 import kotlinx.coroutines.runBlocking
+import kotlinx.coroutines.sync.Mutex
+import kotlinx.coroutines.sync.withLock
+import kotlinx.coroutines.withContext
 import org.schabi.newpipe.extractor.NewPipe
 import org.schabi.newpipe.extractor.services.youtube.InnertubeClientRequestInfo
 import org.schabi.newpipe.extractor.services.youtube.PoTokenProvider
 import org.schabi.newpipe.extractor.services.youtube.PoTokenResult
 import org.schabi.newpipe.extractor.services.youtube.YoutubeParsingHelper
+import kotlin.coroutines.cancellation.CancellationException
 
 class PoTokenGenerator : PoTokenProvider {
     private val TAG = PoTokenGenerator::class.simpleName
     private val supportsWebView by lazy { runCatching { CookieManager.getInstance() }.isSuccess }
 
-    private object WebPoTokenGenLock
     private var webPoTokenVisitorData: String? = null
     private var webPoTokenGenerator: PoTokenWebView? = null
 
@@ -25,23 +29,30 @@ class PoTokenGenerator : PoTokenProvider {
 
     fun getCachedWebClientPoToken(): PoTokenResult? = poToken
 
-    override fun getWebClientPoToken(videoId: String): PoTokenResult? {
+    /**
+     * Blocking variant of [generateWebClientPoToken], as required by the NewPipe Extractor.
+     */
+    override fun getWebClientPoToken(videoId: String): PoTokenResult? = runBlocking {
+        generateWebClientPoToken(videoId)
+    }
+
+    suspend fun generateWebClientPoToken(videoId: String): PoTokenResult? {
         if (!supportsWebView) {
             return null
         }
 
-        return getWebClientPoToken(videoId, false)
+        return generateWebClientPoToken(videoId, false)
             .also { poToken = it }
     }
 
     /**
      * @param forceRecreate whether to force the recreation of [webPoTokenGenerator], to be used in
      * case the current [webPoTokenGenerator] threw an error last time
-     * [PoTokenGenerator.getWebClientPoToken] was called
+     * [PoTokenGenerator.generateWebClientPoToken] was called
      */
-    private fun getWebClientPoToken(videoId: String, forceRecreate: Boolean): PoTokenResult {
+    private suspend fun generateWebClientPoToken(videoId: String, forceRecreate: Boolean): PoTokenResult {
         val [poTokenGenerator, visitorData, hasBeenRecreated] =
-            synchronized(WebPoTokenGenLock) {
+            webPoTokenGenMutex.withLock {
                 val shouldRecreate = webPoTokenGenerator == null || forceRecreate || webPoTokenGenerator!!.isExpired()
 
                 if (shouldRecreate) {
@@ -59,7 +70,8 @@ class PoTokenGenerator : PoTokenProvider {
                         false
                     )
 
-                    runBlocking {
+                    // a half-created generator could neither be used nor closed
+                    withContext(NonCancellable) {
                         // close the current webPoTokenGenerator on the main thread
                         webPoTokenGenerator?.let { Handler(Looper.getMainLooper()).post { it.close() } }
 
@@ -69,7 +81,7 @@ class PoTokenGenerator : PoTokenProvider {
                     }
                 }
 
-                return@synchronized Triple(
+                return@withLock Triple(
                     webPoTokenGenerator!!,
                     webPoTokenVisitorData!!,
                     shouldRecreate
@@ -77,12 +89,12 @@ class PoTokenGenerator : PoTokenProvider {
             }
 
         val poToken = try {
-            // Not using synchronized here, since poTokenGenerator would be able to generate
+            // Not using the mutex here, since poTokenGenerator would be able to generate
             // multiple poTokens in parallel if needed. The only important thing is for exactly one
             // visitorData/streaming poToken to be generated before anything else.
-            runBlocking {
-                poTokenGenerator.generatePoToken(videoId)
-            }
+            poTokenGenerator.generatePoToken(videoId)
+        } catch (e: CancellationException) {
+            throw e
         } catch (throwable: Throwable) {
             if (hasBeenRecreated) {
                 // the poTokenGenerator has just been recreated (and possibly this is already the
@@ -93,7 +105,7 @@ class PoTokenGenerator : PoTokenProvider {
                 // this might happen for example if NewPipe goes in the background and the WebView
                 // content is lost
                 Log.e(TAG, "Failed to obtain poToken, retrying", throwable)
-                return getWebClientPoToken(videoId = videoId, forceRecreate = true)
+                return generateWebClientPoToken(videoId = videoId, forceRecreate = true)
             }
         }
 
@@ -105,6 +117,10 @@ class PoTokenGenerator : PoTokenProvider {
         }
 
         return PoTokenResult(visitorData, poToken, poToken)
+    }
+
+    private companion object {
+        val webPoTokenGenMutex = Mutex()
     }
 }
 
