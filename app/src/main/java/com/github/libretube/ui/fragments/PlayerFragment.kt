@@ -392,6 +392,7 @@ class PlayerFragment : Fragment(R.layout.fragment_player), CustomPlayerCallback 
                                 setAction(Intent.ACTION_SEND)
                                 setType("image/png")
                                 putExtra(Intent.EXTRA_STREAM, uri)
+                                addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)
                             }, null))
                         }
                         show()
