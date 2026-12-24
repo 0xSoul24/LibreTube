@@ -80,6 +80,7 @@ import kotlin.io.path.createFile
 import kotlin.io.path.deleteIfExists
 import kotlin.io.path.div
 import kotlin.io.path.fileSize
+import kotlin.time.Duration.Companion.milliseconds
 
 /**
  * Download service with custom implementation of downloading using [HttpURLConnection].
@@ -306,7 +307,7 @@ class DownloadService : LifecycleService() {
                     DownloadProgressResult.Failed -> {
                         if (numberOfTries < MAX_SEGMENT_RETRIES) {
                             // try to download segment again after a short delay
-                            delay(200)
+                            delay(200.milliseconds)
                             numberOfTries++
                         } else {
                             setPauseNotification(notificationBuilder, item, false)

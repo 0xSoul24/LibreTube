@@ -22,6 +22,7 @@ import com.github.libretube.ui.dialogs.ShareDialog.Companion.YOUTUBE_FRONTEND_UR
 import kotlinx.coroutines.delay
 import org.schabi.newpipe.extractor.channel.ChannelInfo
 import java.util.concurrent.atomic.AtomicInteger
+import kotlin.time.Duration.Companion.milliseconds
 
 interface UserDataRepository {
     var requiresLogin: Boolean
@@ -86,7 +87,7 @@ interface UserDataRepository {
             val count = channelExtractionCount.get()
             if (count >= CHANNEL_BATCH_SIZE) {
                 // add a delay after each BATCH_SIZE amount of fully-fetched channels
-                delay(CHANNEL_BATCH_DELAY.random())
+                delay(CHANNEL_BATCH_DELAY.random().milliseconds)
                 channelExtractionCount.set(0)
             }
 

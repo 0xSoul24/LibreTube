@@ -13,6 +13,7 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.SharingStarted
+import kotlinx.coroutines.flow.WhileSubscribed
 import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.flow
 import kotlinx.coroutines.flow.flowOn
@@ -21,6 +22,7 @@ import kotlinx.coroutines.flow.merge
 import kotlinx.coroutines.flow.runningFold
 import kotlinx.coroutines.flow.stateIn
 import kotlin.collections.map
+import kotlin.time.Duration
 
 class SearchViewModel : ViewModel() {
     data class Result(
@@ -29,7 +31,7 @@ class SearchViewModel : ViewModel() {
     )
 
     private val searchQuery = MutableStateFlow<String?>(null)
-    private val sharingStarted = SharingStarted.WhileSubscribed(replayExpirationMillis = 0L)
+    private val sharingStarted = SharingStarted.WhileSubscribed(replayExpiration = Duration.ZERO)
 
     private val isSearchSuggestionEnabled = flow {
         emit(PreferenceHelper.getBoolean(PreferenceKeys.SEARCH_SUGGESTIONS, true))

@@ -27,6 +27,7 @@ import kotlinx.coroutines.awaitAll
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
+import kotlin.time.Duration.Companion.seconds
 
 class HomeViewModel : ViewModel() {
     private val hideWatched
@@ -76,7 +77,7 @@ class HomeViewModel : ViewModel() {
             }
 
             withContext(Dispatchers.IO) {
-                delay(UNUSUAL_LOAD_TIME_MS)
+                delay(UNUSUAL_LOAD_TIME)
                 if (result.isActive) {
                     onUnusualLoadTime.invoke()
                 }
@@ -159,7 +160,7 @@ class HomeViewModel : ViewModel() {
     }
 
     companion object {
-        private const val UNUSUAL_LOAD_TIME_MS = 10000L
+        private val UNUSUAL_LOAD_TIME = 10.seconds
         private const val FEATURED = "featured"
         private const val WATCHING = "watching"
         private const val TRENDING = "trending"
