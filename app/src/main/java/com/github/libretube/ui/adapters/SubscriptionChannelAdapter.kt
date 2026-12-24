@@ -50,7 +50,7 @@ class SubscriptionChannelAdapter :
                     put(IntentData.channelId, subscription.url.toID())
                     put(IntentData.channelName, subscription.name)
                     put(IntentData.isSubscribed, true)
-                    put(IntentData.channelName, subscription.avatar)
+                    put(IntentData.channelAvatar, subscription.avatar)
                 }
                 val activity = ContextHelper.unwrapActivity<BaseActivity>(root.context)
                 channelOptionsSheet.show(activity.supportFragmentManager)
