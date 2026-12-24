@@ -11,7 +11,7 @@ import com.github.libretube.helpers.ContextHelper
 import com.github.libretube.ui.base.BaseActivity
 import com.google.android.material.snackbar.Snackbar
 import java.util.Timer
-import kotlin.concurrent.scheduleAtFixedRate
+import kotlin.concurrent.fixedRateTimer
 import kotlin.math.pow
 
 object SleepTimer {
@@ -42,8 +42,7 @@ object SleepTimer {
 
         timeLeftMillis = delayInMinutes * DateUtils.MINUTE_IN_MILLIS
 
-        timer = Timer()
-        val _ = timer?.scheduleAtFixedRate(TIMER_DELAY, TIMER_DELAY) {
+        timer = fixedRateTimer(initialDelay = TIMER_DELAY, period = TIMER_DELAY) {
             onTimerTick(context)
         }
     }

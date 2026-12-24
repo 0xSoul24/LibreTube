@@ -1,12 +1,12 @@
 package com.github.libretube.player
 
 import android.os.Looper
+import androidx.media3.common.AdPlaybackState
 import androidx.media3.common.C
 import androidx.media3.common.MediaItem
 import androidx.media3.common.MediaItem.LocalConfiguration
 import androidx.media3.common.MediaLibraryInfo
 import androidx.media3.common.Timeline
-import androidx.media3.common.util.Assertions
 import androidx.media3.common.util.UnstableApi
 import androidx.media3.common.util.Util
 import androidx.media3.datasource.TransferListener
@@ -25,6 +25,7 @@ import androidx.media3.exoplayer.upstream.DefaultLoadErrorHandlingPolicy
 import androidx.media3.exoplayer.upstream.LoadErrorHandlingPolicy
 import com.github.libretube.player.manifest.SabrManifest
 import com.github.libretube.player.parser.SabrClient
+import com.google.common.base.Preconditions
 
 /** A Sabr [MediaSource].  */
 @UnstableApi
@@ -52,8 +53,7 @@ class SabrMediaSource(
 
         override fun setCmcdConfigurationFactory(cmcdConfigurationFactory: CmcdConfiguration.Factory): Factory =
             this.apply {
-                this.cmcdConfigurationFactory =
-                    Assertions.checkNotNull<CmcdConfiguration.Factory?>(cmcdConfigurationFactory)
+                this.cmcdConfigurationFactory = cmcdConfigurationFactory
             }
 
         override fun setDrmSessionManagerProvider(
@@ -71,7 +71,7 @@ class SabrMediaSource(
          * @throws NullPointerException if [MediaItem.localConfiguration] is `null`.
          */
         override fun createMediaSource(mediaItem: MediaItem): SabrMediaSource {
-            Assertions.checkNotNull<LocalConfiguration>(mediaItem.localConfiguration)
+            Preconditions.checkNotNull<LocalConfiguration>(mediaItem.localConfiguration)
             val cmcdConfiguration = cmcdConfigurationFactory?.createCmcdConfiguration(mediaItem)
             val sabrClient = SabrClient(manifest)
 
@@ -102,7 +102,7 @@ class SabrMediaSource(
     override fun canUpdateMediaItem(mediaItem: MediaItem): Boolean {
         val existingMediaItem = getMediaItem()
         val existingConfiguration =
-            Assertions.checkNotNull<LocalConfiguration>(existingMediaItem.localConfiguration)
+            Preconditions.checkNotNull<LocalConfiguration>(existingMediaItem.localConfiguration)
         val newConfiguration = mediaItem.localConfiguration
         return newConfiguration != null && newConfiguration.uri == existingConfiguration.uri
                 && newConfiguration.streamKeys == existingConfiguration.streamKeys
@@ -190,14 +190,16 @@ class SabrMediaSource(
         override fun getPeriodCount(): Int = 1
 
         override fun getPeriod(periodIndex: Int, period: Period, setIds: Boolean): Period {
-            Assertions.checkIndex(periodIndex, 0, periodCount)
+            Preconditions.checkElementIndex(periodIndex, periodCount)
             val uid: Any? = if (setIds) (0 + periodIndex) else null
             return period.set(
                 null,
                 uid,
                 0,
                 Util.msToUs(manifest.durationMs),
-                Util.msToUs(0) - offsetInFirstPeriodUs
+                Util.msToUs(0) - offsetInFirstPeriodUs,
+                AdPlaybackState.NONE,
+                false
             )
         }
 
@@ -208,7 +210,7 @@ class SabrMediaSource(
             window: Window,
             defaultPositionProjectionUs: Long,
         ): Window {
-            Assertions.checkIndex(windowIndex, 0, 1)
+            Preconditions.checkElementIndex(windowIndex, windowCount)
             val windowDefaultStartPositionUs = getAdjustedWindowDefaultStartPositionUs()
             return window.set(
                 Window.SINGLE_WINDOW_UID,
@@ -235,7 +237,7 @@ class SabrMediaSource(
             this.windowDefaultStartPositionUs
 
         override fun getUidOfPeriod(periodIndex: Int): Any {
-            Assertions.checkIndex(periodIndex, 0, periodCount)
+            Preconditions.checkElementIndex(periodIndex, periodCount)
             return 0 + periodIndex
         }
     }

@@ -170,6 +170,8 @@ open class OfflinePlayerService : AbstractPlayerService() {
                 .createMediaSource(audioItem)
         }
 
+        // works because legacy subtitle decoding is enabled in [PlayerHelper.createPlayer]
+        @Suppress("DEPRECATION")
         val subtitleSource = subtitleInfo?.let { subtitleInfo ->
             val subtitle = SubtitleConfiguration.Builder(subtitleInfo.path.toAndroidUri())
                 .setMimeType(MimeTypes.APPLICATION_TTML)

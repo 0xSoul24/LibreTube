@@ -11,7 +11,7 @@ sealed class BottomSheetItemTitle {
     }
 
     data class StringResource(
-        @get:StringRes @field:StringRes
+        @param:StringRes @field:StringRes
         private val stringRes: Int,
         val args: List<Any> = listOf(),
     ) : BottomSheetItemTitle() {

@@ -3,7 +3,7 @@ package com.github.libretube.obj
 import android.net.Uri
 import android.os.Parcelable
 import com.github.libretube.ui.dialogs.ShareDialog.Companion.YOUTUBE_FRONTEND_URL
-import kotlinx.android.parcel.Parcelize
+import kotlinx.parcelize.Parcelize
 import kotlinx.serialization.Serializable
 
 /**
