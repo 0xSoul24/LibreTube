@@ -54,7 +54,7 @@ class BackupDialog : DialogFragment() {
 
         data object LocalPlaylists : BackupOption(R.string.local_playlists, onSelected = {
             it.localPlaylists = Database.localPlaylistsDao().getAll()
-            it.playlists = it.localPlaylists?.map { (playlist, videos) ->
+            it.playlists = it.localPlaylists?.map { [playlist, videos] ->
                 val videos = videos.map { item ->
                     "${ShareDialog.YOUTUBE_FRONTEND_URL}/watch?v=${item.videoId}"
                 }
@@ -67,7 +67,7 @@ class BackupDialog : DialogFragment() {
         })
 
         data object Preferences : BackupOption(R.string.preferences, onSelected = { file ->
-            file.preferences = PreferenceHelper.settings.all.map { (key, value) ->
+            file.preferences = PreferenceHelper.settings.all.map { [key, value] ->
                 val jsonValue = when (value) {
                     is Number -> JsonPrimitive(value)
                     is Boolean -> JsonPrimitive(value)

@@ -117,7 +117,7 @@ class NotificationWorker(appContext: Context, parameters: WorkerParameters) :
         Log.d(TAG(), "Create notifications for new videos")
 
         // create a notification for each new stream
-        channelGroups.forEach { (channelId, streams) ->
+        channelGroups.forEach { [channelId, streams] ->
             createNotificationsForChannel(channelId, streams)
         }
         // return whether the work succeeded

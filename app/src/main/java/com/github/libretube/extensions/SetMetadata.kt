@@ -40,7 +40,7 @@ fun MediaItem.Builder.setMetadata(streams: Streams, videoId: String) = apply {
 
 @OptIn(UnstableApi::class)
 fun MediaItem.Builder.setMetadata(downloadWithItems: DownloadWithItems) = apply {
-    val (download, downloadItems, downloadChapters) = downloadWithItems
+    val [download, downloadItems, downloadChapters] = downloadWithItems
     val chapters = downloadChapters.map(DownloadChapter::toChapterSegment)
     val streams = downloadWithItems.toStreams()
 

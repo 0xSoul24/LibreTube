@@ -44,14 +44,14 @@ class SabrManifest(
         streams.duration * 1000,
     ) {
         val videoAdaptionSets = streams.videoStreams.groupBy { it.mimeType }
-            .map { (_, streams) ->
+            .map { [_, streams] ->
                 AdaptationSet(C.TRACK_TYPE_VIDEO, streams.map {
                     Representation(it)
                 })
             }
 
         val audioAdaptationSets = streams.audioStreams.groupBy { it.mimeType + it.audioTrackId }
-            .map { (_, streams) ->
+            .map { [_, streams] ->
                 AdaptationSet(C.TRACK_TYPE_AUDIO, streams.map {
                     Representation(it)
                 })

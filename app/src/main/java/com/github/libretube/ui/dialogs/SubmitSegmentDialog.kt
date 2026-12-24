@@ -161,7 +161,7 @@ class SubmitSegmentDialog : DialogFragment() {
             }
 
             binding.segmentsDropdown.items = segments.map {
-                val (start, end) = it.segmentStartAndEnd
+                val [start, end] = it.segmentStartAndEnd
                 val [startStr, endStr] = DateUtils.formatElapsedTime(start.toLong()) to
                         DateUtils.formatElapsedTime(end.toLong())
                 "${it.category} ($startStr - $endStr)"

@@ -92,7 +92,7 @@ class WelcomeActivity : BaseActivity() {
         // HACK: check if user already used app before by checking if they already loaded the subscriptions feed
         val userAlreadyUsedAppBefore = PreferenceHelper.getLastCheckedFeedTime(false) != 0L
 
-        viewModel.uiState.observe(this) { (syncServerType, loggedIn, selectedPipedInstance, navigateToMain) ->
+        viewModel.uiState.observe(this) { [syncServerType, loggedIn, selectedPipedInstance, navigateToMain] ->
             binding.okay.isEnabled = syncServerType == SyncServerType.NONE || loggedIn
 
             binding.selectInstance.isVisible = syncServerType == SyncServerType.PIPED

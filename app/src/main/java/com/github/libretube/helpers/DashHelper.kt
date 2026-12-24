@@ -85,7 +85,7 @@ object DashHelper {
             )
         }
 
-        for ((mimeType, formats, audioTrackId, audioTrackType, audioLocale) in adapSetInfos) {
+        for ([mimeType, formats, audioTrackId, audioTrackType, audioLocale] in adapSetInfos) {
             val adapSetElement = doc.createElement("AdaptationSet")
             adapSetElement.setAttribute("mimeType", mimeType)
             adapSetElement.setAttribute("startWithSAP", "1")

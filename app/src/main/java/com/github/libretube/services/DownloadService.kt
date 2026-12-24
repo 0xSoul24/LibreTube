@@ -198,7 +198,7 @@ class DownloadService : LifecycleService() {
         )
         Database.downloadDao().insertDownload(download)
 
-        for ((title, image, start) in streams.chapters) {
+        for ([title, image, start] in streams.chapters) {
             val downloadChapter = DownloadChapter(
                 videoId = videoId,
                 name = title,

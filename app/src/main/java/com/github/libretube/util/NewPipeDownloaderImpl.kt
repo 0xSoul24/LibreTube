@@ -24,7 +24,7 @@ class NewPipeDownloaderImpl : Downloader() {
             .url(url)
             .addHeader("User-Agent", USER_AGENT)
 
-        for ((headerKey, headerValues) in headers) {
+        for ([headerKey, headerValues] in headers) {
             requestBuilder.removeHeader(headerKey)
             for (headerValue in headerValues) {
                 requestBuilder.addHeader(headerKey, headerValue)

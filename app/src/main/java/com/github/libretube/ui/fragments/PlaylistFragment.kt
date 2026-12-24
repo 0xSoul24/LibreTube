@@ -403,7 +403,7 @@ class PlaylistFragment : DynamicLayoutManagerFragment(R.layout.fragment_playlist
     private fun removeFromPlaylist(sortedFeedPosition: Int) {
         val playlistAdapter = playlistAdapter ?: return
 
-        val (item, originalPlaylistIndex) = playlistAdapter.currentList[sortedFeedPosition]
+        val [item, originalPlaylistIndex] = playlistAdapter.currentList[sortedFeedPosition]
 
         val updatedList = playlistAdapter.currentList.toMutableList()
         updatedList.removeAt(sortedFeedPosition)

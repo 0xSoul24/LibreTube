@@ -42,7 +42,7 @@ open class MarkableTimeBar(
         val themeColor = ThemeHelper.getThemeColor(context, R.attr.colorOnSecondary)
 
         segments.forEach {
-            val (start, end) = it.segmentStartAndEnd
+            val [start, end] = it.segmentStartAndEnd
 
             canvas.drawRect(
                 Rect(

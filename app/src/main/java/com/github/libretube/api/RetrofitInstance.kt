@@ -63,7 +63,7 @@ object RetrofitInstance {
         httpClient.addInterceptor { interceptorChain ->
             val request = interceptorChain.request()
                 .newBuilder()
-            for ((key, value) in headersAccessor()) {
+            for ([key, value] in headersAccessor()) {
                 request.addHeader(key, value)
             }
 

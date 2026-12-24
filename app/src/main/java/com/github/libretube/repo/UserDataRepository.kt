@@ -129,7 +129,7 @@ interface UserDataRepository {
     }
 
     suspend fun importPlaylists(playlists: List<PipedImportPlaylist>) {
-        for ((name, type, visibility, videos) in playlists) {
+        for ([name, type, visibility, videos] in playlists) {
             val playlistId = createPlaylist(name!!) ?: throw Exception("failed to create playlist")
 
             // if not logged in, all video information needs to become fetched manually

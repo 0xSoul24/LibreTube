@@ -57,7 +57,7 @@ data class Streams(
     val isLive = livestream || duration <= 0
 
     fun toDownloadItems(downloadData: DownloadData): List<DownloadItem> {
-        val (videoId, videoFormat, videoQuality, audioFormat, audioQuality, audioLanguage, subtitleCode) = downloadData
+        val [videoId, videoFormat, videoQuality, audioFormat, audioQuality, audioLanguage, subtitleCode] = downloadData
         val items = mutableListOf<DownloadItem>()
 
         if (!videoQuality.isNullOrEmpty() && !videoFormat.isNullOrEmpty()) {

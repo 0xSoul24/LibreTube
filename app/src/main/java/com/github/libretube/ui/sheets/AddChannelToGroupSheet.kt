@@ -79,7 +79,7 @@ class AddChannelToGroupSheet : ExpandedBottomSheet(R.layout.dialog_add_channel_t
             // TODO: very ugly, refactor the UI part of this to tell what changed
             // so that we don't need to diff manually
 
-            for ((modifiedGroup, initialGroup) in modifiedChannelGroups.associateWith { mod ->
+            for ([modifiedGroup, initialGroup] in modifiedChannelGroups.associateWith { mod ->
                 initialChannelGroups.find { mod.id == it.id }
             }) {
                 applyChannelGroupsDiff(

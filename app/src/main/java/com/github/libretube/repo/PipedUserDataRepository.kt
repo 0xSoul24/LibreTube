@@ -99,7 +99,7 @@ class PipedUserDataRepository : UserDataRepository {
     }
 
     override suspend fun importPlaylists(playlists: List<PipedImportPlaylist>) {
-        for ((name, type, visibility, videos) in playlists) {
+        for ([name, type, visibility, videos] in playlists) {
             val playlistId = PlaylistsHelper.createPlaylist(name!!) ?: return
             val streams = videos.map { StreamItem(url = it) }
             PlaylistsHelper.addToPlaylist(playlistId, *streams.toTypedArray())

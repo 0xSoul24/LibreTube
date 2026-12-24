@@ -536,7 +536,7 @@ object PlayerHelper {
         sponsorBlockConfig: MutableMap<String, SbSkipOptions>,
     ): Pair<Segment, SbSkipOptions>? {
         for (segment in segments.filter { it.category != SPONSOR_HIGHLIGHT_CATEGORY }) {
-            val (start, end) = segment.segmentStartAndEnd
+            val [start, end] = segment.segmentStartAndEnd
             val [segmentStart, segmentEnd] = (start * 1000f).toLong() to (end * 1000f).toLong()
 
             // avoid seeking to the same segment multiple times, e.g. when the SB segment is at the end of the video

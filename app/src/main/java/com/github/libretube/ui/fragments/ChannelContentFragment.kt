@@ -92,7 +92,7 @@ class ChannelContentFragment : DynamicLayoutManagerFragment(R.layout.fragment_ch
             ?.entries
             ?.filter { it.key != null }
             ?.sortedBy { sortChipsNames.values.indexOf(it.key) }
-            ?.forEachIndexed { index, (stringId, nextPage) ->
+            ?.forEachIndexed { index, [stringId, nextPage] ->
                 val chip = layoutInflater.inflate(
                     R.layout.filter_outline_chip,
                     binding.sortingChips,

@@ -51,7 +51,7 @@ class PlaylistAdapter(
     }
 
     override fun onBindViewHolder(holder: PlaylistViewHolder, position: Int) {
-        val (item, originalPlaylistIndex) = getItem(position)!!
+        val [item, originalPlaylistIndex] = getItem(position)!!
         val videoId = item.url!!.toID()
 
         holder.binding.apply {

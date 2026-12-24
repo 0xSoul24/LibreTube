@@ -55,7 +55,7 @@ class AddToPlaylistDialog : DialogFragment() {
             viewModel.onAddToPlaylist(selectedItemPosition)
         }
 
-        viewModel.uiState.observe(this) { (lastSelectedPlaylistId, playlists, message, saved) ->
+        viewModel.uiState.observe(this) { [lastSelectedPlaylistId, playlists, message, saved] ->
             binding.playlistsSpinner.items =
                 playlists
                     .mapNotNull { it.name }

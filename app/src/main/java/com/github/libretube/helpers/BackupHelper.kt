@@ -85,7 +85,7 @@ object BackupHelper {
             clear()
 
             // decide for each preference which type it is and save it to the preferences
-            preferences.forEach { (key, value) ->
+            preferences.forEach { [key, value] ->
                 val value = if (value.isString) {
                     value.content
                 } else {

@@ -378,7 +378,7 @@ class DefaultSabrChunkSource(
     }
 
     override fun release() {
-        for ((periodDurationUs, representation, chunkExtractor) in representationHolders) {
+        for ([periodDurationUs, representation, chunkExtractor] in representationHolders) {
             chunkExtractor?.release()
         }
     }
