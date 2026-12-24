@@ -11,6 +11,7 @@ import androidx.recyclerview.widget.LinearLayoutManager
 import com.github.libretube.R
 import com.github.libretube.databinding.BottomSheetBinding
 import com.github.libretube.extensions.dpToPx
+import com.github.libretube.extensions.ignoreErrors
 import com.github.libretube.obj.bottomsheetitem.BottomSheetItem
 import com.github.libretube.obj.bottomsheetitem.BottomSheetItemTitle
 import com.github.libretube.ui.adapters.BottomSheetAdapter
@@ -80,7 +81,7 @@ open class BaseBottomSheet(@LayoutRes layoutResId: Int = R.layout.bottom_sheet) 
             lifecycleScope.launch {
                 dialog?.hide()
                 listener?.invoke(index)
-                runCatching {
+                ignoreErrors {
                     if (autoDismiss) dismiss()
                 }
             }

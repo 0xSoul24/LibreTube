@@ -9,6 +9,7 @@ import android.view.MotionEvent
 import android.view.View
 import android.view.ViewConfiguration
 import androidx.core.os.postDelayed
+import com.github.libretube.extensions.ignoreErrors
 import com.github.libretube.ui.interfaces.AudioPlayerOptions
 import kotlin.math.abs
 
@@ -30,7 +31,7 @@ class AudioPlayerThumbnailListener(context: Context, private val listener: Audio
             isMoving = false
         }
 
-        runCatching {
+        ignoreErrors {
             gestureDetector.onTouchEvent(event)
         }
 

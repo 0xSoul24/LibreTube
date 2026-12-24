@@ -28,7 +28,7 @@ class TrendsViewModel : ViewModel() {
     fun fetchTrending(context: Context, category: TrendingCategory) {
         // cancel previously started, still running requests as users can only see one tab at a time,
         // so it doesn't make sense to continue loading the previously seen (now hidden) tab data
-        runCatching { currentJob?.cancel() }
+        currentJob?.cancel()
 
         currentJob = viewModelScope.launch {
             try {

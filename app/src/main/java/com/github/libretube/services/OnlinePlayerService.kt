@@ -29,6 +29,7 @@ import com.github.libretube.constants.CustomPlaybackException
 import com.github.libretube.constants.IntentData
 import com.github.libretube.db.DatabaseHelper
 import com.github.libretube.extensions.TAG
+import com.github.libretube.extensions.ignoreErrors
 import com.github.libretube.extensions.parcelable
 import com.github.libretube.extensions.setMetadata
 import com.github.libretube.extensions.toastFromMainThread
@@ -90,7 +91,7 @@ open class OnlinePlayerService : AbstractPlayerService() {
                             ?.toWatchHistoryEntry(exoPlayer?.currentPosition) ?: return
 
                         scope.launch(Dispatchers.IO) {
-                            val _ = runCatching {
+                            ignoreErrors {
                                 UserDataRepositoryHelper.userDataRepository.addToWatchHistory(watchHistoryEntry)
                             }
                         }

@@ -12,6 +12,7 @@ import com.github.libretube.constants.PreferenceKeys
 import com.github.libretube.enums.ShareObjectType
 import com.github.libretube.enums.menuoption.VideoBottomSheetItem
 import com.github.libretube.extensions.buildBundle
+import com.github.libretube.extensions.ignoreErrors
 import com.github.libretube.extensions.parcelable
 import com.github.libretube.extensions.put
 import com.github.libretube.extensions.toID
@@ -101,7 +102,7 @@ class VideoOptionsBottomSheet : BaseBottomSheet() {
             VideoBottomSheetItem.MarkAsWatched -> {
                 withContext(Dispatchers.IO) {
                     if (PlayerHelper.watchHistoryEnabled) {
-                        val _ = runCatching {
+                        ignoreErrors {
                             UserDataRepositoryHelper.userDataRepository.addToWatchHistory(
                                 streamItem.toWatchHistoryEntry(
                                     Long.MAX_VALUE

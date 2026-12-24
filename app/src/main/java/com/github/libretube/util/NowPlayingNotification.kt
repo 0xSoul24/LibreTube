@@ -13,6 +13,7 @@ import com.github.libretube.LibreTubeApp.Companion.PLAYER_CHANNEL_NAME
 import com.github.libretube.R
 import com.github.libretube.enums.NotificationId
 import com.github.libretube.enums.PlayerEvent
+import com.github.libretube.extensions.ignoreErrors
 import com.github.libretube.helpers.PlayerHelper
 import com.google.common.collect.ImmutableList
 
@@ -64,7 +65,7 @@ class NowPlayingNotification(
         action: String,
         extras: Bundle
     ): Boolean {
-        runCatching { handlePlayerAction(PlayerEvent.valueOf(action)) }
+        ignoreErrors { handlePlayerAction(PlayerEvent.valueOf(action)) }
         return true
     }
 

@@ -33,6 +33,7 @@ import com.github.libretube.enums.PlayerEvent
 import com.github.libretube.enums.SbSkipOptions
 import com.github.libretube.extensions.TAG
 import com.github.libretube.extensions.buildBundle
+import com.github.libretube.extensions.ignoreErrors
 import com.github.libretube.extensions.parcelableExtra
 import com.github.libretube.extensions.put
 import com.github.libretube.extensions.toID
@@ -522,12 +523,12 @@ abstract class AbstractPlayerService : MediaLibraryService(), MediaLibrarySessio
 
             handler.removeCallbacksAndMessages(null)
 
-            val _ = runCatching {
+            ignoreErrors {
                 exoPlayer?.stop()
                 exoPlayer?.release()
             }
 
-            val _ = runCatching {
+            ignoreErrors {
                 mediaLibrarySession?.release()
                 mediaLibrarySession = null
             }

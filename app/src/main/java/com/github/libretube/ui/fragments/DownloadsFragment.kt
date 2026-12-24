@@ -40,6 +40,7 @@ import com.github.libretube.extensions.buildBundle
 import com.github.libretube.extensions.ceilHalf
 import com.github.libretube.extensions.dpToPx
 import com.github.libretube.extensions.formatAsFileSize
+import com.github.libretube.extensions.ignoreErrors
 import com.github.libretube.extensions.put
 import com.github.libretube.extensions.serializable
 import com.github.libretube.extensions.setOnDismissListener
@@ -508,7 +509,7 @@ class DownloadsFragmentPage : DynamicLayoutManagerFragment(R.layout.fragment_dow
 
     override fun onStop() {
         super.onStop()
-        val _ = runCatching {
+        ignoreErrors {
             context?.unbindService(serviceConnection)
         }
     }

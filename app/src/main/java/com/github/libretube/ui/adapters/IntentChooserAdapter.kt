@@ -7,6 +7,7 @@ import android.view.ViewGroup
 import androidx.core.net.toUri
 import androidx.recyclerview.widget.RecyclerView
 import com.github.libretube.databinding.IntentChooserItemBinding
+import com.github.libretube.extensions.ignoreErrors
 import com.github.libretube.ui.viewholders.IntentChooserViewHolder
 
 /**
@@ -33,7 +34,7 @@ class IntentChooserAdapter(
             val appLabel = currentPackage.loadLabel(root.context.packageManager)
             appNameTV.text = appLabel
             root.setOnClickListener {
-                runCatching {
+                ignoreErrors {
                     val intent = Intent(Intent.ACTION_VIEW, queryUrl.toUri())
                         .setPackage(currentPackage.activityInfo.packageName)
                     root.context.startActivity(intent)

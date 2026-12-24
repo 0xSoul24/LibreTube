@@ -69,6 +69,7 @@ import com.github.libretube.enums.SbSkipOptions
 import com.github.libretube.enums.ShareObjectType
 import com.github.libretube.extensions.buildBundle
 import com.github.libretube.extensions.formatShort
+import com.github.libretube.extensions.ignoreErrors
 import com.github.libretube.extensions.parcelable
 import com.github.libretube.extensions.put
 import com.github.libretube.extensions.serializableExtra
@@ -991,16 +992,16 @@ class PlayerFragment : Fragment(R.layout.fragment_player), CustomPlayerCallback 
         // disable the auto PiP mode for SDK >= 32
         // wrapped in runCatching since the activity may already be finishing/destroyed
         // at this point, which makes the system throw an IllegalStateException
-        val _ = runCatching {
+        ignoreErrors {
             PictureInPictureCompat
                 .setPictureInPictureParams(requireActivity(), pipParams)
         }
 
-        val _ = runCatching {
+        ignoreErrors {
             if (fullscreenDialog.isShowing) fullscreenDialog.dismiss()
         }
 
-        val _ = runCatching {
+        ignoreErrors {
             // unregister the receiver for player actions
             context?.unregisterReceiver(playerActionReceiver)
         }
@@ -1270,7 +1271,7 @@ class PlayerFragment : Fragment(R.layout.fragment_player), CustomPlayerCallback 
         disableController()
         playerBackgroundBinding.autoplayCountdown.setHideSelfListener {
             // could fail if the video already got closed before
-            val _ = runCatching {
+            ignoreErrors {
                 playerBackgroundBinding.autoplayCountdown.isGone = true
                 binding.player.useController = true
             }

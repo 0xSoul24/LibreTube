@@ -13,6 +13,7 @@ import com.github.libretube.constants.IntentData
 import com.github.libretube.constants.PreferenceKeys
 import com.github.libretube.databinding.DialogImportExportFormatChooserBinding
 import com.github.libretube.enums.ImportFormat
+import com.github.libretube.extensions.ignoreErrors
 import com.github.libretube.helpers.BackupHelper
 import com.github.libretube.helpers.ImportHelper
 import com.github.libretube.helpers.PreferenceHelper
@@ -41,7 +42,7 @@ class BackupRestoreSettings : BasePreferenceFragment() {
                 BackupHelper.restoreAdvancedBackup(requireContext().applicationContext, uri)
                 withContext(Dispatchers.Main) {
                     // could fail if fragment is already closed
-                    runCatching {
+                    ignoreErrors {
                         RequireRestartDialog().show(childFragmentManager, this::class.java.name)
                     }
                 }

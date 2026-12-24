@@ -8,6 +8,7 @@ import com.github.libretube.api.obj.WatchHistoryEntry
 import com.github.libretube.constants.PreferenceKeys
 import com.github.libretube.db.DatabaseHolder
 import com.github.libretube.enums.WatchHistoryStatus
+import com.github.libretube.extensions.ignoreErrors
 import com.github.libretube.extensions.toID
 import com.github.libretube.helpers.PreferenceHelper
 import com.github.libretube.repo.UserDataRepositoryHelper
@@ -114,7 +115,7 @@ class WatchHistoryModel : ViewModel() {
 
     fun removeFromHistory(watchHistoryEntry: WatchHistoryEntry) =
         viewModelScope.launch(Dispatchers.IO) {
-            val _ = runCatching {
+            ignoreErrors {
                 UserDataRepositoryHelper.userDataRepository.removeFromWatchHistory(
                     watchHistoryEntry.metadata.videoId
                 )

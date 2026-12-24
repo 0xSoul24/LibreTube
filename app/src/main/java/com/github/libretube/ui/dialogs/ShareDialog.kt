@@ -10,6 +10,7 @@ import com.github.libretube.R
 import com.github.libretube.constants.IntentData
 import com.github.libretube.constants.PreferenceKeys
 import com.github.libretube.databinding.DialogShareBinding
+import com.github.libretube.extensions.ignoreErrors
 import com.github.libretube.extensions.parcelable
 import com.github.libretube.helpers.ClipboardHelper
 import com.github.libretube.helpers.PreferenceHelper
@@ -52,9 +53,9 @@ class ShareDialog : DialogFragment() {
         val timeStamp = shareData.currentPosition
         if (timeStamp == null) {
             lifecycleScope.launch(Dispatchers.IO) {
-                val _ = runCatching {
+                ignoreErrors {
                     val timeStamp = UserDataRepositoryHelper.userDataRepository.getFromWatchHistory(id)
-                        ?.metadata?.positionMillis?.div(10000) ?: return@runCatching
+                        ?.metadata?.positionMillis?.div(10000) ?: return@ignoreErrors
                     withContext(Dispatchers.Main) {
                         binding.timeStamp.setText(timeStamp.toString())
                     }

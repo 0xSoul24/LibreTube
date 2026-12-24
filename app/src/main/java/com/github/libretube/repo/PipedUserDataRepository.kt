@@ -19,6 +19,7 @@ import com.github.libretube.api.obj.WatchHistoryEntry
 import com.github.libretube.api.obj.WatchHistoryEntryMetadata
 import com.github.libretube.db.obj.PlaylistBookmark
 import com.github.libretube.enums.WatchHistoryStatus
+import com.github.libretube.extensions.ignoreErrors
 import com.github.libretube.extensions.toID
 import com.github.libretube.obj.PipedImportPlaylist
 import retrofit2.HttpException
@@ -123,13 +124,13 @@ class PipedUserDataRepository : UserDataRepository {
     override suspend fun subscribe(
         channelId: String, name: String, uploaderAvatar: String?, verified: Boolean
     ) {
-        val _ = runCatching {
+        ignoreErrors {
             RetrofitInstance.pipedAuthApi.subscribe(Subscribe(channelId))
         }
     }
 
     override suspend fun unsubscribe(channelId: String) {
-        val _ = runCatching {
+        ignoreErrors {
             RetrofitInstance.pipedAuthApi.unsubscribe(Subscribe(channelId))
         }
     }

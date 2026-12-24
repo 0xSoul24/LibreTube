@@ -13,6 +13,7 @@ import com.github.libretube.db.obj.PlaylistBookmark
 import com.github.libretube.db.obj.SubscriptionGroup
 import com.github.libretube.db.obj.WatchPosition
 import com.github.libretube.enums.WatchHistoryStatus
+import com.github.libretube.extensions.ignoreErrors
 
 class LocalUserDataRepository : UserDataRepository {
     override var requiresLogin: Boolean = false
@@ -147,7 +148,7 @@ class LocalUserDataRepository : UserDataRepository {
     override suspend fun getSubscriptions(): List<Subscription> {
         // load all channels that have not been fetched yet
         val unfinished = Database.localSubscriptionDao().getChannelsWithoutMetaInfo()
-        runCatching {
+        ignoreErrors {
             importSubscriptions(unfinished.map { it.channelId })
         }
 

@@ -13,6 +13,7 @@ import com.github.libretube.constants.IntentData
 import com.github.libretube.databinding.QueueBottomSheetBinding
 import com.github.libretube.db.DatabaseHelper
 import com.github.libretube.extensions.buildBundle
+import com.github.libretube.extensions.ignoreErrors
 import com.github.libretube.extensions.put
 import com.github.libretube.extensions.setActionListener
 import com.github.libretube.extensions.toID
@@ -178,7 +179,7 @@ class PlayingQueueSheet : ExpandedBottomSheet(R.layout.queue_bottom_sheet) {
                                         addedDate = Clock.System.now().toEpochMilliseconds()
                                     )
                                 )
-                                val _ = runCatching {
+                                ignoreErrors {
                                     UserDataRepositoryHelper.userDataRepository
                                         .addToWatchHistory(watchHistoryEntry)
                                 }
@@ -190,7 +191,7 @@ class PlayingQueueSheet : ExpandedBottomSheet(R.layout.queue_bottom_sheet) {
                         CoroutineScope(Dispatchers.IO).launch {
                             PlayingQueue.getStreams().forEach {
                                 val videoId = it.url.orEmpty().toID()
-                                val _ = runCatching {
+                                ignoreErrors {
                                     UserDataRepositoryHelper.userDataRepository
                                         .removeFromWatchHistory(videoId)
                                 }

@@ -20,6 +20,7 @@ import com.github.libretube.db.DatabaseHolder.Database
 import com.github.libretube.db.obj.DownloadWithItems
 import com.github.libretube.db.obj.filterByTab
 import com.github.libretube.enums.FileType
+import com.github.libretube.extensions.ignoreErrors
 import com.github.libretube.extensions.parcelable
 import com.github.libretube.extensions.setMetadata
 import com.github.libretube.extensions.toAndroidUri
@@ -63,7 +64,7 @@ open class OfflinePlayerService : AbstractPlayerService() {
                     ?.toWatchHistoryEntry(exoPlayer?.currentPosition)?: return
 
                 scope.launch(Dispatchers.IO) {
-                    val _ = runCatching {
+                    ignoreErrors {
                         UserDataRepositoryHelper.userDataRepository.addToWatchHistory(watchHistoryEntry)
                     }
                 }

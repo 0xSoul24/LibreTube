@@ -15,6 +15,7 @@ import com.github.libretube.db.obj.DownloadWithItems
 import com.github.libretube.enums.FileType
 import com.github.libretube.enums.PlaylistType
 import com.github.libretube.extensions.buildBundle
+import com.github.libretube.extensions.ignoreErrors
 import com.github.libretube.extensions.put
 import com.github.libretube.extensions.toID
 import com.github.libretube.extensions.toastFromMainDispatcher
@@ -80,7 +81,7 @@ object DownloadHelper {
                     VIDEO_MIMETYPE
                 )
 
-            val _ = runCatching { context.startActivity(intent) }
+            ignoreErrors { context.startActivity(intent) }
         }
     }
 
@@ -111,7 +112,7 @@ object DownloadHelper {
                     VIDEO_MIMETYPE
                 )
 
-            val _ = runCatching { context.startActivity(intent) }
+            ignoreErrors { context.startActivity(intent) }
         } else {
             CoroutineScope(Dispatchers.IO).launch {
                 val playlistVideoIds = try {
@@ -129,7 +130,7 @@ object DownloadHelper {
                     )
 
                 withContext(Dispatchers.Main) {
-                    val _ = runCatching { context.startActivity(intent) }
+                    ignoreErrors { context.startActivity(intent) }
                 }
             }
         }
@@ -158,7 +159,7 @@ object DownloadHelper {
         items.forEach {
             it.path.deleteIfExists()
         }
-        val _ = runCatching {
+        ignoreErrors {
             download.thumbnailPath?.deleteIfExists()
         }
 
