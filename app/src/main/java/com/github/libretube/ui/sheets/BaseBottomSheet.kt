@@ -47,6 +47,8 @@ open class BaseBottomSheet(@LayoutRes layoutResId: Int = R.layout.bottom_sheet) 
         adapter = BottomSheetAdapter(listener)
         adapter.submitList(items)
         binding.optionsRecycler.adapter = adapter
+        // avoid flickering when the items are replaced while the sheet is already visible
+        binding.optionsRecycler.itemAnimator = null
 
         // add bottom padding to the list, to ensure that the last item is not overlapped by the system bars
         binding.optionsRecycler.onSystemInsets { v, systemInsets ->
@@ -67,7 +69,12 @@ open class BaseBottomSheet(@LayoutRes layoutResId: Int = R.layout.bottom_sheet) 
         this.items = items
 
         // if the caller calls `setItems` while the sheet is already visible, update the existing list
-        if (::adapter.isInitialized) adapter.submitList(items)
+        if (::adapter.isInitialized) {
+            // Replace all items instead of only inserting the new ones. Otherwise, the previously
+            // first item is kept at the top, which hides the items that were added above it.
+            adapter.submitList(null)
+            adapter.submitList(items)
+        }
 
         this.listener = { index ->
             lifecycleScope.launch {

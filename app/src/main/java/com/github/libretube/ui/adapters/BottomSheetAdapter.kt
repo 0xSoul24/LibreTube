@@ -3,6 +3,7 @@ package com.github.libretube.ui.adapters
 import android.view.LayoutInflater
 import android.view.ViewGroup
 import androidx.recyclerview.widget.ListAdapter
+import androidx.recyclerview.widget.RecyclerView
 import com.github.libretube.databinding.BottomSheetItemBinding
 import com.github.libretube.obj.bottomsheetitem.BottomSheetItem
 import com.github.libretube.ui.adapters.callbacks.DiffUtilItemCallback
@@ -33,8 +34,12 @@ class BottomSheetAdapter(
             setDrawables(start = item.drawable)
 
             setOnClickListener {
+                // the position might have changed since binding if options were added afterwards
+                val currentPosition = holder.bindingAdapterPosition
+                if (currentPosition == RecyclerView.NO_POSITION) return@setOnClickListener
+
                 item.onClick.invoke()
-                listener.invoke(position)
+                listener.invoke(currentPosition)
             }
         }
     }
