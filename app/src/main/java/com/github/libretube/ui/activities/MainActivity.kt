@@ -471,11 +471,14 @@ class MainActivity : AbstractPlayerHostActivity() {
         })
 
         searchItem.setOnActionExpandListener(object : MenuItem.OnActionExpandListener {
+            @SuppressLint("AlwaysShowAction")
             override fun onMenuItemActionExpand(item: MenuItem): Boolean {
                 if (currentSearchType == SearchType.ONLINE && navController.currentDestination?.id != R.id.searchResultFragment) {
                     searchViewModel.setQuery(null)
                     navController.navigate(R.id.openSearch)
                 }
+                // with `SHOW_AS_ACTION_IF_ROOM`, the search would additionally be shown in the
+                // overflow menu while it's expanded
                 item.setShowAsAction(
                     MenuItem.SHOW_AS_ACTION_ALWAYS or MenuItem.SHOW_AS_ACTION_COLLAPSE_ACTION_VIEW
                 )
