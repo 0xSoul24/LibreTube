@@ -10,6 +10,7 @@
         android:layout_height="wrap_content"
         android:layout_gravity="center"
         android:text="@string/include_timestamp_in_filename"
+        android:paddingStart="0dp"
         android:paddingEnd="10dp"/>
 
     <com.google.android.material.materialswitch.MaterialSwitch

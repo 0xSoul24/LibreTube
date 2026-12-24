@@ -59,9 +59,9 @@
     <string name="customization">Adjustments</string>
     <string name="website">Website</string>
     <string name="donate">Donate</string>
-    <string name="uploaderAndVideoCount">%1$s • %2$d videos</string>
-    <string name="subscriberAndVideoCounts">%1$s subscribers • %2$d videos</string>
-    <string name="videoCount">%1$d videos</string>
+    <string name="uploaderAndVideoCount" tools:ignore="PluralsCandidate">%1$s • %2$d videos</string>
+    <string name="subscriberAndVideoCounts" tools:ignore="PluralsCandidate">%1$s subscribers • %2$d videos</string>
+    <string name="videoCount" tools:ignore="PluralsCandidate">%1$d videos</string>
     <string name="noInternet">Connect to the Internet first.</string>
     <string name="retry">Retry</string>
     <string name="comments">Comments</string>
@@ -551,7 +551,7 @@
     <string name="tooltip_scroll_to_top">Scroll to top</string>
     <string name="also_clear_watch_positions">Also clear watch positions</string>
     <string name="import_temp_playlist">Import temporary playlist?</string>
-    <string name="import_temp_playlist_summary">Do you want to create a new playlist named \'%1$s\'? The playlist will contain %2$d videos.</string>
+    <string name="import_temp_playlist_summary" tools:ignore="PluralsCandidate">Do you want to create a new playlist named \'%1$s\'? The playlist will contain %2$d videos.</string>
     <string name="comment_verified">Verified</string>
     <string name="comment_pinned">Pinned</string>
     <string name="tooltip_previous_video">Previous video</string>

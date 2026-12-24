@@ -479,7 +479,7 @@
     <string name="segment_submitted">Segmento enviado</string>
     <string name="vote_for_segment">Votar por segmento</string>
     <string name="undo">Deshacer</string>
-    <string name="download_playlist_note">Por favor seleccione la calidad maxima de audio/video a descargar. Los subtitulos se descargaran solo si están disponibles.</string>
+    <string name="download_playlist_note">Por favor seleccione la calidad máxima de audio/video a descargar. Los subtítulos se descargarán solo si están disponibles.</string>
     <string name="enqueue_playlist_description">Muestra una notificación cuando enlistas videos de una lista de reproducción para que sean descargados.</string>
     <string name="enqueueing_playlist_download">Enlistando videos a descargar de lista de reproducción %1$s</string>
     <string name="crashlog">Registro de crasheos</string>

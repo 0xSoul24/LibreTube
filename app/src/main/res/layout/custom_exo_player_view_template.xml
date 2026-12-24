@@ -40,17 +40,17 @@
 
         <TextView android:id="@id/exo_error_message"
             android:layout_width="wrap_content"
-            android:layout_height="@dimen/exo_error_message_height"
+            android:layout_height="32dp"
             android:layout_gravity="center"
-            android:layout_marginBottom="@dimen/exo_error_message_margin_bottom"
+            android:layout_marginBottom="64dp"
             android:gravity="center"
-            android:textColor="@color/exo_white"
-            android:textSize="@dimen/exo_error_message_text_size"
-            android:background="@drawable/exo_rounded_rectangle"
-            android:paddingLeft="@dimen/exo_error_message_text_padding_horizontal"
-            android:paddingRight="@dimen/exo_error_message_text_padding_horizontal"
-            android:paddingTop="@dimen/exo_error_message_text_padding_vertical"
-            android:paddingBottom="@dimen/exo_error_message_text_padding_vertical"/>
+            android:textColor="@android:color/white"
+            android:textSize="14sp"
+            android:background="@drawable/player_error_message_background"
+            android:paddingLeft="12dp"
+            android:paddingRight="12dp"
+            android:paddingTop="4dp"
+            android:paddingBottom="4dp"/>
 
         <View
             android:id="@id/exo_controls_background"

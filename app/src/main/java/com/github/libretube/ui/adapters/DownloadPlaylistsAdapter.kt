@@ -51,7 +51,7 @@ class DownloadPlaylistAdapter(
                 item.downloadPlaylist.thumbnailPath?.toUri()?.toString(),
                 playlistThumbnail
             )
-            videoCount.text = item.downloadVideos.size.toString()
+            videoCount.text = "%d".format(item.downloadVideos.size)
 
             root.setOnClickListener {
                 navigateToPlaylist(item)

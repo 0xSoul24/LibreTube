@@ -1,5 +1,6 @@
 package com.github.libretube.ui.dialogs
 
+import android.annotation.SuppressLint
 import android.app.Dialog
 import android.content.DialogInterface
 import android.os.Bundle
@@ -22,6 +23,8 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 
+// the numbers in the text fields are parsed again, hence they must not be localized
+@SuppressLint("SetTextI18n")
 class SubmitDeArrowDialog: DialogFragment() {
     private var videoId: String = ""
     private var currentPosition: Float = 0f

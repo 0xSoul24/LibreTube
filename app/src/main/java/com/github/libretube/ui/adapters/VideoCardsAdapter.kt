@@ -3,6 +3,7 @@ package com.github.libretube.ui.adapters
 import android.annotation.SuppressLint
 import android.view.LayoutInflater
 import android.view.ViewGroup
+import androidx.appcompat.content.res.AppCompatResources
 import androidx.core.view.isGone
 import androidx.core.view.isVisible
 import androidx.core.view.updateLayoutParams
@@ -139,7 +140,7 @@ class VideoCardsAdapter(private val columnWidthDp: Float? = null) :
                         sponsorBadgeCard.isVisible = category != null
                         SponsorBlockLabelHelper.categoryIcon(category)?.let {
                             sponsorBadgeIcon.setImageDrawable(
-                                context.getDrawable(it)
+                                AppCompatResources.getDrawable(context, it)
                             )
                         }
                         sponsorBadgeIcon.tooltipText =

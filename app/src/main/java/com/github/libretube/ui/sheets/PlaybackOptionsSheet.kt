@@ -1,5 +1,6 @@
 package com.github.libretube.ui.sheets
 
+import android.annotation.SuppressLint
 import android.content.Context
 import android.os.Bundle
 import android.view.View
@@ -23,6 +24,8 @@ import kotlin.math.absoluteValue
 import kotlin.math.log
 import kotlin.math.pow
 
+// the numbers in the text fields are parsed again, hence they must not be localized
+@SuppressLint("SetTextI18n")
 class PlaybackOptionsSheet(
     private val player: MediaController
 ) : ExpandedBottomSheet(R.layout.playback_bottom_sheet) {

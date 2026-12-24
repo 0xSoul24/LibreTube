@@ -10,6 +10,7 @@ import android.text.format.DateUtils
 import android.view.View
 import androidx.activity.BackEventCompat
 import androidx.activity.OnBackPressedCallback
+import androidx.annotation.OptIn
 import androidx.constraintlayout.motion.widget.MotionLayout
 import androidx.constraintlayout.motion.widget.TransitionAdapter
 import androidx.core.math.MathUtils.clamp
@@ -65,7 +66,7 @@ import com.github.libretube.util.PlayingQueue
 import kotlinx.coroutines.launch
 import kotlin.math.absoluteValue
 
-@UnstableApi
+@OptIn(UnstableApi::class)
 class AudioPlayerFragment : Fragment(R.layout.fragment_audio_player), AudioPlayerOptions {
     private var _binding: FragmentAudioPlayerBinding? = null
     val binding get() = _binding!!

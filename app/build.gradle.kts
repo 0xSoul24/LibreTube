@@ -90,6 +90,8 @@ android {
     lint {
         abortOnError = false
         checkReleaseBuilds = false
+        // translations are managed on Weblate, missing ones fall back to English
+        disable += "MissingTranslation"
     }
 
     buildFeatures {

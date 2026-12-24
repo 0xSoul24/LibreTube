@@ -70,7 +70,7 @@
     <string name="music_videos">YT Music: Vídeos</string>
     <string name="music_albums">YT Music: Álbumes</string>
     <string name="music_playlists">YT Music: Listas</string>
-    <string name="sponsorblock" translatable="false">SponsorBlock</string>
+    <string name="sponsorblock">SponsorBlock</string>
     <string name="sponsorblock_summary">Usa la API de https://sponsor.ajay.app</string>
     <string name="segment_skipped">Segmento omitido</string>
     <string name="category_sponsor">Patrocinador</string>
@@ -526,7 +526,7 @@
     <string name="welcome">¡Bienvenido a LibreTube! Para empezar, por favor, selecciona un modo de sincronización debajo para decidir si sincronizar tus datos de usuario entre dispositivos.</string>
     <string name="libretube_sync_server">Servidor de sincronización LibreTube</string>
     <string name="data_synchronization">Sincronización de datos</string>
-    <string name="sync_server_type">Sincronizar datos de usuario (suscripciones, listas de reproducción) via</string>
+    <string name="sync_server_type">Sincronizar datos de usuario (suscripciones, listas de reproducción) vía</string>
     <string name="resume_all">Continuar descargas</string>
     <string name="missing_auth_falling_back">Sin sesión iniciada. Sincronización de datos desactivada.</string>
     <string name="sync_type_summary_none">Almacena todos los datos de usuario offline dentro de la app. Esto significa que no puedes sincronizar los datos entre dispositivos, pero puede ser la decisión adecuada si solo usas un dispositivo o no te importa la sincronización entre dispositivos.</string>

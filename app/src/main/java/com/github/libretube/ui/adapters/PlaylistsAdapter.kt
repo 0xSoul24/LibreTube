@@ -44,7 +44,7 @@ class PlaylistsAdapter(
             playlistTitle.text = playlist.name
             playlistDescription.text = playlist.shortDescription
 
-            videoCount.text = playlist.videos.toString()
+            videoCount.text = "%d".format(playlist.videos)
 
             root.setOnClickListener {
                 NavigationHelper.navigatePlaylist(root.context, playlist.id, playlistType)

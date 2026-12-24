@@ -436,6 +436,7 @@
     <plurals name="channel_new_streams">
         <item quantity="one">%d nový stream</item>
         <item quantity="few">%d nové streamy</item>
+        <item quantity="many">%d nového streamu</item>
         <item quantity="other">%d nových streamov</item>
     </plurals>
     <string name="change_instance">Zmeniť inštanciu</string>

@@ -5,6 +5,7 @@ import android.view.ViewGroup
 import androidx.recyclerview.widget.RecyclerView
 import com.github.libretube.databinding.SliderLabelItemBinding
 import com.github.libretube.ui.viewholders.SliderLabelViewHolder
+import java.util.Locale
 
 class SliderLabelsAdapter(
     private val playbackSpeeds: List<Float>,
@@ -20,7 +21,7 @@ class SliderLabelsAdapter(
     override fun onBindViewHolder(holder: SliderLabelViewHolder, position: Int) {
         val speed = playbackSpeeds[position]
         holder.binding.apply {
-            speedText.text = String.format("%.2fx", speed)
+            speedText.text = String.format(Locale.getDefault(), "%.2fx", speed)
             speedCard.setOnClickListener {
                 onItemClick.invoke(speed)
             }

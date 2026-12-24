@@ -57,7 +57,7 @@ class PlaylistBookmarkAdapter: ListAdapter<PlaylistBookmark, PlaylistBookmarkVie
             ImageHelper.loadImage(bookmark.thumbnailUrl, playlistThumbnail)
             playlistTitle.text = bookmark.playlistName
             playlistDescription.text = bookmark.uploader
-            videoCount.text = bookmark.videos.toString()
+            videoCount.text = "%d".format(bookmark.videos)
 
             bookmarkPlaylist.setOnClickListener {
                 isBookmarked = !isBookmarked

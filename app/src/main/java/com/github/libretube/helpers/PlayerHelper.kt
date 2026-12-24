@@ -429,7 +429,10 @@ object PlayerHelper {
         }
     }
 
-    @OptIn(androidx.media3.common.util.UnstableApi::class)
+    @OptIn(
+        androidx.media3.common.util.UnstableApi::class,
+        androidx.media3.common.util.ExperimentalApi::class
+    )
     private fun createRendererFactory(context: Context): DefaultRenderersFactory {
         val renderersFactory = object : DefaultRenderersFactory(context) {
             override fun buildTextRenderers(

@@ -335,6 +335,7 @@
     <plurals name="channel_new_streams">
         <item quantity="one">%d nové video</item>
         <item quantity="few">%d nová videa</item>
+        <item quantity="many">%d nového videa</item>
         <item quantity="other">%d nových videí</item>
     </plurals>
     <string name="duration_reversed">Délka (obráceně)</string>

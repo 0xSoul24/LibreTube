@@ -107,6 +107,8 @@ abstract class AbstractPlayerService : MediaLibraryService(), MediaLibrarySessio
                 Player.STATE_READY -> {
                     isTransitioning = false
                 }
+
+                Player.STATE_BUFFERING, Player.STATE_IDLE -> Unit
             }
         }
     }
