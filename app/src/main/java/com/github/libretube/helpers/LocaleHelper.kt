@@ -23,14 +23,16 @@ object LocaleHelper {
         return Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU
     }
 
+    /**
+     * Supports Android resource qualifiers (`pt-rBR`, `b+es+419`) and the format of
+     * [Locale.toString] (`pt_BR`), which is used to store the selected language.
+     */
     fun getLocaleFromAndroidCode(code: String): Locale {
-        val normalizedCode = code.replace("-r", "-")
-        return if (normalizedCode.contains("-")) {
-            val parts = normalizedCode.split("-", limit = 2)
-            Locale(parts[0], parts[1].uppercase())
-        } else {
-            Locale(normalizedCode)
-        }
+        val languageTag = code.removePrefix("b+")
+            .replace("-r", "-")
+            .replace('+', '-')
+            .replace('_', '-')
+        return Locale.forLanguageTag(languageTag)
     }
 
     fun getDetectedCountry(context: Context): String {
@@ -55,7 +57,7 @@ object LocaleHelper {
 
     fun getAvailableCountries(): List<Country> {
         return Locale.getISOCountries()
-            .map { Country(Locale("", it).displayCountry, it) }
+            .map { Country(Locale.Builder().setRegion(it).build().displayCountry, it) }
             .sortedBy { it.name }
     }
 
