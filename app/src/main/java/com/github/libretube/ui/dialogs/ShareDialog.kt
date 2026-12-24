@@ -58,7 +58,7 @@ class ShareDialog : DialogFragment() {
             lifecycleScope.launch(Dispatchers.IO) {
                 ignoreErrors {
                     val timeStamp = UserDataRepositoryHelper.userDataRepository.getFromWatchHistory(id)
-                        ?.metadata?.positionMillis?.div(10000) ?: return@ignoreErrors
+                        ?.metadata?.positionMillis?.div(1000) ?: return@ignoreErrors
                     withContext(Dispatchers.Main) {
                         binding.timeStamp.setText(timeStamp.toString())
                     }
