@@ -139,7 +139,7 @@
                                 android:id="@+id/pitch_reset_button"
                                 android:layout_marginStart="10dp"
                                 android:layout_width="60dp"
-                                android:layout_height="45dp"
+                                android:layout_height="50dp"
                                 app:icon="@drawable/ic_restart" />
 
                         </LinearLayout>
