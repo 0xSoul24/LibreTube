@@ -1,11 +1,13 @@
 package com.github.libretube.ui.dialogs
 
+import android.annotation.SuppressLint
 import android.app.Dialog
 import android.content.DialogInterface
 import android.content.Intent
 import android.os.Bundle
 import android.util.Patterns
 import android.widget.Toast
+import androidx.activity.result.contract.ActivityResultContracts
 import androidx.core.net.toUri
 import androidx.core.view.isVisible
 import androidx.fragment.app.DialogFragment
@@ -18,6 +20,7 @@ import com.github.libretube.databinding.DialogLoginBinding
 import com.github.libretube.extensions.buildBundle
 import com.github.libretube.extensions.put
 import com.github.libretube.extensions.toastFromMainDispatcher
+import com.github.libretube.helpers.LocalNetworkHelper
 import com.github.libretube.helpers.PreferenceHelper
 import com.github.libretube.repo.UserDataRepositoryHelper
 import com.github.libretube.ui.preferences.DataManagementSettings.Companion.INSTANCE_DIALOG_REQUEST_KEY
@@ -27,9 +30,14 @@ import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 
 class LoginDialog : DialogFragment() {
-    override fun onCreateDialog(savedInstanceState: Bundle?): Dialog {
-        val binding = DialogLoginBinding.inflate(layoutInflater)
+    private lateinit var binding: DialogLoginBinding
 
+    private val localNetworkPermissionRequest =
+        registerForActivityResult(ActivityResultContracts.RequestPermission()) { granted ->
+            if (granted) loadOidcLogin()
+        }
+
+    private fun loadOidcLogin() {
         lifecycleScope.launch {
             @Suppress("DEPRECATION")
             val oidcAuthUrl = runCatching {
@@ -46,6 +54,20 @@ class LoginDialog : DialogFragment() {
                 }
                 activity?.startActivity(intent)
                 dismiss()
+            }
+        }
+    }
+
+    // the permission is only ever missing on Android versions that support it
+    @SuppressLint("InlinedApi", "NewApi")
+    override fun onCreateDialog(savedInstanceState: Bundle?): Dialog {
+        binding = DialogLoginBinding.inflate(layoutInflater)
+
+        lifecycleScope.launch {
+            if (LocalNetworkHelper.isPermissionMissing(requireContext())) {
+                localNetworkPermissionRequest.launch(LocalNetworkHelper.PERMISSION)
+            } else {
+                loadOidcLogin()
             }
         }
 

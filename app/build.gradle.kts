@@ -37,7 +37,7 @@ android {
     defaultConfig {
         applicationId = "com.github.libretube"
         minSdk = 26
-        targetSdk = 36
+        targetSdk = 37
         versionCode = 72
         versionName = "32.1"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"

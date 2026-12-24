@@ -49,6 +49,7 @@ import com.github.libretube.extensions.parcelableExtra
 import com.github.libretube.extensions.put
 import com.github.libretube.helpers.ImportHelper
 import com.github.libretube.helpers.IntentHelper
+import com.github.libretube.helpers.LocalNetworkHelper
 import com.github.libretube.helpers.NavBarHelper
 import com.github.libretube.helpers.NavigationHelper
 import com.github.libretube.helpers.NetworkHelper
@@ -109,6 +110,14 @@ class MainActivity : AbstractPlayerHostActivity() {
         }
     }
 
+    private val localNetworkPermissionRequest =
+        registerForActivityResult(ActivityResultContracts.RequestPermission()) { granted ->
+            // reload the content that couldn't be fetched without the permission
+            if (granted) recreate()
+        }
+
+    // the local network permission is only ever missing on Android versions that support it
+    @SuppressLint("InlinedApi", "NewApi")
     override fun onCreate(savedInstanceState: Bundle?) {
         installSplashScreen()
         super.onCreate(savedInstanceState)
@@ -180,6 +189,12 @@ class MainActivity : AbstractPlayerHostActivity() {
                 }
             }
             binding.root.scene.setTransition(transition)
+        }
+
+        lifecycleScope.launch {
+            if (LocalNetworkHelper.isPermissionMissing(this@MainActivity)) {
+                localNetworkPermissionRequest.launch(LocalNetworkHelper.PERMISSION)
+            }
         }
 
         // Check update automatically
