@@ -19,6 +19,9 @@
 
         <!-- needed for ButtonGroupPreference.kt -->
         <item name="tonalButtonStyleCustomAttr">@style/Widget.Material3Expressive.Button.TonalButton</item>
+
+        <!-- required by the icon buttons of the Material library, which don't define it themselves -->
+        <item name="labelTextAppearance">?attr/textAppearanceLabelLarge</item>
     </style>
 
     <style name="SplashScreenTheme" parent="Theme.SplashScreen">
