@@ -1315,6 +1315,8 @@ class PlayerFragment : Fragment(R.layout.fragment_player), CustomPlayerCallback 
     private fun updatePlayPauseButton() {
         val playPauseAction = PlayerHelper.getPlayPauseActionIcon(playerController)
         binding.playImageView.setImageResource(playPauseAction)
+        binding.playImageView.contentDescription =
+            getString(PlayerHelper.getPlayPauseActionLabel(playerController))
     }
 
     private suspend fun getTimeFrameReceiver(): TimeFrameReceiver? = withContext(Dispatchers.IO) {

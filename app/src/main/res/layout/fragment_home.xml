@@ -104,6 +104,7 @@
                         android:layout_height="wrap_content"
                         android:layout_gravity="center"
                         app:icon="@drawable/ic_frame"
+                        android:contentDescription="@string/category"
                         android:tooltipText="@string/category"/>
 
                     <com.google.android.material.button.MaterialButton
@@ -114,6 +115,7 @@
                         android:layout_gravity="center"
                         android:layout_marginStart="5dp"
                         app:icon="@drawable/ic_region"
+                        android:contentDescription="@string/region"
                         android:tooltipText="@string/region"/>
 
                 </LinearLayout>
@@ -204,6 +206,7 @@
             android:id="@+id/listIV"
             android:layout_width="100dp"
             android:layout_height="100dp"
+            android:contentDescription="@null"
             android:layout_gravity="center"
             android:layout_marginBottom="16dp"
             android:src="@drawable/ic_list" />

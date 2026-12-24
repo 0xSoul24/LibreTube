@@ -578,4 +578,12 @@
     <string name="import_temp_playlist_summary">Do you want to create a new playlist named \'%1$s\'? The playlist will contain %2$d videos.</string>
     <string name="comment_verified">Verified</string>
     <string name="comment_pinned">Pinned</string>
+    <string name="tooltip_previous_video">Previous video</string>
+    <string name="tooltip_next_video">Next video</string>
+    <string name="tooltip_decrease">Decrease</string>
+    <string name="tooltip_increase">Increase</string>
+    <string name="tooltip_remove_from_history">Remove from search history</string>
+    <string name="tooltip_edit_suggestion">Edit suggestion</string>
+    <string name="hearted_by_creator">Hearted by the creator</string>
+    <string name="channel_banner">Channel banner</string>
 </resources>

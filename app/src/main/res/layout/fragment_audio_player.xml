@@ -35,6 +35,7 @@
                 android:id="@+id/minimize_player"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
+                android:contentDescription="@string/tooltip_minimize"
                 android:layout_gravity="center"
                 android:background="?selectableItemBackgroundBorderless"
                 android:src="@drawable/ic_arrow_down" />
@@ -317,6 +318,7 @@
             android:id="@+id/miniPlayerThumbnail"
             android:layout_width="96dp"
             android:layout_height="match_parent"
+            android:contentDescription="@null"
             android:background="?attr/selectableItemBackgroundBorderless"
             android:padding="8dp" />
 
@@ -335,6 +337,7 @@
             android:id="@+id/miniPlayerPause"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
+            android:contentDescription="@string/pause"
             android:layout_gravity="center"
             android:background="?attr/selectableItemBackgroundBorderless"
             android:padding="8dp"
@@ -344,6 +347,7 @@
             android:id="@+id/miniPlayerClose"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
+            android:contentDescription="@string/tooltip_close"
             android:layout_gravity="center"
             android:background="?attr/selectableItemBackgroundBorderless"
             android:padding="8dp"

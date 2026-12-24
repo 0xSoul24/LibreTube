@@ -437,6 +437,10 @@ class AudioPlayerFragment : Fragment(R.layout.fragment_audio_player), AudioPlaye
             val iconRes = PlayerHelper.getPlayPauseActionIcon(it)
             binding.playPause.setIconResource(iconRes)
             binding.miniPlayerPause.setImageResource(iconRes)
+
+            val label = getString(PlayerHelper.getPlayPauseActionLabel(it))
+            binding.playPause.contentDescription = label
+            binding.miniPlayerPause.contentDescription = label
         }
     }
 

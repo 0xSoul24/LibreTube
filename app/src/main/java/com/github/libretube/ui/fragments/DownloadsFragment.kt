@@ -475,6 +475,7 @@ class DownloadsFragmentPage : DynamicLayoutManagerFragment(R.layout.fragment_dow
             when (status) {
                 DownloadStatus.Paused -> {
                     resumePauseBtn.setImageResource(R.drawable.ic_download)
+                    progressBar.contentDescription = root.context.getString(R.string.resume)
                 }
 
                 DownloadStatus.Completed -> {
@@ -486,6 +487,7 @@ class DownloadsFragmentPage : DynamicLayoutManagerFragment(R.layout.fragment_dow
                 is DownloadStatus.Progress -> {
                     downloadOverlay.isVisible = true
                     resumePauseBtn.setImageResource(R.drawable.ic_pause)
+                    progressBar.contentDescription = root.context.getString(R.string.pause)
                     if (progressBar.isIndeterminate) return
                     progressBar.incrementProgressBy(status.progress.toInt())
                     val progressInfo = progressBar.progress.formatAsFileSize() +
@@ -495,6 +497,7 @@ class DownloadsFragmentPage : DynamicLayoutManagerFragment(R.layout.fragment_dow
 
                 is DownloadStatus.Error -> {
                     resumePauseBtn.setImageResource(R.drawable.ic_restart)
+                    progressBar.contentDescription = root.context.getString(R.string.resume)
                 }
             }
         }

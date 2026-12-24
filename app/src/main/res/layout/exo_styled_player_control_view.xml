@@ -27,6 +27,7 @@
                 <ImageView
                     android:id="@+id/close_imageButton"
                     style="@style/PlayerControlTop"
+                    android:contentDescription="@string/tooltip_minimize"
                     android:layout_marginEnd="-10dp"
                     android:src="@drawable/ic_close"
                     android:tooltipText="@string/tooltip_minimize"
@@ -35,6 +36,7 @@
                 <ImageView
                     android:id="@+id/lock_player"
                     style="@style/PlayerControlTop"
+                    android:contentDescription="@string/tooltip_locked"
                     android:scaleX="0.8"
                     android:scaleY="0.8"
                     android:src="@drawable/ic_unlocked" />
@@ -77,6 +79,7 @@
                 <ImageButton
                     android:id="@+id/dearrow_submit"
                     style="@style/PlayerControlTop"
+                    android:contentDescription="@string/contribute_to_dearrow"
                     android:layout_marginEnd="2dp"
                     android:src="@drawable/ic_dearrow"
                     android:tooltipText="@string/contribute_to_dearrow"
@@ -86,6 +89,7 @@
                 <ImageButton
                     android:id="@+id/sb_submit"
                     style="@style/PlayerControlTop"
+                    android:contentDescription="@string/sb_create_segment"
                     android:layout_marginEnd="2dp"
                     android:src="@drawable/ic_upload_segment"
                     android:tooltipText="@string/sb_create_segment"
@@ -95,6 +99,7 @@
                 <ImageButton
                     android:id="@+id/sb_toggle"
                     style="@style/PlayerControlTop"
+                    android:contentDescription="@string/tooltip_sponsorblock"
                     android:layout_marginEnd="2dp"
                     android:src="@drawable/ic_sb_enabled"
                     android:tooltipText="@string/tooltip_sponsorblock"
@@ -104,6 +109,7 @@
                 <ImageButton
                     android:id="@+id/queue_toggle"
                     style="@style/PlayerControlTop"
+                    android:contentDescription="@string/queue"
                     android:layout_marginEnd="2dp"
                     android:src="@drawable/ic_queue"
                     android:tooltipText="@string/queue"
@@ -112,6 +118,7 @@
                 <ImageButton
                     android:id="@+id/toggle_options"
                     style="@style/PlayerControlTop"
+                    android:contentDescription="@string/tooltip_options"
                     android:src="@drawable/ic_player_settings"
                     android:tooltipText="@string/tooltip_options"
                     app:tint="@android:color/white" />
@@ -141,6 +148,7 @@
         <ImageView
             android:id="@+id/skip_prev"
             style="@style/PlayerControlCenter"
+            android:contentDescription="@string/tooltip_previous_video"
             android:background="?android:selectableItemBackgroundBorderless"
             android:src="@drawable/ic_prev"
             android:visibility="invisible"
@@ -149,6 +157,7 @@
         <ImageButton
             android:id="@+id/playPauseBTN"
             style="@style/ExoStyledControls.Button.Center.PlayPause"
+            android:contentDescription="@string/tooltip_play"
             android:layout_marginHorizontal="10dp"
             android:background="?android:selectableItemBackgroundBorderless"
             android:src="@drawable/ic_play"
@@ -157,6 +166,7 @@
         <ImageView
             android:id="@+id/skip_next"
             style="@style/PlayerControlCenter"
+            android:contentDescription="@string/tooltip_next_video"
             android:background="?android:selectableItemBackgroundBorderless"
             android:src="@drawable/ic_next"
             android:visibility="invisible"
@@ -298,6 +308,7 @@
                 <ImageButton
                     android:id="@+id/fullscreen"
                     style="@style/PlayerControlBottom"
+                    android:contentDescription="@string/tooltip_fullscreen"
                     android:src="@drawable/ic_fullscreen"
                     android:tooltipText="@string/tooltip_fullscreen"
                     app:tint="@android:color/white" />

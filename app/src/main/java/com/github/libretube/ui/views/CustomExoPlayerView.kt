@@ -369,6 +369,8 @@ class CustomExoPlayerView(
         binding.playPauseBTN.setImageResource(
             PlayerHelper.getPlayPauseActionIcon(player)
         )
+        binding.playPauseBTN.contentDescription =
+            context.getString(PlayerHelper.getPlayPauseActionLabel(player))
 
         binding.exoProgress.setPlayer(player)
 
@@ -386,6 +388,7 @@ class CustomExoPlayerView(
 
             binding.lockPlayer.setImageResource(icon)
             TooltipCompat.setTooltipText(binding.lockPlayer, context.getString(tooltip))
+            binding.lockPlayer.contentDescription = context.getString(tooltip)
 
             // show/hide all the controls
             lockPlayer(isPlayerLocked)
@@ -1438,6 +1441,8 @@ class CustomExoPlayerView(
             binding.playPauseBTN.setImageResource(
                 PlayerHelper.getPlayPauseActionIcon(player)
             )
+            binding.playPauseBTN.contentDescription =
+                context.getString(PlayerHelper.getPlayPauseActionLabel(player))
 
             // keep screen on if the video is playing
             keepScreenOn = player.isPlaying == true

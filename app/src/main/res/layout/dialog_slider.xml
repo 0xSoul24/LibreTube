@@ -23,6 +23,7 @@
             android:id="@+id/minus"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
+            android:contentDescription="@string/tooltip_decrease"
             android:layout_gravity="center"
             android:background="?attr/selectableItemBackgroundBorderless"
             android:src="@drawable/ic_remove" />
@@ -42,6 +43,7 @@
             android:id="@+id/plus"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
+            android:contentDescription="@string/tooltip_increase"
             android:layout_gravity="center"
             android:background="?attr/selectableItemBackgroundBorderless"
             android:src="@drawable/ic_add" />

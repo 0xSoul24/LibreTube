@@ -120,6 +120,7 @@
                     android:id="@+id/hearted_imageView"
                     android:layout_width="14dp"
                     android:layout_height="14dp"
+                    android:contentDescription="@string/hearted_by_creator"
                     android:layout_marginEnd="8dp"
                     android:visibility="gone"
                     app:srcCompat="@drawable/ic_hearted"

@@ -89,6 +89,7 @@ class DownloadsAdapter(
             if (downloadSize > currentSize) {
                 downloadOverlay.isVisible = true
                 resumePauseBtn.setImageResource(R.drawable.ic_download)
+                progressBar.contentDescription = context.getString(R.string.resume)
                 fileSize.text = "${currentSize.formatAsFileSize()} / $totalSizeInfo"
             } else {
                 downloadOverlay.isGone = true
@@ -113,6 +114,8 @@ class DownloadsAdapter(
                         R.drawable.ic_download
                     }
                 )
+                progressBar.contentDescription =
+                    context.getString(if (isDownloading) R.string.pause else R.string.resume)
             }
 
             root.setOnClickListener {

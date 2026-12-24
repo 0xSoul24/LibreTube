@@ -30,6 +30,7 @@
             android:id="@+id/playlist_thumbnail"
             android:layout_width="match_parent"
             android:layout_height="match_parent"
+            android:contentDescription="@null"
             tools:srcCompat="@tools:sample/backgrounds/scenic" />
 
         <com.google.android.material.card.MaterialCardView
@@ -51,6 +52,7 @@
                 <ImageView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
+                    android:contentDescription="@null"
                     android:layout_gravity="center"
                     app:srcCompat="@drawable/ic_playlist"
                     app:tint="?colorControlNormal" />

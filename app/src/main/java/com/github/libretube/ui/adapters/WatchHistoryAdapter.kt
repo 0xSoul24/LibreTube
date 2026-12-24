@@ -62,6 +62,7 @@ class WatchHistoryAdapter(
                 channelImageContainer.isGone = true
             }
 
+            channelImage.contentDescription = video.uploaderName
             channelImage.setOnClickListener {
                 NavigationHelper.navigateChannel(root.context, video.uploaderUrl)
             }

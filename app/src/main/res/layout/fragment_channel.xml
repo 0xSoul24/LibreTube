@@ -34,7 +34,8 @@
                     <ImageView
                         android:id="@+id/channel_banner"
                         android:layout_width="match_parent"
-                        android:layout_height="80dp" />
+                        android:layout_height="80dp"
+                        android:contentDescription="@string/channel_banner" />
 
                     <LinearLayout
                         android:layout_width="match_parent"

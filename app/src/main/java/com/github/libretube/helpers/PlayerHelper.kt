@@ -831,6 +831,13 @@ object PlayerHelper {
         else -> R.drawable.ic_play
     }
 
+    /**
+     * Get the accessibility label matching the icon of [getPlayPauseActionIcon].
+     */
+    @StringRes
+    fun getPlayPauseActionLabel(player: Player) =
+        if (player.isPlaying) R.string.pause else R.string.tooltip_play
+
     fun saveWatchPosition(player: Player, videoId: String) {
         if (player.duration == C.TIME_UNSET || player.currentPosition in listOf(0L, C.TIME_UNSET)) {
             return

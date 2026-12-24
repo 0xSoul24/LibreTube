@@ -32,6 +32,7 @@
                 android:id="@+id/thumbnail"
                 android:layout_width="match_parent"
                 android:layout_height="match_parent"
+                android:contentDescription="@null"
                 tools:srcCompat="@tools:sample/backgrounds/scenic" />
 
             <androidx.cardview.widget.CardView
@@ -90,6 +91,7 @@
                 android:id="@+id/resumePauseBtn"
                 android:layout_width="24dp"
                 android:layout_height="24dp"
+                android:contentDescription="@null"
                 android:src="@drawable/ic_download"
                 app:layout_constraintBottom_toBottomOf="@id/progressBar"
                 app:layout_constraintLeft_toLeftOf="@id/progressBar"
@@ -149,6 +151,7 @@
         android:id="@+id/download_badge"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
+        android:contentDescription="@string/download_completed"
         android:src="@drawable/ic_download_folder"
         app:layout_constraintEnd_toEndOf="parent"
         android:paddingStart="6dp"
@@ -179,7 +182,8 @@
             <ImageView
                 android:id="@+id/channel_image"
                 android:layout_width="27dp"
-                android:layout_height="27dp" />
+                android:layout_height="27dp"
+                android:contentDescription="@null" />
 
         </androidx.cardview.widget.CardView>
 

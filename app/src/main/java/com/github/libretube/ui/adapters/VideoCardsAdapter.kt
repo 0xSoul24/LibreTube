@@ -102,6 +102,7 @@ class VideoCardsAdapter(private val columnWidthDp: Float? = null) :
             if (video.uploaderAvatar != null) {
                 channelImageContainer.isVisible = true
                 ImageHelper.loadImage(video.uploaderAvatar, channelImage, true)
+                channelImage.contentDescription = video.uploaderName
                 channelImage.setOnClickListener {
                     NavigationHelper.navigateChannel(root.context, video.uploaderUrl)
                 }
@@ -144,6 +145,7 @@ class VideoCardsAdapter(private val columnWidthDp: Float? = null) :
                         sponsorBadgeIcon.tooltipText =
                             SponsorBlockLabelHelper.categoryLabel(category)
                                 ?.let { context.getString(it) }
+                        sponsorBadgeIcon.contentDescription = sponsorBadgeIcon.tooltipText
                     }
                 }
 

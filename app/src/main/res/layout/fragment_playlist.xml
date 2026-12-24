@@ -59,6 +59,7 @@
                             android:id="@+id/thumbnail"
                             android:layout_width="match_parent"
                             android:layout_height="match_parent"
+                            android:contentDescription="@null"
                             android:adjustViewBounds="true"
                             android:scaleType="centerCrop"
                             tools:srcCompat="@tools:sample/backgrounds/scenic[0]" />
@@ -203,6 +204,7 @@
                     <ImageView
                         android:layout_width="100dp"
                         android:layout_height="100dp"
+                        android:contentDescription="@null"
                         android:layout_gravity="center"
                         android:src="@drawable/ic_list" />
 
