@@ -63,7 +63,7 @@ class WatchHistoryModel : ViewModel() {
         if (fetchJob?.isActive == true) return
 
         fetchJob = viewModelScope.launch(Dispatchers.IO) {
-            val (watchHistoryItems, nextCursor) = try {
+            val [watchHistoryItems, nextCursor] = try {
                 UserDataRepositoryHelper.userDataRepository.getWatchHistory(
                     pageSize = HISTORY_PAGE_SIZE,
                     watchedState = selectedStatus.value,

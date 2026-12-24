@@ -192,7 +192,7 @@ class HomeFragment : Fragment(R.layout.fragment_home) {
 
     private fun showTrending(trends: Pair<TrendingCategory, TrendsViewModel.TrendingStreams>?) {
         if (trends == null) return
-        val (category, trendingStreams) = trends
+        val [category, trendingStreams] = trends
 
         // cache the loaded trends in the [TrendsViewModel] so that the trends don't need to be
         // reloaded there

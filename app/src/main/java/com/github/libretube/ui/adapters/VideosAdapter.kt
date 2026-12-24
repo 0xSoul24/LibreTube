@@ -101,7 +101,7 @@ class VideosAdapter(
             }
 
             CoroutineScope(Dispatchers.IO).launch {
-                DeArrowUtil.deArrowVideoId(videoId)?.let { (title, thumbnail) ->
+                DeArrowUtil.deArrowVideoId(videoId)?.let { [title, thumbnail] ->
                     withContext(Dispatchers.Main) {
                         if (title != null) holder.binding.videoTitle.text = title
                         if (thumbnail != null) ImageHelper.loadImage(thumbnail, holder.binding.thumbnail)

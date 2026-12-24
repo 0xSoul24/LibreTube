@@ -1,7 +1,6 @@
 package com.github.libretube.ui.adapters
 
 import android.annotation.SuppressLint
-import android.graphics.Color
 import android.text.format.DateUtils
 import android.view.LayoutInflater
 import android.view.ViewGroup
@@ -9,7 +8,6 @@ import androidx.recyclerview.widget.RecyclerView
 import com.github.libretube.databinding.QueueRowBinding
 import com.github.libretube.extensions.toID
 import com.github.libretube.helpers.ImageHelper
-import com.github.libretube.helpers.ThemeHelper
 import com.github.libretube.ui.viewholders.PlayingQueueViewHolder
 import com.github.libretube.util.PlayingQueue
 

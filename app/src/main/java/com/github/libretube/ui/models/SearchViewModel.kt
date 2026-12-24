@@ -39,13 +39,12 @@ class SearchViewModel : ViewModel() {
     @OptIn(ExperimentalCoroutinesApi::class)
     private val searchHistoryList = DatabaseHolder.Database.searchHistoryDao()
         .getAllNewestFirstFlow()
-        .mapLatest { it.map { it.query } }
+        .mapLatest { history -> history.map { it.query } }
         .stateIn(viewModelScope, sharingStarted, emptyList())
 
     /**
      * Emits a [Pair] of ([SearchDataType.HISTORY] and the results ([List]))
      */
-    @OptIn(ExperimentalCoroutinesApi::class)
     private val filteredSearchHistory = combine(searchQuery, searchHistoryList) { query, list ->
         val result =
             if (query.isNullOrBlank()) list
@@ -61,13 +60,13 @@ class SearchViewModel : ViewModel() {
     private val onlineSearchSuggestions =
         combine(searchQuery, isSearchSuggestionEnabled) { query, suggestionsEnabled ->
             if (!suggestionsEnabled || query.isNullOrBlank()) {
-                return@combine emptyList<String>()
+                return@combine emptyList()
             }
             try {
                 MediaServiceRepository.instance.getSuggestions(query)
             } catch (e: Exception) {
                 Log.e("failed to fetch suggestions", e.stackTraceToString())
-                emptyList<String>()
+                emptyList()
             }
         }.mapLatest { SearchDataType.SUGGESTION to it }
 
@@ -77,7 +76,6 @@ class SearchViewModel : ViewModel() {
      * it will emit ([Result]) immediately with the other list being `null`. Once both sides
      * complete their collections, it will emit another result ([Result]) with both list ready.
      */
-    @OptIn(ExperimentalCoroutinesApi::class)
     val searchSuggestions = merge(filteredSearchHistory, onlineSearchSuggestions)
         .runningFold(Result()) { prev, new ->
             when (new.first) {
@@ -99,7 +97,6 @@ class SearchViewModel : ViewModel() {
             }
         }.flowOn(Dispatchers.IO)
 
-    @OptIn(ExperimentalCoroutinesApi::class)
     val shouldShowEmptyHistoryMessage = combine(
         searchHistoryList,
         searchQuery,

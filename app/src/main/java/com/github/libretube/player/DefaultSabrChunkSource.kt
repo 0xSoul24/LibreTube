@@ -40,7 +40,7 @@ class DefaultSabrChunkSource(
     chunkExtractorFactory: ChunkExtractor.Factory,
     private val manifest: SabrManifest,
     private val sabrClient: SabrClient,
-    private val adaptationSetIndices: IntArray,
+    adaptationSetIndices: IntArray,
     private var trackSelection: ExoTrackSelection,
     private val trackType: @TrackType Int,
     private val dataSource: DataSource,
@@ -171,10 +171,7 @@ class DefaultSabrChunkSource(
     override fun shouldCancelLoad(
         playbackPositionUs: Long, loadingChunk: Chunk, queue: MutableList<out MediaChunk>,
     ): Boolean {
-        if (fatalError != null) {
-            return false
-        }
-        return trackSelection.shouldCancelChunkLoad(playbackPositionUs, loadingChunk, queue)
+        return fatalError == null && trackSelection.shouldCancelChunkLoad(playbackPositionUs, loadingChunk, queue)
     }
 
     override fun getNextChunk(
@@ -253,8 +250,8 @@ class DefaultSabrChunkSource(
 
         if (representationHolder.segmentCount == 0L) {
             // The index doesn't define any segments.
-            out.endOfStream = true;
-            return;
+            out.endOfStream = true
+            return
         }
 
         val lastAvailableSegmentNum = representationHolder.getLastAvailableSegmentNum()
@@ -267,14 +264,14 @@ class DefaultSabrChunkSource(
         if (segmentNum > lastAvailableSegmentNum
             || (missingLastSegment && segmentNum >= lastAvailableSegmentNum)) {
           // The segment is beyond the end of the period.
-          out.endOfStream = true;
-          return;
+          out.endOfStream = true
+            return
         }
 
         if (representationHolder.getSegmentStartTimeUs(segmentNum) >= representationHolder.periodDurationUs) {
           // The period duration clips the period to a position before the segment.
-          out.endOfStream = true;
-          return;
+          out.endOfStream = true
+            return
         }
 
         val seekTimeUs = if (queue.isEmpty()) loadPositionUs else C.TIME_UNSET
@@ -380,8 +377,8 @@ class DefaultSabrChunkSource(
     }
 
     override fun release() {
-        for (representationHolder in representationHolders) {
-            representationHolder.chunkExtractor?.release()
+        for ((periodDurationUs, representation, chunkExtractor) in representationHolders) {
+            chunkExtractor?.release()
         }
     }
 

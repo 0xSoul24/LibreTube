@@ -103,7 +103,7 @@ class SearchResultFragment : DynamicLayoutManagerFragment(R.layout.fragment_sear
             binding.searchSuggestionContainer.setOnClickListener(null)
             if (suggestion == null) return@observe
 
-            val (suggestion, corrected) = suggestion
+            val [suggestion, corrected] = suggestion
             binding.searchSuggestion.text = suggestion
             binding.searchSuggestionLabel.text = if (corrected) {
                 getString(R.string.showing_results_for)

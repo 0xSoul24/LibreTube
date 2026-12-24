@@ -77,7 +77,7 @@ object NavBarHelper {
         val startFragmentId = getStartFragmentId(bottomNav.context)
 
         // copy menu items 1:1, but add them in user-preferred order
-        navBarItems.forEach { (menuItemId, isVisible) ->
+        navBarItems.forEach { [menuItemId, isVisible] ->
             val oldMenuItem = bottomNav.menu.findItem(menuItemId)
             bottomNav.menu.removeItem(oldMenuItem.itemId)
 
@@ -86,7 +86,7 @@ object NavBarHelper {
             newMenuItem.icon = oldMenuItem.icon
             newMenuItem.isVisible = isVisible
         }
-        if (navBarItems.none { (_, isVisible) -> isVisible }) bottomNav.isGone = true
+        if (navBarItems.none { [_, isVisible] -> isVisible }) bottomNav.isGone = true
 
         return startFragmentId
     }
@@ -95,7 +95,7 @@ object NavBarHelper {
         val pref = PreferenceHelper.getInt(PreferenceKeys.START_FRAGMENT, Int.MAX_VALUE)
         val defaultNavItems = getDefaultNavBarItems(context)
         return if (pref == Int.MAX_VALUE) {
-            getNavBarItemPreference(context).firstOrNull { (_, isVisible) -> isVisible }?.first
+            getNavBarItemPreference(context).firstOrNull { [_, isVisible] -> isVisible }?.first
                 ?: R.id.homeFragment
         } else {
             defaultNavItems[pref].itemId

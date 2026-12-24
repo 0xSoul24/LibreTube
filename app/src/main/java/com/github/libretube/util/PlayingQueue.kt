@@ -10,7 +10,6 @@ import com.github.libretube.extensions.runCatchingIO
 import com.github.libretube.extensions.toID
 import com.github.libretube.helpers.PlayerHelper
 import com.github.libretube.obj.ChannelIdentifier
-import com.github.libretube.util.PlayingQueue.queueMode
 import kotlinx.coroutines.Job
 import java.util.Collections
 

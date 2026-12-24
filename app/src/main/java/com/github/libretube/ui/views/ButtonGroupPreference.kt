@@ -15,7 +15,7 @@ import com.github.libretube.R
 import com.google.android.material.button.MaterialButton
 import com.google.android.material.button.MaterialButtonToggleGroup
 
-class ButtonGroupPreference(context: Context, val attrs: AttributeSet?): Preference(context, attrs) {
+class ButtonGroupPreference(context: Context, attrs: AttributeSet?): Preference(context, attrs) {
     private lateinit var entries: Array<CharSequence>
     private lateinit var entryValues: Array<CharSequence>
 
@@ -50,7 +50,7 @@ class ButtonGroupPreference(context: Context, val attrs: AttributeSet?): Prefere
         buttonGroup.clearOnButtonCheckedListeners()
 
         // add one button for each option to the view
-        for ((title, v) in entries.zip(entryValues)) {
+        for ([title, v] in entries.zip(entryValues)) {
             // custom button styling is tricky, see https://stackoverflow.com/questions/60590968/set-materialbutton-style-to-textbutton-programmatically
             val button = MaterialButton(context, null, R.attr.tonalButtonStyleCustomAttr).also {
                 it.id = View.generateViewId()

@@ -170,8 +170,8 @@ class PlaylistDownloadEnqueueService : LifecycleService() {
     private suspend fun enqueueStreams(playlistId: String, streams: List<StreamItem>) {
         nManager.notify(NotificationId.ENQUEUE_PLAYLIST_DOWNLOAD.id, buildNotification())
 
-        for (stream in streams) {
-            val videoId = stream.url!!.toID()
+        for ((url) in streams) {
+            val videoId = url!!.toID()
 
             // link the playlist to the video, so that we can later query all videos contained in the playlist
             DatabaseHolder.Database.downloadDao().insertPlaylistVideoConnection(

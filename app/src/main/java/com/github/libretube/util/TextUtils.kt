@@ -111,7 +111,7 @@ object TextUtils {
         val months = date.until(now, ChronoUnit.MONTHS)
         val weeks = date.until(now, ChronoUnit.WEEKS)
 
-        val (timeFormat, time) = when {
+        val [timeFormat, time] = when {
             months >= 12 -> RelativeDateTimeFormatter.RelativeUnit.YEARS to months / 12
             months > 0 -> RelativeDateTimeFormatter.RelativeUnit.MONTHS to months
             weeks > 0 -> RelativeDateTimeFormatter.RelativeUnit.WEEKS to weeks

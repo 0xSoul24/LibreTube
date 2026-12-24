@@ -687,7 +687,7 @@ class MainActivity : AbstractPlayerHostActivity() {
         val infoMessages = emptyList<Pair<Int, String>>()
 
         val message =
-            infoMessages.lastOrNull { (versionCode, _) -> versionCode > lastShownVersionCode }?.second
+            infoMessages.lastOrNull { [versionCode, _] -> versionCode > lastShownVersionCode }?.second
                 ?: return
 
         MaterialAlertDialogBuilder(this)

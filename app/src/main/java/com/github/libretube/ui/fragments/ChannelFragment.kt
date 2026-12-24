@@ -188,10 +188,10 @@ class ChannelFragment : Fragment(R.layout.fragment_channel) {
             )
         }
 
-        val tabList = channel.tabs.filter { it.data.isNotEmpty() }.map {
-            val tabName = tabNamesMap[it.name]?.let { getString(it) }
-                ?: it.name.replaceFirstChar(Char::titlecase)
-            ChannelTab(tabName, it.data)
+        val tabList = channel.tabs.filter { it.data.isNotEmpty() }.map { tab ->
+            val tabName = tabNamesMap[tab.name]?.let { getString(it) }
+                ?: tab.name.replaceFirstChar(Char::titlecase)
+            ChannelTab(tabName, tab.data)
         }
 
         val selectedTab = binding.pager.currentItem

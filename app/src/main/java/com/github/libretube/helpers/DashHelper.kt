@@ -85,38 +85,38 @@ object DashHelper {
             )
         }
 
-        for (adapSet in adapSetInfos) {
+        for ((mimeType, formats, audioTrackId, audioTrackType, audioLocale) in adapSetInfos) {
             val adapSetElement = doc.createElement("AdaptationSet")
-            adapSetElement.setAttribute("mimeType", adapSet.mimeType)
+            adapSetElement.setAttribute("mimeType", mimeType)
             adapSetElement.setAttribute("startWithSAP", "1")
             adapSetElement.setAttribute("subsegmentAlignment", "true")
 
-            if (adapSet.audioTrackId != null) {
-                adapSetElement.setAttribute("lang", adapSet.audioTrackId.split('.')[0])
-            } else if (adapSet.audioLocale != null) {
-                adapSetElement.setAttribute("lang", adapSet.audioLocale)
+            if (audioTrackId != null) {
+                adapSetElement.setAttribute("lang", audioTrackId.split('.')[0])
+            } else if (audioLocale != null) {
+                adapSetElement.setAttribute("lang", audioLocale)
             }
 
             // Only add the Role element if there is a track type set
             // This allows distinction between formats marked as original on YouTube and
             // formats without track type info set
-            if (adapSet.audioTrackType != null) {
+            if (audioTrackType != null) {
                 val roleElement = doc.createElement("Role")
                 roleElement.setAttribute("schemeIdUri", "urn:mpeg:dash:role:2011")
                 roleElement.setAttribute(
                     "value",
-                    getRoleValueFromAudioTrackType(adapSet.audioTrackType)
+                    getRoleValueFromAudioTrackType(audioTrackType)
                 )
                 adapSetElement.appendChild(roleElement)
             }
 
-            val isVideo = adapSet.mimeType.contains("video")
+            val isVideo = mimeType.contains("video")
 
             if (isVideo) {
                 adapSetElement.setAttribute("scanType", "progressive")
             }
 
-            for (stream in adapSet.formats) {
+            for (stream in formats) {
                 val rep = let {
                     if (isVideo) {
                         createVideoRepresentation(doc, stream)

@@ -138,7 +138,7 @@ class SabrMediaPeriod(
         sabrClient.lastManualFormatSelectionMs = now
         sabrClient.lastActionMs = now
 
-        val sampleStreamList: MutableList<ChunkSampleStream<SabrChunkSource?>> = mutableListOf();
+        val sampleStreamList: MutableList<ChunkSampleStream<SabrChunkSource?>> = mutableListOf()
         for (sampleStream in streams) {
             if (sampleStream is ChunkSampleStream<*>) {
                 val stream =
@@ -161,7 +161,7 @@ class SabrMediaPeriod(
     }
 
     override fun discardBuffer(positionUs: Long, toKeyframe: Boolean) {
-        sampleStreams.map { it.discardBuffer(positionUs, toKeyframe) }
+        sampleStreams.forEach { it.discardBuffer(positionUs, toKeyframe) }
     }
 
     override fun reevaluateBuffer(positionUs: Long) {
@@ -304,7 +304,27 @@ class SabrMediaPeriod(
         val trackType: @TrackType Int,
         val adaptationSetIndices: IntArray,
         val primaryTrackGroupIndex: Int
-    )
+    ) {
+        override fun equals(other: Any?): Boolean {
+            if (this === other) return true
+            if (javaClass != other?.javaClass) return false
+
+            other as TrackGroupInfo
+
+            if (trackType != other.trackType) return false
+            if (primaryTrackGroupIndex != other.primaryTrackGroupIndex) return false
+            if (!adaptationSetIndices.contentEquals(other.adaptationSetIndices)) return false
+
+            return true
+        }
+
+        override fun hashCode(): Int {
+            var result = trackType
+            result = 31 * result + primaryTrackGroupIndex
+            result = 31 * result + adaptationSetIndices.contentHashCode()
+            return result
+        }
+    }
 
     companion object {
         private fun buildTrackGroups(

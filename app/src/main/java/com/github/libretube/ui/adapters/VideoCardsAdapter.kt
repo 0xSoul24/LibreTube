@@ -146,7 +146,7 @@ class VideoCardsAdapter(private val columnWidthDp: Float? = null) :
                     }
                 }
 
-                DeArrowUtil.deArrowVideoId(videoId)?.let { (title, thumbnail) ->
+                DeArrowUtil.deArrowVideoId(videoId)?.let { [title, thumbnail] ->
                     withContext(Dispatchers.Main) {
                         if (title != null) this@apply.textViewTitle.text = title
                         if (thumbnail != null) ImageHelper.loadImage(thumbnail, this@apply.thumbnail)

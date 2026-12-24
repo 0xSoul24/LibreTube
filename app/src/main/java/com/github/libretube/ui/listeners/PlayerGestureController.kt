@@ -50,7 +50,7 @@ class PlayerGestureController(activity: BaseActivity, private val listener: Play
             MotionEvent.ACTION_DOWN -> {
                 scaleGestureWasInProgress = false
 
-                val (_, height) = listener.getViewMeasures()
+                val [_, height] = listener.getViewMeasures()
                 if (event.y < height * 0.1f && orientation == Configuration.ORIENTATION_LANDSCAPE) {
                     // when in landscape mode, don't consume this event if touch down area is at the
                     // top of the player
@@ -150,7 +150,7 @@ class PlayerGestureController(activity: BaseActivity, private val listener: Play
                         return false
                     }
 
-                    val (width, _) = listener.getViewMeasures()
+                    val [width, _] = listener.getViewMeasures()
                     val eventPositionPercentageX = e.x / width
 
                     when {
@@ -201,7 +201,7 @@ class PlayerGestureController(activity: BaseActivity, private val listener: Play
             distanceX: Float,
             distanceY: Float
         ): Boolean {
-            val (width, height) = listener.getViewMeasures()
+            val [width, height] = listener.getViewMeasures()
             val insideThreshHold = abs(e2.y - e1!!.y) <= MOVEMENT_THRESHOLD
             val insideBorder =
                 (e1.x < BORDER_THRESHOLD || e1.y < BORDER_THRESHOLD || e1.x > width - BORDER_THRESHOLD || e1.y > height - BORDER_THRESHOLD)

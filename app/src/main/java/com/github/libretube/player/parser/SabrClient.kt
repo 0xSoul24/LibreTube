@@ -21,7 +21,6 @@ import okhttp3.MediaType.Companion.toMediaType
 import okhttp3.OkHttpClient
 import okhttp3.Request
 import okhttp3.RequestBody.Companion.toRequestBody
-import org.schabi.newpipe.extractor.services.youtube.YoutubeParsingHelper
 import video_streaming.BufferedRangeOuterClass.BufferedRange
 import video_streaming.ClientAbrStateOuterClass.ClientAbrState
 import video_streaming.FormatInitializationMetadataOuterClass.FormatInitializationMetadata
@@ -130,7 +129,7 @@ private data class InitializedFormat(
             acc
         }.map { partition ->
             val duration = partition.sumOf { it.second.duration }
-            val (firstId, firstSegment) = partition.first()
+            val [firstId, firstSegment] = partition.first()
             BufferedRange.newBuilder().setFormatId(id).setStartTimeMs(firstSegment.header.startMs)
                 .setDurationMs(duration).setStartSegmentIndex(firstId.toInt())
                 .setEndSegmentIndex(partition.last().first.toInt()).build()
@@ -645,6 +644,6 @@ class SabrClient private constructor(
         private const val CONTENT_TYPE = "application/x-protobuf"
         private const val ENCODING = "identity"
         private const val ACCEPT = "application/vnd.yt-ump"
-        private const val USER_AGENT = "com.google.visionos.youtube/1.02(RealityDevice14,1; U; CPU visionOS 25_6_0 like Mac OS X; GB)";
+        private const val USER_AGENT = "com.google.visionos.youtube/1.02(RealityDevice14,1; U; CPU visionOS 25_6_0 like Mac OS X; GB)"
     }
 }

@@ -85,14 +85,14 @@ object BackupHelper {
             clear()
 
             // decide for each preference which type it is and save it to the preferences
-            preferences.forEach { (key, jsonValue) ->
-                val value = if (jsonValue.isString) {
-                    jsonValue.content
+            preferences.forEach { (key, value) ->
+                val value = if (value.isString) {
+                    value.content
                 } else {
-                    jsonValue.booleanOrNull
-                        ?: jsonValue.intOrNull
-                        ?: jsonValue.longOrNull
-                        ?: jsonValue.floatOrNull
+                    value.booleanOrNull
+                        ?: value.intOrNull
+                        ?: value.longOrNull
+                        ?: value.floatOrNull
                 }
                 when (value) {
                     is Boolean -> putBoolean(key, value)

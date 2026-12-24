@@ -57,27 +57,27 @@ data class Streams(
     val isLive = livestream || duration <= 0
 
     fun toDownloadItems(downloadData: DownloadData): List<DownloadItem> {
-        val (id, videoFormat, videoQuality, audioFormat, audioQuality, audioTrackLocale, subCode) = downloadData
+        val (videoId, videoFormat, videoQuality, audioFormat, audioQuality, audioLanguage, subtitleCode) = downloadData
         val items = mutableListOf<DownloadItem>()
 
         if (!videoQuality.isNullOrEmpty() && !videoFormat.isNullOrEmpty()) {
             val stream = videoStreams.find {
                 it.quality == videoQuality && it.format == videoFormat
             }
-            stream?.toDownloadItem(FileType.VIDEO, id)?.let { items.add(it) }
+            stream?.toDownloadItem(FileType.VIDEO, videoId)?.let { items.add(it) }
         }
 
         if (!audioQuality.isNullOrEmpty() && !audioFormat.isNullOrEmpty()) {
             val stream = audioStreams.find {
-                it.quality == audioQuality && it.format == audioFormat && it.audioTrackLocale == audioTrackLocale
+                it.quality == audioQuality && it.format == audioFormat && it.audioTrackLocale == audioLanguage
             }
-            stream?.toDownloadItem(FileType.AUDIO, id)?.let { items.add(it) }
+            stream?.toDownloadItem(FileType.AUDIO, videoId)?.let { items.add(it) }
         }
 
-        if (!subCode.isNullOrEmpty()) {
+        if (!subtitleCode.isNullOrEmpty()) {
             // TODO: doesn't support track types, i.e. if there are two caption tracks for the same language
-            val subtitle = subtitles.find { it.code == subCode }
-            subtitle?.toDownloadItem(id)?.let { items.add(it) }
+            val subtitle = subtitles.find { it.code == subtitleCode }
+            subtitle?.toDownloadItem(videoId)?.let { items.add(it) }
         }
 
         return items

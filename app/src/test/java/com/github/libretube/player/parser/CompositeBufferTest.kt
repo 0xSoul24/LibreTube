@@ -90,8 +90,8 @@ class CompositeBufferTest {
         )
 
         val dst = ByteArray(5) { 0 }
-        assertThrows(IndexOutOfBoundsException::class.java, {
+        assertThrows(IndexOutOfBoundsException::class.java) {
             buffer.read(dst, 1, Int.MAX_VALUE - dst.size)
-        })
+        }
     }
 }

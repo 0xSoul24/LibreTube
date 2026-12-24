@@ -83,9 +83,9 @@ fun TextView.setupSubscriptionButton(
                         context.getString(R.string.unsubscribe_snackbar_message, channelName),
                         1000
                     )
-                    .setAction(R.string.undo, {
+                    .setAction(R.string.undo) {
                         setSubscriptionState(true)
-                    }).show()
+                    }.show()
             }
             setSubscriptionState(!subscribed)
         }

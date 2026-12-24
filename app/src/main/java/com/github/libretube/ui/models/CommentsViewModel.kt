@@ -21,10 +21,10 @@ class CommentsViewModel : ViewModel() {
     private var lastOpenedCommentRepliesId: String? = null
     val videoIdLiveData = MutableLiveData<String>()
 
-    val commentsLiveData = videoIdLiveData.switchMap {
+    val commentsLiveData = videoIdLiveData.switchMap { videoId ->
         Pager(PagingConfig(pageSize = 20, enablePlaceholders = false)) {
-            CommentPagingSource(it) {
-                _commentCountLiveData.updateIfChanged(it)
+            CommentPagingSource(videoId) { commentCount ->
+                _commentCountLiveData.updateIfChanged(commentCount)
             }
         }.liveData
     }

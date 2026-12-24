@@ -136,7 +136,7 @@ class PoTokenWebView private constructor(
                 "https://www.youtube.com/api/jnn/v1/GenerateIT",
                 listOf(REQUEST_KEY, botguardResponse)
             )
-            val (integrityToken, expirationTimeInSeconds) = parseIntegrityTokenData(response)
+            val [integrityToken, expirationTimeInSeconds] = parseIntegrityTokenData(response)
 
             // leave 10 minutes of margin just to be sure
             expirationInstant = Instant.now().plusSeconds(expirationTimeInSeconds - 600)

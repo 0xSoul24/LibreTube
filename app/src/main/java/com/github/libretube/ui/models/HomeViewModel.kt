@@ -136,7 +136,7 @@ class HomeViewModel : ViewModel() {
     }
 
     private suspend fun loadWatchingFromDB(): List<StreamItem> {
-        val (videos, _) = runCatching {
+        val [videos, _] = runCatching {
             UserDataRepositoryHelper.userDataRepository.getWatchHistory(
                 20, null,
                 WatchHistoryStatus.ALL

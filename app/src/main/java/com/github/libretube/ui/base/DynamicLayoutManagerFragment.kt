@@ -13,7 +13,7 @@ abstract class DynamicLayoutManagerFragment(@LayoutRes layoutResId: Int) : Fragm
     abstract fun setLayoutManagers(gridItems: Int)
 
     private fun getGridItemsCount(orientation: Int): Int {
-        val (prefKey, defaultValueRes) = when (orientation) {
+        val [prefKey, defaultValueRes] = when (orientation) {
             Configuration.ORIENTATION_PORTRAIT -> PreferenceKeys.GRID_COLUMNS_PORTRAIT to R.integer.grid_items
             else -> PreferenceKeys.GRID_COLUMNS_LANDSCAPE to R.integer.grid_items_landscape
         }

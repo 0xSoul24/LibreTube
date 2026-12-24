@@ -167,7 +167,7 @@ class PlaybackOptionsSheet(
 
     private fun incrementDecrementSemitoneBy(value: Float) {
         var currentSemitone = binding.pitch.value
-        currentSemitone = currentSemitone + value
+        currentSemitone += value
         currentSemitone =
             currentSemitone.coerceIn(-SEMITONES_IN_ONE_OCTAVE, SEMITONES_IN_ONE_OCTAVE)
         changePlaybackPitchInSemitone(currentSemitone)

@@ -402,11 +402,11 @@ class PlaylistFragment : DynamicLayoutManagerFragment(R.layout.fragment_playlist
     private fun removeFromPlaylist(sortedFeedPosition: Int) {
         val playlistAdapter = playlistAdapter ?: return
 
-        val (video, originalPlaylistPosition) = playlistAdapter.currentList[sortedFeedPosition]
+        val (item, originalPlaylistIndex) = playlistAdapter.currentList[sortedFeedPosition]
 
         val updatedList = playlistAdapter.currentList.toMutableList()
         updatedList.removeAt(sortedFeedPosition)
-        val fixedList = fixItemIndices(updatedList, originalPlaylistPosition, -1)
+        val fixedList = fixItemIndices(updatedList, originalPlaylistIndex, -1)
         playlistAdapter.submitList(fixedList)
 
         // try to remove the video from the playlist and show an undo snackbar if successful
@@ -414,11 +414,11 @@ class PlaylistFragment : DynamicLayoutManagerFragment(R.layout.fragment_playlist
             try {
                 PlaylistsHelper.removeFromPlaylist(
                     playlistId,
-                    video.url!!.toID(),
-                    originalPlaylistPosition
+                    item.url!!.toID(),
+                    originalPlaylistIndex
                 )
 
-                val shortTitle = TextUtils.limitTextToLength(video.title.orEmpty(), 50)
+                val shortTitle = TextUtils.limitTextToLength(item.title.orEmpty(), 50)
                 val snackBarText = getString(
                     R.string.successfully_removed_from_playlist,
                     shortTitle
@@ -429,9 +429,9 @@ class PlaylistFragment : DynamicLayoutManagerFragment(R.layout.fragment_playlist
                         .setTextMaxLines(3)
                         .setAction(R.string.undo) {
                             reAddToPlaylist(
-                                video,
+                                item,
                                 sortedFeedPosition,
-                                originalPlaylistPosition
+                                originalPlaylistIndex
                             )
                         }
                         .show()

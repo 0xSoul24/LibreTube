@@ -18,7 +18,6 @@ import com.github.libretube.obj.PreferenceItem
 import com.google.android.material.dialog.MaterialAlertDialogBuilder
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
-import kotlinx.serialization.encodeToString
 import kotlinx.serialization.json.Json
 import kotlinx.serialization.json.JsonNull
 import kotlinx.serialization.json.JsonPrimitive
@@ -54,8 +53,8 @@ class BackupDialog : DialogFragment() {
 
         data object LocalPlaylists : BackupOption(R.string.local_playlists, onSelected = {
             it.localPlaylists = Database.localPlaylistsDao().getAll()
-            it.playlists = it.localPlaylists?.map { (playlist, playlistVideos) ->
-                val videos = playlistVideos.map { item ->
+            it.playlists = it.localPlaylists?.map { (playlist, videos) ->
+                val videos = videos.map { item ->
                     "${ShareDialog.YOUTUBE_FRONTEND_URL}/watch?v=${item.videoId}"
                 }
                 PipedImportPlaylist(playlist.name, "playlist", "private", videos)

@@ -92,7 +92,7 @@ class LibraryFragment : DynamicLayoutManagerFragment(R.layout.fragment_library) 
         }
 
         val navBarItems = NavBarHelper.getNavBarItemPreference(requireContext())
-        if (navBarItems.any { (itemId, isVisible) -> isVisible && itemId == R.id.downloadsFragment }) {
+        if (navBarItems.any { [itemId, isVisible] -> isVisible && itemId == R.id.downloadsFragment }) {
             binding.downloads.isGone = true
         }
 

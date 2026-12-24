@@ -40,7 +40,7 @@ class PoTokenGenerator : PoTokenProvider {
      * [PoTokenGenerator.getWebClientPoToken] was called
      */
     private fun getWebClientPoToken(videoId: String, forceRecreate: Boolean): PoTokenResult {
-        val (poTokenGenerator, visitorData, hasBeenRecreated) =
+        val [poTokenGenerator, visitorData, hasBeenRecreated] =
             synchronized(WebPoTokenGenLock) {
                 val shouldRecreate = webPoTokenGenerator == null || forceRecreate || webPoTokenGenerator!!.isExpired()
 

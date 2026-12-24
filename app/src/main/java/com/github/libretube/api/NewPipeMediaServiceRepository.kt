@@ -255,7 +255,7 @@ fun String.toListLinkHandler() = with(JsonHelper.json.decodeFromString<TabData>(
 
 class NewPipeMediaServiceRepository : MediaServiceRepository {
     init {
-        YoutubeStreamExtractor.setPoTokenProvider(PoTokenGenerator());
+        YoutubeStreamExtractor.setPoTokenProvider(PoTokenGenerator())
     }
 
     // see https://github.com/TeamNewPipe/NewPipeExtractor/tree/dev/extractor/src/main/java/org/schabi/newpipe/extractor/services/youtube/extractors/kiosk
@@ -293,7 +293,7 @@ class NewPipeMediaServiceRepository : MediaServiceRepository {
                 RetrofitInstance.externalApi.getVotes(videoId).dislikes
             }.getOrElse { -1 } else -1
         }
-        val (resp, dislikes) = Pair(respAsync.await(), dislikesAsync.await())
+        val [resp, dislikes] = Pair(respAsync.await(), dislikesAsync.await())
 
         Streams(
             title = resp.name,
@@ -335,7 +335,7 @@ class NewPipeMediaServiceRepository : MediaServiceRepository {
                 )
             },
             audioStreams = resp.audioStreams.map { it.toPipedStream() },
-            videoStreams = resp.videoOnlyStreams.map { it.toPipedStream().copy(videoOnly = true,) },
+            videoStreams = resp.videoOnlyStreams.map { it.toPipedStream().copy(videoOnly = true) },
                     //+ resp.videoStreams.map { it.toPipedStream().copy(videoOnly = false) },
             previewFrames = resp.previewFrames.map {
                 PreviewFrames(
@@ -438,7 +438,7 @@ class NewPipeMediaServiceRepository : MediaServiceRepository {
     override suspend fun getChannelTab(data: String, nextPage: String?): ChannelTabResponse {
         val linkListHandler = data.toListLinkHandler()
 
-        val (items, newNextPage, sort) = if (nextPage == null) {
+        val [items, newNextPage, sort] = if (nextPage == null) {
             val resp = ChannelTabInfo.getInfo(NewPipeExtractorInstance.extractor, linkListHandler)
             Triple(resp.relatedItems, resp.nextPage, resp.sortOptionPages)
         } else {

@@ -47,7 +47,7 @@ class MainSettings : BasePreferenceFragment() {
             "audio_video" to R.id.action_global_audioVideoSettings,
             "notifications" to R.id.action_global_notificationSettings,
             "backup_restore" to R.id.action_global_backupRestoreSettings
-        ).forEach { (preferenceKey, actionId) ->
+        ).forEach { [preferenceKey, actionId] ->
             findPreference<Preference>(preferenceKey)?.setOnPreferenceClickListener { _ ->
                 findNavController().navigate(actionId)
                 true

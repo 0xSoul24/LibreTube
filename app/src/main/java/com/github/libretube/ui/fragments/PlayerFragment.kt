@@ -180,11 +180,7 @@ class PlayerFragment : Fragment(R.layout.fragment_player), CustomPlayerCallback 
             }
 
             override fun onKeyUp(keyCode: Int, event: KeyEvent): Boolean {
-                if (_binding?.player?.onKeyUp(keyCode, event) == true) {
-                    return true
-                }
-
-                return super.onKeyUp(keyCode, event)
+                return _binding?.player?.onKeyUp(keyCode, event) == true || super.onKeyUp(keyCode, event)
             }
         }
     }
@@ -545,7 +541,7 @@ class PlayerFragment : Fragment(R.layout.fragment_player), CustomPlayerCallback 
     }
 
     private fun attachToPlayerService(playerData: PlayerData, startNewSession: Boolean) {
-        val (serviceClass, args) = if (isOffline) {
+        val [serviceClass, args] = if (isOffline) {
             val isNoInternet = activity is NoInternetActivity
 
             OfflinePlayerService::class.java to bundleOf(
@@ -1056,7 +1052,7 @@ class PlayerFragment : Fragment(R.layout.fragment_player), CustomPlayerCallback 
         )
 
         if (segmentData != null && commonPlayerViewModel.isMiniPlayerVisible.value != true) {
-            val (segment, sbSkipOption) = segmentData
+            val [segment, sbSkipOption] = segmentData
 
             val autoSkipTemporarilyDisabled =
                 !binding.player.sponsorBlockAutoSkip && sbSkipOption != SbSkipOptions.OFF

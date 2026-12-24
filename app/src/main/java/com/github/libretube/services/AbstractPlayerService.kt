@@ -300,7 +300,7 @@ abstract class AbstractPlayerService : MediaLibraryService(), MediaLibrarySessio
     private fun checkForSegments() {
         handler.postDelayed(this::checkForSegments, 100)
 
-        val (currentSegment, sbSkipOption) = exoPlayer?.getCurrentSegment(
+        val [currentSegment, sbSkipOption] = exoPlayer?.getCurrentSegment(
             sponsorBlockSegments,
             sponsorBlockConfig
         ) ?: return
@@ -574,9 +574,7 @@ abstract class AbstractPlayerService : MediaLibraryService(), MediaLibrarySessio
         }
 
         override fun isCommandAvailable(command: Int): Boolean {
-            if (command == COMMAND_SEEK_TO_NEXT || command == COMMAND_SEEK_TO_PREVIOUS) return true
-
-            return super.isCommandAvailable(command)
+            return command == COMMAND_SEEK_TO_NEXT || command == COMMAND_SEEK_TO_PREVIOUS || super.isCommandAvailable(command)
         }
     }
 

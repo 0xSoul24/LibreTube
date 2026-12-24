@@ -56,7 +56,7 @@ class AddToPlaylistDialog : DialogFragment() {
             viewModel.onAddToPlaylist(selectedItemPosition)
         }
 
-        viewModel.uiState.observe(this) { (lastSelectedPlaylistId, playlists, msg, saved) ->
+        viewModel.uiState.observe(this) { (lastSelectedPlaylistId, playlists, message, saved) ->
             binding.playlistsSpinner.items =
                 playlists
                     .mapNotNull { it.name }
@@ -77,7 +77,7 @@ class AddToPlaylistDialog : DialogFragment() {
                     .takeIf { it >= 0 } ?: 0
             }
 
-            msg?.let {
+            message?.let {
                 with(binding.root.context) {
                     Toast.makeText(this, getString(it.resId, it.formatArgs), Toast.LENGTH_SHORT)
                         .show()

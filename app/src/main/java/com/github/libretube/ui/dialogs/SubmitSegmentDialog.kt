@@ -112,7 +112,7 @@ class SubmitSegmentDialog : DialogFragment() {
         requireDialog().dismiss()
     }
 
-    private suspend fun voteForSegment() {
+    private fun voteForSegment() {
         val binding = _binding ?: return
         val context = requireContext().applicationContext
 
@@ -162,7 +162,7 @@ class SubmitSegmentDialog : DialogFragment() {
 
             binding.segmentsDropdown.items = segments.map {
                 val (start, end) = it.segmentStartAndEnd
-                val (startStr, endStr) = DateUtils.formatElapsedTime(start.toLong()) to
+                val [startStr, endStr] = DateUtils.formatElapsedTime(start.toLong()) to
                         DateUtils.formatElapsedTime(end.toLong())
                 "${it.category} ($startStr - $endStr)"
             }

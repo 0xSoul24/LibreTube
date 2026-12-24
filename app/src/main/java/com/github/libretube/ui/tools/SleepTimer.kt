@@ -65,7 +65,7 @@ object SleepTimer {
         val fadeOutDuration = FADE_OUT_START_SECONDS * DateUtils.SECOND_IN_MILLIS
 
         // Smooth exponential fade out during last 10 seconds
-        if (timeLeftMillis > 0 && timeLeftMillis <= fadeOutDuration) {
+        if (timeLeftMillis in 1..fadeOutDuration) {
             val progress = (timeLeftMillis / fadeOutDuration.toFloat()).coerceIn(0f, 1f)
             val volume = progress.pow(2.0f) // Quadratic curve for natural fade
             handler.post {

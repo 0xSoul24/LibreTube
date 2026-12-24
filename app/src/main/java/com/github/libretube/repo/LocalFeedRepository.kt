@@ -34,7 +34,7 @@ class LocalFeedRepository : FeedRepository {
             ContentFilter.LIVESTREAMS to ChannelTabs.LIVESTREAMS,
             ContentFilter.VIDEOS to ChannelTabs.VIDEOS,
             ContentFilter.SHORTS to ChannelTabs.SHORTS
-        ).mapNotNull { (filter, tab) ->
+        ).mapNotNull { [filter, tab] ->
             if (filter.isEnabled) tab else null
         }.toTypedArray()
 
@@ -109,7 +109,7 @@ class LocalFeedRepository : FeedRepository {
                 channelExtractionCount.set(0)
             }
 
-            val (channels, collectedFeedItems) = channelIdChunk.parallelMap { channelId ->
+            val [channels, collectedFeedItems] = channelIdChunk.parallelMap { channelId ->
                 try {
                     getRelatedStreams(channelId, minimumDateMillis).also {
                         if (it.second.isNotEmpty())

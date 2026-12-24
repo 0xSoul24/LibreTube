@@ -7,7 +7,7 @@ import androidx.room.Query
 import androidx.room.Update
 import com.github.libretube.db.obj.SubscriptionGroup
 
-@Dao()
+@Dao
 interface SubscriptionGroupsDao {
     @Query("SELECT * FROM subscriptionGroups ORDER BY `index` ASC")
     suspend fun getAll(): List<SubscriptionGroup>

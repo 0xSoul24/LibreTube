@@ -130,7 +130,7 @@ class EditChannelGroupSheet : ExpandedBottomSheet(R.layout.dialog_edit_channel_g
             val name = groupName.text.toString()
             groupName.error = getGroupNameError(name)
 
-            confirm.isEnabled = groupName.error == null && !channelsInGroup.isEmpty()
+            confirm.isEnabled = groupName.error == null && channelsInGroup.isNotEmpty()
         }
     }
 

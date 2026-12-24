@@ -48,7 +48,7 @@ class SabrManifest(
                 AdaptationSet(C.TRACK_TYPE_VIDEO, streams.map {
                     Representation(it)
                 })
-            };
+            }
 
         val audioAdaptationSets = streams.audioStreams.groupBy { it.mimeType + it.audioTrackId }
             .map { (_, streams) ->

@@ -47,7 +47,6 @@ import com.github.libretube.helpers.DownloadHelper.getNotificationId
 import com.github.libretube.helpers.ImageHelper
 import com.github.libretube.helpers.NetworkHelper
 import com.github.libretube.helpers.PlayerHelper
-import com.github.libretube.helpers.ProxyHelper
 import com.github.libretube.obj.DownloadStatus
 import com.github.libretube.parcelable.DownloadData
 import com.github.libretube.receivers.NotificationReceiver
@@ -198,12 +197,12 @@ class DownloadService : LifecycleService() {
         )
         Database.downloadDao().insertDownload(download)
 
-        for (chapter in streams.chapters) {
+        for ((title, image, start) in streams.chapters) {
             val downloadChapter = DownloadChapter(
                 videoId = videoId,
-                name = chapter.title,
-                start = chapter.start,
-                thumbnailUrl = chapter.image
+                name = title,
+                start = start,
+                thumbnailUrl = image
             )
             Database.downloadDao().insertDownloadChapter(downloadChapter)
         }

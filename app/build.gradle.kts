@@ -22,7 +22,7 @@ keyPassword=my_key_password
  */
 
 val keystoreProperties = Properties()
-val keystoreFileExists = rootProject.file("keystore.properties").exists();
+val keystoreFileExists = rootProject.file("keystore.properties").exists()
 if (keystoreFileExists) {
     keystoreProperties.load(rootProject.file("keystore.properties").inputStream())
 }

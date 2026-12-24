@@ -27,7 +27,7 @@ class ParserTest {
             Pair(byteArrayOf(0xFF.toByte(), 0x7F, 0xFF.toByte(), 0xFF.toByte(), 0xFF.toByte()), 4294967167u)
         )
 
-        for ((data, expected) in testCases) {
+        for ([data, expected] in testCases) {
             val parser = UmpParser(data)
             val result = parser.readVarint()
             assertEquals("Failed for input: ${data.joinToString { it.toString() }}", expected, result)

@@ -50,23 +50,23 @@ class PlaylistAdapter(
     }
 
     override fun onBindViewHolder(holder: PlaylistViewHolder, position: Int) {
-        val (streamItem, _) = getItem(position)!!
-        val videoId = streamItem.url!!.toID()
+        val (item, originalPlaylistIndex) = getItem(position)!!
+        val videoId = item.url!!.toID()
 
         holder.binding.apply {
-            videoTitle.text = streamItem.title
-            videoInfo.text = TextUtils.formatViewsString(root.context, streamItem.views ?: -1, streamItem.uploaded)
+            videoTitle.text = item.title
+            videoInfo.text = TextUtils.formatViewsString(root.context, item.views ?: -1, item.uploaded)
             videoInfo.maxLines = 2
 
             // piped does not load channel avatars for playlist views
             channelImageContainer.isGone = true
-            channelName.text = streamItem.uploaderName
+            channelName.text = item.uploaderName
 
-            ImageHelper.loadImage(streamItem.thumbnail, thumbnail)
-            thumbnailDuration.setFormattedDuration(streamItem.duration ?: -1, streamItem.isShort, streamItem.uploaded)
+            ImageHelper.loadImage(item.thumbnail, thumbnail)
+            thumbnailDuration.setFormattedDuration(item.duration ?: -1, item.isShort, item.uploaded)
 
             root.setOnClickListener {
-                onVideoClick(streamItem)
+                onVideoClick(item)
             }
 
             val activity = (root.context as BaseActivity)
@@ -80,7 +80,7 @@ class PlaylistAdapter(
                 }
                 VideoOptionsBottomSheet().apply {
                     arguments = bundleOf(
-                        IntentData.streamItem to streamItem,
+                        IntentData.streamItem to item,
                         IntentData.playlistId to playlistId
                     )
                 }
@@ -88,13 +88,13 @@ class PlaylistAdapter(
                 true
             }
 
-            if (!streamItem.uploaderUrl.isNullOrBlank()) {
+            if (!item.uploaderUrl.isNullOrBlank()) {
                 channelContainer.setOnClickListener {
-                    NavigationHelper.navigateChannel(root.context, streamItem.uploaderUrl)
+                    NavigationHelper.navigateChannel(root.context, item.uploaderUrl)
                 }
             }
 
-            streamItem.duration?.let { watchProgress.setWatchProgressLength(videoId, it) }
+            item.duration?.let { watchProgress.setWatchProgressLength(videoId, it) }
 
             CoroutineScope(Dispatchers.IO).launch {
                 val isDownloaded =

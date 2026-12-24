@@ -64,7 +64,7 @@ class SabrDataSource(
     ): Int {
         assert(data != null)
         if (length == 0) {
-            return 0;
+            return 0
         }
 
         if (!data!!.hasRemaining()) {

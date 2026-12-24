@@ -128,10 +128,10 @@ object PreferenceHelper {
                 "sb_skip_manually",
                 "download_location",
                 "download_folder",
-            ).map { key -> remove(key) }
+            ).forEach { key -> remove(key) }
         },
         PreferenceMigration(3, 4) {
-            listOf("video_codecs", "audio_codecs").map { remove(it) }
+            listOf("video_codecs", "audio_codecs").forEach { remove(it) }
         },
         PreferenceMigration(4, 5) {
             remove("remember_playback_speed")
@@ -339,7 +339,7 @@ object PreferenceHelper {
     }
 
     fun getTrendingRegion(context: Context): String {
-        val regionPref = PreferenceHelper.getString(PreferenceKeys.REGION, "sys")
+        val regionPref = getString(PreferenceKeys.REGION, "sys")
 
         // get the system default country if auto region selected
         return if (regionPref == "sys") {

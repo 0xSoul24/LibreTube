@@ -36,7 +36,6 @@ import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
-import kotlinx.serialization.encodeToString
 
 class SearchResultsAdapter(
     private val timeStamp: Long = 0
@@ -141,7 +140,7 @@ class SearchResultsAdapter(
             }
 
             CoroutineScope(Dispatchers.IO).launch {
-                DeArrowUtil.deArrowVideoId(videoId)?.let { (title, thumbnail) ->
+                DeArrowUtil.deArrowVideoId(videoId)?.let { [title, thumbnail] ->
                     withContext(Dispatchers.Main) {
                         if (title != null) binding.videoTitle.text = title
                         if (thumbnail != null) ImageHelper.loadImage(thumbnail, binding.thumbnail)

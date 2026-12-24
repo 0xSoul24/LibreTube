@@ -1,6 +1,5 @@
 package com.github.libretube.helpers
 
-import com.github.libretube.constants.PreferenceKeys
 import okhttp3.HttpUrl.Companion.toHttpUrlOrNull
 
 object ProxyHelper {

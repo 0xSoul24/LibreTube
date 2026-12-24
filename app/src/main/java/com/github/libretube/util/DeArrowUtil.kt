@@ -41,7 +41,7 @@ object DeArrowUtil {
         if (!PreferenceHelper.getBoolean(PreferenceKeys.DEARROW, false)) return streams
 
         val data = fetchDeArrowContent(vidId) ?: return streams
-        val (newTitle, newThumbnail) = extractTitleAndThumbnail(data)
+        val [newTitle, newThumbnail] = extractTitleAndThumbnail(data)
 
         if (newTitle != null) streams.title = newTitle
         if (newThumbnail != null) streams.thumbnailUrl = newThumbnail

@@ -22,7 +22,7 @@ class NavBarOptionsDialog : DialogFragment() {
         val binding = SimpleOptionsRecyclerBinding.inflate(layoutInflater)
         val options = NavBarHelper.getNavBarItemPreference(requireContext())
         val adapter = NavBarOptionsAdapter(
-            options.map { (itemId, isVisible) ->
+            options.map { [itemId, isVisible] ->
                 NavBarItem(
                     itemId,
                     NavBarHelper.getNavBarItemTitle(requireContext(), itemId),
