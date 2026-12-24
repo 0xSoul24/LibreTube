@@ -204,6 +204,10 @@ protobuf {
                 //TODO: only generate kotlin code
                 id("java") {
                     option("lite")
+                    // The plugin registers the task's base directory as the source root, but generates into
+                    // a "java" subdirectory by default. The IDE can't resolve the classes in that case,
+                    // as their package doesn't match their directory.
+                    outputSubDir = ""
                 }
 //                id("kotlin") {
 //                    option("lite")
