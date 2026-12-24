@@ -15,8 +15,10 @@
 
         <com.google.android.material.textfield.TextInputEditText
             android:id="@+id/group_name"
+            android:importantForAutofill="no"
             android:layout_width="match_parent"
-            android:layout_height="wrap_content" />
+            android:layout_height="wrap_content"
+            android:inputType="text" />
 
     </com.google.android.material.textfield.TextInputLayout>
 
@@ -36,8 +38,10 @@
 
             <com.google.android.material.textfield.TextInputEditText
                 android:id="@+id/search_input"
+                android:importantForAutofill="no"
                 android:layout_width="match_parent"
-                android:layout_height="wrap_content" />
+                android:layout_height="wrap_content"
+                android:inputType="text" />
 
         </com.google.android.material.textfield.TextInputLayout>
 

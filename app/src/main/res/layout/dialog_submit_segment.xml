@@ -33,6 +33,7 @@
 
                 <com.google.android.material.textfield.TextInputEditText
                     android:id="@+id/start_time"
+                    android:importantForAutofill="no"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:digits="0123456789.:"
@@ -56,6 +57,7 @@
 
                 <com.google.android.material.textfield.TextInputEditText
                     android:id="@+id/end_time"
+                    android:importantForAutofill="no"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:digits="0123456789.:,"
