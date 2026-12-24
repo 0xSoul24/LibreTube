@@ -42,7 +42,10 @@ fun TextView.setupSubscriptionButton(
     }
 
     CoroutineScope(Dispatchers.IO).launch {
-        subscribed = isSubscribed ?: SubscriptionHelper.isSubscribed(channelId) ?: false
+        // could fail if the sync server is not reachable
+        subscribed = isSubscribed
+            ?: runCatching { SubscriptionHelper.isSubscribed(channelId) }.getOrNull()
+            ?: false
 
         withContext(Dispatchers.Main) {
             updateUIStateAndNotifyObservers()

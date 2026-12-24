@@ -197,7 +197,7 @@ open class OnlinePlayerService : AbstractPlayerService() {
             exoPlayer?.seekTo(seekToPositionMs)
         } else if (watchPositionsEnabled) {
             scope.launch(Dispatchers.IO) {
-                UserDataRepositoryHelper.userDataRepository.getFromWatchHistory(videoId)?.metadata?.positionMillis?.let {
+                DatabaseHelper.getWatchPosition(videoId)?.let {
                     if (!DatabaseHelper.isVideoWatched(it, streams?.duration)) {
                         withContext(Dispatchers.Main) { exoPlayer?.seekTo(it) }
                     }
