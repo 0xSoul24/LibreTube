@@ -57,7 +57,7 @@
     <string name="app_icon">Piktograma</string>
     <string name="enabled">Įjungta</string>
     <string name="playOnBackground">Groti fone</string>
-    <string name="update_available">Yra galima versija %1$s</string>
+    <string name="update_available">Yra galimas atnaujinimas</string>
     <string name="appearance">Išvaizda</string>
     <string name="update_summary">Tikrinti, ar yra atnaujinimų</string>
     <string name="app_uptodate">Įdiegta naujausia versija.</string>

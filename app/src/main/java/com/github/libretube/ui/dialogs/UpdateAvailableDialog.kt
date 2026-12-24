@@ -27,8 +27,12 @@ class UpdateAvailableDialog : DialogFragment() {
 
     override fun onCreateDialog(savedInstanceState: Bundle?): Dialog {
         return MaterialAlertDialogBuilder(requireContext())
-            // only some of the translations contain the version
-            .setTitle(getString(R.string.update_available).format(version.orEmpty()))
+            .setTitle(
+                listOfNotNull(
+                    getString(R.string.update_available),
+                    version?.takeIf { it.isNotBlank() }
+                ).joinToString(": ")
+            )
             .setMessage(changelog)
             .setPositiveButton(R.string.download) { _, _ ->
                 releaseUrl?.let {
