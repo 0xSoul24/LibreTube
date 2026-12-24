@@ -44,11 +44,6 @@ android {
         resValue("string", "app_name", "LibreTube")
     }
 
-    ksp {
-        arg("room.schemaLocation", "$projectDir/schemas")
-        arg("exportSchema", "true")
-    }
-
     viewBinding {
         enable = true
     }
@@ -88,18 +83,9 @@ android {
         targetCompatibility = JavaVersion.VERSION_17
     }
 
-    kotlin {
-        compilerOptions {
-            jvmTarget = JvmTarget.JVM_17
-            javaParameters = true
-        }
-    }
-
     packaging {
         jniLibs.excludes.add("lib/armeabi-v7a/*_neon.so")
     }
-
-    tasks.register("testClasses")
 
     lint {
         abortOnError = false
@@ -119,11 +105,28 @@ android {
     }
 
     // language preference for Android 13 and above
+    @Suppress("UnstableApiUsage")
     androidResources {
         generateLocaleConfig = true
     }
 
     namespace = "com.github.libretube"
+}
+
+kotlin {
+    compilerOptions {
+        jvmTarget = JvmTarget.JVM_17
+        javaParameters = true
+    }
+}
+
+ksp {
+    arg("room.schemaLocation", "$projectDir/schemas")
+    arg("exportSchema", "true")
+}
+
+tasks.register("testClasses") {
+    description = "Empty placeholder for IDEs that expect this task to exist."
 }
 
 dependencies {

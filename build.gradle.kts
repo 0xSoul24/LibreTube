@@ -7,16 +7,18 @@ plugins {
 }
 
 tasks.register<Delete>("clean") {
+    description = "Deletes the build directory of the root project."
     delete(rootProject.layout.buildDirectory)
 }
 
 // this builds the list of languages to use for Android versions below 13
 tasks.register("buildLanguages") {
+    description = "Generates the list of available languages for Android versions below 13."
     val projectDirectory = layout.projectDirectory
 
     // reference: https://docs.gradle.org/current/userguide/working_with_files.html
     val resPath = projectDirectory.file("app/src/main/res")
-    val locales = resPath.asFile.listFiles()
+    val locales = resPath.asFile.listFiles()!!
         .filter {
             it.nameWithoutExtension.startsWith("values-") && File(
                 it,
