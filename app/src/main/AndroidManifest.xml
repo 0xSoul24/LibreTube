@@ -21,6 +21,8 @@
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
     <uses-permission android:name="android.permission.WAKE_LOCK" />
 
+    <!-- DiscouragedApi: the orientation is locked until BaseActivity applies the orientation chosen by
+         the user, as activities would briefly rotate when being opened otherwise -->
     <application
         android:name=".LibreTubeApp"
         android:allowBackup="true"
@@ -36,6 +38,7 @@
         android:supportsRtl="true"
         android:theme="@style/BaseTheme"
         android:memtagMode="async"
+        tools:ignore="DiscouragedApi"
         tools:targetApi="tiramisu">
 
         <activity
@@ -151,15 +154,11 @@
 
         <activity-alias
             android:name=".Default"
-            android:configChanges="keyboard|keyboardHidden|screenSize|smallestScreenSize|screenLayout|orientation|uiMode"
             android:enabled="true"
             android:exported="true"
             android:icon="@mipmap/ic_launcher"
             android:roundIcon="@mipmap/ic_launcher_round"
-            android:supportsPictureInPicture="true"
-            android:targetActivity=".ui.activities.MainActivity"
-            android:theme="@style/SplashScreenTheme"
-            android:windowSoftInputMode="adjustPan">
+            android:targetActivity=".ui.activities.MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
 
@@ -170,15 +169,11 @@
 
         <activity-alias
             android:name=".IconGradient"
-            android:configChanges="keyboard|keyboardHidden|screenSize|smallestScreenSize|screenLayout|orientation|uiMode"
             android:enabled="false"
             android:exported="true"
             android:icon="@mipmap/ic_gradient"
             android:roundIcon="@mipmap/ic_gradient_round"
-            android:supportsPictureInPicture="true"
-            android:targetActivity=".ui.activities.MainActivity"
-            android:theme="@style/SplashScreenTheme"
-            android:windowSoftInputMode="adjustPan">
+            android:targetActivity=".ui.activities.MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
 
@@ -190,15 +185,11 @@
 
         <activity-alias
             android:name=".DefaultLight"
-            android:configChanges="keyboard|keyboardHidden|screenSize|smallestScreenSize|screenLayout|orientation|uiMode"
             android:enabled="false"
             android:exported="true"
             android:icon="@mipmap/ic_launcher_light"
             android:roundIcon="@mipmap/ic_launcher_light_round"
-            android:supportsPictureInPicture="true"
-            android:targetActivity=".ui.activities.MainActivity"
-            android:theme="@style/SplashScreenTheme"
-            android:windowSoftInputMode="adjustPan">
+            android:targetActivity=".ui.activities.MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
 
@@ -210,15 +201,11 @@
 
         <activity-alias
             android:name=".IconFire"
-            android:configChanges="keyboard|keyboardHidden|screenSize|smallestScreenSize|screenLayout|orientation|uiMode"
             android:enabled="false"
             android:exported="true"
             android:icon="@mipmap/ic_fire"
             android:roundIcon="@mipmap/ic_fire_round"
-            android:supportsPictureInPicture="true"
-            android:targetActivity=".ui.activities.MainActivity"
-            android:theme="@style/SplashScreenTheme"
-            android:windowSoftInputMode="adjustPan">
+            android:targetActivity=".ui.activities.MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
 
@@ -230,15 +217,11 @@
 
         <activity-alias
             android:name=".IconFlame"
-            android:configChanges="keyboard|keyboardHidden|screenSize|smallestScreenSize|screenLayout|orientation|uiMode"
             android:enabled="false"
             android:exported="true"
             android:icon="@mipmap/ic_flame"
             android:roundIcon="@mipmap/ic_flame_round"
-            android:supportsPictureInPicture="true"
-            android:targetActivity=".ui.activities.MainActivity"
-            android:theme="@style/SplashScreenTheme"
-            android:windowSoftInputMode="adjustPan">
+            android:targetActivity=".ui.activities.MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
 
@@ -250,15 +233,11 @@
 
         <activity-alias
             android:name=".IconShaped"
-            android:configChanges="keyboard|keyboardHidden|screenSize|smallestScreenSize|screenLayout|orientation|uiMode"
             android:enabled="false"
             android:exported="true"
             android:icon="@mipmap/ic_shaped"
             android:roundIcon="@mipmap/ic_shaped_round"
-            android:supportsPictureInPicture="true"
-            android:targetActivity=".ui.activities.MainActivity"
-            android:theme="@style/SplashScreenTheme"
-            android:windowSoftInputMode="adjustPan">
+            android:targetActivity=".ui.activities.MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />
@@ -268,15 +247,11 @@
 
         <activity-alias
             android:name=".IconTorch"
-            android:configChanges="keyboard|keyboardHidden|screenSize|smallestScreenSize|screenLayout|orientation|uiMode"
             android:enabled="false"
             android:exported="true"
             android:icon="@mipmap/ic_torch"
             android:roundIcon="@mipmap/ic_torch_round"
-            android:supportsPictureInPicture="true"
-            android:targetActivity=".ui.activities.MainActivity"
-            android:theme="@style/SplashScreenTheme"
-            android:windowSoftInputMode="adjustPan">
+            android:targetActivity=".ui.activities.MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
 
@@ -288,15 +263,11 @@
 
         <activity-alias
             android:name=".IconLegacy"
-            android:configChanges="keyboard|keyboardHidden|screenSize|smallestScreenSize|screenLayout|orientation|uiMode"
             android:enabled="false"
             android:exported="true"
             android:icon="@mipmap/ic_legacy"
             android:roundIcon="@mipmap/ic_legacy_round"
-            android:supportsPictureInPicture="true"
-            android:targetActivity=".ui.activities.MainActivity"
-            android:theme="@style/SplashScreenTheme"
-            android:windowSoftInputMode="adjustPan">
+            android:targetActivity=".ui.activities.MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
 
@@ -308,15 +279,11 @@
 
         <activity-alias
             android:name=".IconBird"
-            android:configChanges="keyboard|keyboardHidden|screenSize|smallestScreenSize|screenLayout|orientation|uiMode"
             android:enabled="false"
             android:exported="true"
             android:icon="@mipmap/ic_bird"
             android:roundIcon="@mipmap/ic_bird_round"
-            android:supportsPictureInPicture="true"
-            android:targetActivity=".ui.activities.MainActivity"
-            android:theme="@style/SplashScreenTheme"
-            android:windowSoftInputMode="adjustPan">
+            android:targetActivity=".ui.activities.MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
 
@@ -337,8 +304,9 @@
                 <data android:mimeType="text/plain" />
             </intent-filter>
 
+            <!-- autoVerify is disabled because we don't own any of the domains below -->
             <!-- YouTube -->
-            <intent-filter>
+            <intent-filter android:autoVerify="false">
                 <action android:name="android.intent.action.VIEW" />
 
                 <category android:name="android.intent.category.DEFAULT" />
@@ -370,7 +338,7 @@
             </intent-filter>
 
             <!-- Support being detected as media player -->
-            <intent-filter>
+            <intent-filter android:autoVerify="false">
                 <action android:name="android.intent.action.VIEW" />
                 <action android:name="android.media.action.MEDIA_PLAY_FROM_SEARCH" />
                 <action android:name="android.nfc.action.NDEF_DISCOVERED" />
@@ -385,7 +353,7 @@
             </intent-filter>
 
             <!-- Piped filter -->
-            <intent-filter>
+            <intent-filter android:autoVerify="false">
                 <action android:name="android.intent.action.VIEW" />
                 <action android:name="android.media.action.MEDIA_PLAY_FROM_SEARCH" />
                 <action android:name="android.nfc.action.NDEF_DISCOVERED" />
