@@ -521,6 +521,7 @@
     <string name="delete_playlist_include_vidoes">هەروەها هەموو ڤیدیۆکان لە پلەیلیستەکە بسڕەوە؟</string>
     <plurals name="minutes_left">
         <item quantity="one">%d خولەک ماوە</item>
+        <item quantity="other">%d خولەک ماوە</item>
     </plurals>
     <string name="gaming">یاریکردن</string>
     <string name="podcasts">پۆدکاستەکان</string>
@@ -536,7 +537,7 @@
     <string name="comment_pinned">پین کراوە</string>
     <string name="category_hook">قولاب/سڵاوکردن</string>
     <plurals name="sleep_timer_chip_minutes">
-        <item quantity="one">d% خولەک</item>
-        <item quantity="other">d% خولەک</item>
+        <item quantity="one">%d خولەک</item>
+        <item quantity="other">%d خولەک</item>
     </plurals>
 </resources>

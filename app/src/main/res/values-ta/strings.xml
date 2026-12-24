@@ -526,7 +526,7 @@
         <item quantity="other">%d மணித்துளி மீதமுள்ளன</item>
     </plurals>
     <plurals name="sleep_timer_chip_minutes">
-        <item quantity="one">தூக்க_டைமர்_சிப்_நிமிடங்கள்</item>
+        <item quantity="one">%dmin</item>
         <item quantity="other">%dmin</item>
     </plurals>
     <string name="include_timestamp_in_filename">கோப்பு பெயரில் நேர முத்திரையைச் சேர்க்கவும்</string>
