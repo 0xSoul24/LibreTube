@@ -63,6 +63,8 @@ abstract class AbstractPlayerService : MediaLibraryService(), MediaLibrarySessio
     var isTransitioning = false
         private set
 
+    private var isStopped = false
+
     val handler = Handler(Looper.getMainLooper())
 
     // SponsorBlock Segment data
@@ -129,7 +131,7 @@ abstract class AbstractPlayerService : MediaLibraryService(), MediaLibrarySessio
             }
 
             STOP_SERVICE_ACTION -> {
-                onDestroy()
+                stopPlayerService()
             }
 
             RUN_PLAYER_COMMAND_ACTION -> {
@@ -334,7 +336,7 @@ abstract class AbstractPlayerService : MediaLibraryService(), MediaLibrarySessio
             }
 
             PlayerEvent.Stop -> {
-                onDestroy()
+                stopPlayerService()
             }
 
             else -> Unit
@@ -362,8 +364,10 @@ abstract class AbstractPlayerService : MediaLibraryService(), MediaLibrarySessio
         get() =
             (PlayerHelper.watchPositionsAudio && isAudioOnlyPlayer) || (PlayerHelper.watchPositionsVideo && !isAudioOnlyPlayer)
 
+    // Reject connections while the service is stopping, as the session is about to be released.
+    // The controller then retries to connect, and thus gets the session of a new service.
     override fun onGetSession(controllerInfo: MediaSession.ControllerInfo): MediaLibrarySession? =
-        mediaLibrarySession
+        mediaLibrarySession.takeIf { !isStopped }
 
     override fun onCreate() {
         super.onCreate()
@@ -382,10 +386,10 @@ abstract class AbstractPlayerService : MediaLibraryService(), MediaLibrarySessio
         session: MediaSession,
         controller: MediaSession.ControllerInfo
     ): MediaSession.ConnectionResult {
-        val connectionResult = super.onConnect(session, controller)
-
+        // the result of super.onConnect() doesn't contain any commands in recent media3 versions,
+        // hence the default commands must be used explicitly
         val mediaNotificationSessionCommands =
-            connectionResult.availableSessionCommands.buildUpon()
+            MediaSession.ConnectionResult.DEFAULT_SESSION_AND_LIBRARY_COMMANDS.buildUpon()
                 .also { builder ->
                     builder.addSessionCommands(
                         listOf(
@@ -398,7 +402,7 @@ abstract class AbstractPlayerService : MediaLibraryService(), MediaLibrarySessio
                 }
                 .build()
 
-        val playerCommands = connectionResult.availablePlayerCommands.buildUpon()
+        val playerCommands = MediaSession.ConnectionResult.DEFAULT_PLAYER_COMMANDS.buildUpon()
             .add(Player.COMMAND_SEEK_TO_NEXT)
             .add(Player.COMMAND_SEEK_TO_PREVIOUS)
             .build()
@@ -433,7 +437,7 @@ abstract class AbstractPlayerService : MediaLibraryService(), MediaLibrarySessio
         } catch (e: Exception) {
             Log.e(TAG(), "failed to start media library session because it already exists")
             e.printStackTrace()
-            onDestroy()
+            stopPlayerService()
         }
     }
 
@@ -491,6 +495,20 @@ abstract class AbstractPlayerService : MediaLibraryService(), MediaLibrarySessio
     }
 
     override fun onDestroy() {
+        stopPlayerService()
+        super.onDestroy()
+    }
+
+    /**
+     * Release the player and stop the service.
+     *
+     * [onDestroy] must not be called directly to stop the service, as the system calls it again
+     * afterwards, but the lifecycle of a service can only be destroyed once.
+     */
+    protected fun stopPlayerService() {
+        if (isStopped) return
+        isStopped = true
+
         // wait for a short time before killing the mediaSession
         // as the playerController must be released before we finish the session
         // otherwise there would be a
@@ -517,8 +535,6 @@ abstract class AbstractPlayerService : MediaLibraryService(), MediaLibrarySessio
 
             ServiceCompat.stopForeground(this, ServiceCompat.STOP_FOREGROUND_REMOVE)
             stopSelf()
-
-            super.onDestroy()
         }
     }
 
@@ -527,7 +543,7 @@ abstract class AbstractPlayerService : MediaLibraryService(), MediaLibrarySessio
      */
     override fun onTaskRemoved(rootIntent: Intent?) {
         super.onTaskRemoved(rootIntent)
-        onDestroy()
+        stopPlayerService()
     }
 
     /**

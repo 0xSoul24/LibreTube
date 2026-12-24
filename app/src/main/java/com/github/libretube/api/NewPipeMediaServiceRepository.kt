@@ -139,7 +139,8 @@ fun InfoItem.toContentItem() = when (this) {
         thumbnail = thumbnails.maxByOrNull { it.height }?.url.orEmpty(),
         title = name,
         uploaderAvatar = uploaderAvatars.maxByOrNull { it.height }?.url.orEmpty(),
-        uploaderUrl = uploaderUrl.toID(),
+        // not available for all items, e.g. shorts in search results
+        uploaderUrl = uploaderUrl?.toID(),
         uploaderName = uploaderName,
         uploaded = uploadDate?.offsetDateTime()?.toInstant()?.toEpochMilli() ?: -1,
         isShort = isShortFormContent,

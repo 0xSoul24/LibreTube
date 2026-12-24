@@ -294,6 +294,7 @@ class SabrMediaPeriod(
                 loadErrorHandlingPolicy,
                 mediaSourceEventDispatcher,
                 canReportInitialDiscontinuity,
+                C.TIME_UNSET, // start time of the first chunk is not known yet
                 null
             )
         return stream
