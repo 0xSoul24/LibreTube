@@ -97,6 +97,13 @@ android {
         resValues = true
     }
 
+    bundle {
+        // the language can be changed in the app, hence all of them must always be installed
+        language {
+            enableSplit = false
+        }
+    }
+
     dependenciesInfo {
         // Disables dependency metadata when building APKs.
         includeInApk = false

@@ -8,7 +8,8 @@
     android:background="?android:colorBackground"
     app:layoutDescription="@xml/activity_main_scene"
     app:motionProgress="1"
-    tools:context=".ui.activities.MainActivity">
+    tools:context=".ui.activities.MainActivity"
+    tools:ignore="Overdraw">
 
     <com.google.android.material.appbar.AppBarLayout
         android:id="@+id/appBarLayout"
