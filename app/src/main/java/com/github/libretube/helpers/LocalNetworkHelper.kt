@@ -48,9 +48,7 @@ object LocalNetworkHelper {
      */
     fun isLocalHost(host: String): Boolean {
         // resolving these already requires the permission
-        if (host.endsWith(".local", ignoreCase = true)) return true
-
-        return try {
+        return host.endsWith(".local", ignoreCase = true) || try {
             InetAddress.getAllByName(host).any { it.isLocalNetworkAddress() }
         } catch (_: UnknownHostException) {
             false
