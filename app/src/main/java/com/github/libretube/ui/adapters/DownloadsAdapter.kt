@@ -5,8 +5,10 @@ import android.content.Context
 import android.text.format.DateUtils
 import android.view.LayoutInflater
 import android.view.ViewGroup
+import androidx.annotation.OptIn
 import androidx.core.view.isGone
 import androidx.core.view.isVisible
+import androidx.media3.common.util.UnstableApi
 import androidx.recyclerview.widget.ListAdapter
 import com.github.libretube.R
 import com.github.libretube.constants.IntentData
@@ -38,6 +40,7 @@ import kotlinx.coroutines.withContext
 import kotlin.io.path.exists
 import kotlin.io.path.fileSize
 
+@OptIn(UnstableApi::class)
 class DownloadsAdapter(
     private val context: Context,
     private val downloadTab: DownloadTab,
@@ -57,7 +60,7 @@ class DownloadsAdapter(
     @SuppressLint("SetTextI18n")
     override fun onBindViewHolder(holder: DownloadsViewHolder, position: Int) {
         val downloadWithItems = getItem(holder.bindingAdapterPosition)
-        val (download, items, _) = downloadWithItems
+        val [download, items] = downloadWithItems
 
         holder.binding.apply {
             fileSize.isVisible = true
@@ -186,7 +189,7 @@ class DownloadsAdapter(
     }
 
     fun deleteAllDownloads(onlyDeleteWatched: Boolean) {
-        val (toDelete, toKeep) = currentList.partition {
+        val [toDelete, toKeep] = currentList.partition {
             !onlyDeleteWatched || runBlocking(Dispatchers.IO) {
                 DatabaseHelper.isVideoWatched(it.download.videoId, it.download.duration ?: 0)
             }

@@ -41,6 +41,7 @@ import video_streaming.UmpPartId.UMPPartId
 import video_streaming.VideoPlaybackAbrRequestOuterClass.VideoPlaybackAbrRequest
 import java.time.Instant
 import kotlin.math.max
+import kotlin.time.Duration.Companion.milliseconds
 
 class PlaybackRequest(
     /* Format for which new media data is being requested */
@@ -119,7 +120,7 @@ private data class InitializedFormat(
     /** Returns a list of all downloaded segments for the format. */
     fun buildBufferedRanges(): List<BufferedRange> =
         bufferedSegments.entries.union(downloadedSegments.entries).sortedBy { it.key }
-        .fold(mutableListOf<MutableList<Pair<Long, Segment>>>()) { acc, (id, segment) ->
+        .fold(mutableListOf<MutableList<Pair<Long, Segment>>>()) { acc, [id, segment] ->
             val previousId = acc.lastOrNull()?.lastOrNull()?.first
             if (previousId?.plus(1) != id) {
                 //we found a discontinuity, create a new partition
@@ -185,7 +186,7 @@ class SabrClient private constructor(
     /**
      * Initialized formats.
      *
-     * A format is initialized when the stream sends a [UMPPartId.FORMAT_INITIALIZATION_METADATA] part,
+     * A format is initialized when the stream sends a `UMPPartId.FORMAT_INITIALIZATION_METADATA` part,
      * containing the metadata of the format.
      *
      * Each format is identified by its `itag`.
@@ -304,7 +305,7 @@ class SabrClient private constructor(
         )
 
         // synchronize buffered segments with the actually buffered segments from the player
-        initializedFormats[itag]?.bufferedSegments?.keys?.retainAll(playbackRequest.bufferedSegments)
+        initializedFormats[itag]?.bufferedSegments?.keys?.retainAll(playbackRequest.bufferedSegments.toSet())
 
         return runBlocking {
             // ensure that the data is only ever accessed by a single thread
@@ -357,7 +358,7 @@ class SabrClient private constructor(
     ): ByteArray {
         backoffTime?.let { backoff ->
             Log.i(TAG, "fetchStreamData: Waiting for ${backoff}ms before making a request")
-            delay(backoff.toLong())
+            delay(backoff.milliseconds)
             backoffTime = null
         }
 

@@ -403,7 +403,13 @@ class CustomExoPlayerView(
      * @see CustomExoPlayerView.initialize
      * @see CustomExoPlayerView.detachPlayer
      */
-    @Deprecated("Use `initialize()` instead to attach `Player` and use `detachPlayer()` to detach it")
+    @Deprecated(
+        "Use `initialize()` instead to attach `Player` and use `detachPlayer()` to detach it",
+        ReplaceWith(
+            "initialize(chaptersViewModel, commonPlayerViewModel, playerViewModel, " +
+                "viewLifecycleOwner, playerCallback, player)"
+        )
+    )
     override fun setPlayer(player: Player?) {
         super.setPlayer(player)
     }
@@ -430,7 +436,7 @@ class CustomExoPlayerView(
         if (duration < 0) return
 
         val durationWithoutSegments = duration - playerViewModel?.segments?.value.orEmpty().sumOf {
-            val (start, end) = it.segmentStartAndEnd
+            val [start, end] = it.segmentStartAndEnd
             end.toDouble() - start.toDouble()
         }.toLong()
         val durationString = DateUtils.formatElapsedTime(duration)
@@ -749,7 +755,7 @@ class CustomExoPlayerView(
             if (isLocked) {
                 ContextCompat.getColor(
                     context,
-                    androidx.media3.ui.R.color.exo_black_opacity_60
+                    R.color.player_controls_background_color
                 )
             } else {
                 Color.TRANSPARENT
@@ -970,7 +976,7 @@ class CustomExoPlayerView(
         BaseBottomSheet()
             .setSimpleItems(
                 listOf(context.getString(R.string.none)) + captions.values.toList(),
-                preselectedItem = captions.entries.firstOrNull { (track, _) ->
+                preselectedItem = captions.entries.firstOrNull { [track, _] ->
                     track == currentSubtitle
                 }?.value ?: context.getString(R.string.none)
             ) { index ->

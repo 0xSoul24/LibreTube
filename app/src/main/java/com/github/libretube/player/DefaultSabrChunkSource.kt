@@ -34,7 +34,18 @@ import com.github.libretube.player.parser.PlaybackRequest
 import com.github.libretube.player.parser.SabrClient
 import java.time.Instant
 
-/** A default [SabrChunkSource] implementation.  */
+/**
+ * A default [SabrChunkSource] implementation.
+ *
+ * @param chunkExtractorFactory Creates [ChunkExtractor] instances to use for extracting
+ * chunks.
+ * @param manifest The initial manifest.
+ * @param adaptationSetIndices The indices of the adaptation sets in the period.
+ * @param trackSelection The track selection.
+ * @param trackType The [type][C.TrackType] of the tracks in the selection.
+ * @param dataSource A [DataSource] suitable for loading the media data.
+ * @param playerId The [PlayerId] of the player using this chunk source.
+ */
 @UnstableApi
 class DefaultSabrChunkSource(
     chunkExtractorFactory: ChunkExtractor.Factory,
@@ -94,16 +105,6 @@ class DefaultSabrChunkSource(
     private var fatalError: Exception? = null
     private var missingLastSegment = false
 
-    /**
-     * @param chunkExtractorFactory Creates [ChunkExtractor] instances to use for extracting
-     * chunks.
-     * @param manifest The initial manifest.
-     * @param adaptationSetIndices The indices of the adaptation sets in the period.
-     * @param trackSelection The track selection.
-     * @param trackType The [type][C.TrackType] of the tracks in the selection.
-     * @param dataSource A [DataSource] suitable for loading the media data.
-     * @param playerId The [PlayerId] of the player using this chunk source.
-     */
     init {
         val representations =
             adaptationSetIndices.flatMap { manifest.adaptationSets[it].representations }
@@ -263,14 +264,14 @@ class DefaultSabrChunkSource(
 
         if (segmentNum > lastAvailableSegmentNum
             || (missingLastSegment && segmentNum >= lastAvailableSegmentNum)) {
-          // The segment is beyond the end of the period.
-          out.endOfStream = true
+            // The segment is beyond the end of the period.
+            out.endOfStream = true
             return
         }
 
         if (representationHolder.getSegmentStartTimeUs(segmentNum) >= representationHolder.periodDurationUs) {
-          // The period duration clips the period to a position before the segment.
-          out.endOfStream = true
+            // The period duration clips the period to a position before the segment.
+            out.endOfStream = true
             return
         }
 
