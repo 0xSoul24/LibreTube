@@ -12,7 +12,8 @@
         android:layout_height="match_parent"
         android:gravity="center"
         android:orientation="vertical"
-        android:visibility="visible">
+        android:visibility="visible"
+        tools:ignore="UseCompoundDrawables">
 
         <ImageView
             android:layout_width="100dp"
@@ -97,7 +98,6 @@
         android:tooltipText="@string/clear_history"
         app:layout_constraintBottom_toTopOf="@+id/play_all"
         app:layout_constraintEnd_toEndOf="@+id/history_empty"
-        tools:targetApi="o"
         tools:visibility="visible" />
 
     <com.google.android.material.floatingactionbutton.FloatingActionButton

@@ -108,7 +108,8 @@
                         android:layout_height="match_parent"
                         android:layout_marginBottom="35dp"
                         android:orientation="vertical"
-                        android:visibility="gone">
+                        android:visibility="gone"
+                        tools:ignore="UseCompoundDrawables">
 
                         <ImageView
                             android:layout_width="100dp"

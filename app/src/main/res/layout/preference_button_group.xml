@@ -9,7 +9,7 @@
     android:background="?android:attr/selectableItemBackground"
     android:paddingStart="?android:attr/listPreferredItemPaddingStart"
     android:orientation="horizontal"
-    tools:ignore="RtlSymmetry"
+    tools:ignore="RtlSymmetry,Overdraw"
     android:clipToPadding="false">
 
     <FrameLayout

@@ -8,7 +8,8 @@
     android:gravity="center_vertical"
     android:orientation="horizontal"
     android:paddingHorizontal="16dp"
-    android:paddingVertical="8dp">
+    android:paddingVertical="8dp"
+    tools:ignore="Overdraw">
 
     <com.github.libretube.ui.views.DrawableTextView
         android:id="@+id/suggestion_text"

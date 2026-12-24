@@ -6,7 +6,8 @@
     android:layout_height="wrap_content"
     android:background="?android:attr/selectableItemBackground"
     android:paddingHorizontal="8dp"
-    android:paddingVertical="4dp">
+    android:paddingVertical="4dp"
+    tools:ignore="Overdraw">
 
     <com.google.android.material.imageview.ShapeableImageView
         android:id="@+id/subscription_channel_image"
