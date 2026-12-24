@@ -33,6 +33,7 @@
                 android:id="@+id/timeCodeSwitch"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
+                android:contentDescription="@string/share_with_time"
                 android:layout_gravity="center" />
 
         </LinearLayout>
@@ -83,6 +84,7 @@
                     android:layout_gravity="center"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
+                    android:contentDescription="@string/copy_tooltip"
                     app:icon="@drawable/ic_copy" />
 
             </LinearLayout>

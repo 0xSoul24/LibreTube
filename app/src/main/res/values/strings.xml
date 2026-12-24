@@ -586,4 +586,12 @@
     <string name="tooltip_edit_suggestion">Edit suggestion</string>
     <string name="hearted_by_creator">Hearted by the creator</string>
     <string name="channel_banner">Channel banner</string>
+    <string name="tooltip_back">Back</string>
+    <string name="tooltip_delete">Delete</string>
+    <string name="tooltip_edit_group">Edit group</string>
+    <string name="tooltip_delete_group">Delete group</string>
+    <string name="tooltip_swap_times">Swap start and end time</string>
+    <string name="tooltip_lower_pitch">Lower pitch by a semitone</string>
+    <string name="tooltip_raise_pitch">Raise pitch by a semitone</string>
+    <string name="tooltip_reset_pitch">Reset pitch</string>
 </resources>

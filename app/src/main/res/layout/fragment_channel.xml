@@ -104,6 +104,7 @@
                                 style="?materialIconButtonFilledStyle"
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
+                                android:contentDescription="@string/notifications"
                                 android:tooltipText="@string/notifications"
                                 app:icon="@drawable/ic_notification" />
 
@@ -112,6 +113,7 @@
                                 style="?attr/materialIconButtonFilledStyle"
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
+                                android:contentDescription="@string/tooltip_options"
                                 android:tooltipText="@string/misc"
                                 app:icon="@drawable/ic_three_dots" />
 

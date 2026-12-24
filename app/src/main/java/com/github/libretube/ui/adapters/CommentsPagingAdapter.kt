@@ -63,6 +63,7 @@ class CommentsPagingAdapter(
                 ?.parseAsHtml(tagHandler = HtmlParser(linkHandler))
 
             ImageHelper.loadImage(comment.thumbnail, commentorImage, true)
+            commentorImage.contentDescription = comment.author
             likesTextView.text = comment.likeCount.formatShort()
 
             if (comment.creatorReplied && !channelAvatar.isNullOrBlank()) {

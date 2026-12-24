@@ -148,6 +148,7 @@
                             style="?materialIconButtonFilledTonalStyle"
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
+                            android:contentDescription="@string/tooltip_options"
                             android:layout_gravity="center"
                             app:icon="@drawable/ic_three_dots" />
 

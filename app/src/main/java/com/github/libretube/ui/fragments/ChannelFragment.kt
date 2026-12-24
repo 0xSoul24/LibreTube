@@ -174,6 +174,7 @@ class ChannelFragment : Fragment(R.layout.fragment_channel) {
 
         ImageHelper.loadImage(channel.bannerUrl, binding.channelBanner)
         ImageHelper.loadImage(channel.avatarUrl, binding.channelImage, true)
+        binding.channelImage.contentDescription = channelName
 
         binding.channelImage.setOnClickListener {
             NavigationHelper.openImagePreview(

@@ -101,6 +101,7 @@
         android:id="@+id/bookmark_playlist"
         android:layout_width="0dp"
         android:layout_height="wrap_content"
+        android:contentDescription="@string/remove_bookmark"
         android:background="?android:attr/selectableItemBackgroundBorderless"
         android:padding="8dp"
         android:src="@drawable/ic_bookmark"

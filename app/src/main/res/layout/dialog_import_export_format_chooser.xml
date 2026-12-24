@@ -15,6 +15,7 @@
     <com.google.android.material.materialswitch.MaterialSwitch
         android:id="@+id/include_timestamp"
         android:layout_width="wrap_content"
-        android:layout_height="wrap_content" />
+        android:layout_height="wrap_content"
+        android:contentDescription="@string/include_timestamp_in_filename" />
 
 </LinearLayout>

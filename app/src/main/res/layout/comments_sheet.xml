@@ -37,6 +37,7 @@
                     android:backgroundTint="?colorSurfaceContainerLow"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
+                    android:contentDescription="@string/tooltip_back"
                     android:layout_gravity="center"
                     android:visibility="gone"
                     app:icon="?homeAsUpIndicator" />
@@ -58,6 +59,7 @@
                     android:backgroundTint="?colorSurfaceContainerLow"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
+                    android:contentDescription="@string/tooltip_scroll_to_top"
                     android:layout_gravity="center"
                     android:rotationX="180"
                     android:tooltipText="@string/tooltip_scroll_to_top"
@@ -70,6 +72,7 @@
                     android:backgroundTint="?colorSurfaceContainerLow"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
+                    android:contentDescription="@string/tooltip_close"
                     android:layout_gravity="center"
                     android:tooltipText="@string/tooltip_close"
                     app:icon="@drawable/ic_close" />

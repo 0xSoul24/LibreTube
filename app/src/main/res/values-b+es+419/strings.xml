@@ -542,4 +542,20 @@
     <string name="import_temp_playlist_summary">Quieres crear una nueva lista de reproducción llamada \"%1$s\"? La lista de reproducción contendrá %2$d videos.</string>
     <string name="comment_verified">Verificado</string>
     <string name="comment_pinned">Fijado</string>
+    <string name="tooltip_previous_video">Video anterior</string>
+    <string name="tooltip_next_video">Video siguiente</string>
+    <string name="tooltip_decrease">Disminuir</string>
+    <string name="tooltip_increase">Aumentar</string>
+    <string name="tooltip_remove_from_history">Eliminar del historial de búsqueda</string>
+    <string name="tooltip_edit_suggestion">Editar sugerencia</string>
+    <string name="hearted_by_creator">Le gusta al creador</string>
+    <string name="channel_banner">Banner del canal</string>
+    <string name="tooltip_back">Atrás</string>
+    <string name="tooltip_delete">Eliminar</string>
+    <string name="tooltip_edit_group">Editar grupo</string>
+    <string name="tooltip_delete_group">Eliminar grupo</string>
+    <string name="tooltip_swap_times">Intercambiar inicio y fin</string>
+    <string name="tooltip_lower_pitch">Bajar el tono un semitono</string>
+    <string name="tooltip_raise_pitch">Subir el tono un semitono</string>
+    <string name="tooltip_reset_pitch">Restablecer el tono</string>
 </resources>

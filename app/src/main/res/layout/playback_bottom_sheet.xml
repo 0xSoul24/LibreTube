@@ -94,6 +94,7 @@
                                 android:id="@+id/semitone_decrement_button"
                                 android:layout_width="60dp"
                                 android:layout_height="50dp"
+                                android:contentDescription="@string/tooltip_lower_pitch"
                                 app:shapeAppearance="?shapeAppearanceCornerMedium"
                                 app:icon="@drawable/music_flat_symbol"
                                 app:iconSize="15dp"
@@ -127,6 +128,7 @@
                                 android:id="@+id/semitone_increment_button"
                                 android:layout_width="60dp"
                                 android:layout_height="50dp"
+                                android:contentDescription="@string/tooltip_raise_pitch"
                                 app:shapeAppearance="?shapeAppearanceCornerMedium"
                                 app:icon="@drawable/music_sharp_symbol"
                                 app:iconSize="15dp"
@@ -140,6 +142,7 @@
                                 android:layout_marginStart="10dp"
                                 android:layout_width="60dp"
                                 android:layout_height="50dp"
+                                android:contentDescription="@string/tooltip_reset_pitch"
                                 app:icon="@drawable/ic_restart" />
 
                         </LinearLayout>

@@ -45,6 +45,7 @@
                         style="?materialIconButtonOutlinedStyle"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
+                        android:contentDescription="@string/tooltip_repeat"
                         android:tooltipText="@string/tooltip_repeat"
                         app:icon="@drawable/ic_repeat" />
 
@@ -53,6 +54,7 @@
                         style="?materialIconButtonOutlinedStyle"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
+                        android:contentDescription="@string/addToPlaylist"
                         android:tooltipText="@string/addToPlaylist"
                         app:icon="@drawable/ic_playlist_add" />
 
@@ -61,6 +63,7 @@
                         style="?materialIconButtonOutlinedStyle"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
+                        android:contentDescription="@string/tooltip_sort"
                         android:tooltipText="@string/tooltip_sort"
                         app:icon="@drawable/ic_sort" />
 
@@ -69,6 +72,7 @@
                         style="?materialIconButtonOutlinedStyle"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
+                        android:contentDescription="@string/tooltip_watch_position"
                         android:tooltipText="@string/tooltip_watch_position"
                         app:icon="@drawable/ic_eye" />
 
@@ -77,6 +81,7 @@
                         style="?materialIconButtonOutlinedStyle"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
+                        android:contentDescription="@string/tooltip_clear_queue"
                         android:tooltipText="@string/tooltip_clear_queue"
                         app:icon="@drawable/ic_close" />
 
@@ -87,6 +92,7 @@
                     android:layout_width="wrap_content"
                     android:layout_gravity="end|center"
                     android:layout_height="wrap_content"
+                    android:contentDescription="@string/tooltip_dismiss"
                     android:id="@+id/dismiss"
                     android:drawablePadding="30dp"
                     app:iconGravity="end"

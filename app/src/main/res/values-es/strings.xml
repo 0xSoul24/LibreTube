@@ -562,4 +562,20 @@
     <string name="comment_pinned">Fijado</string>
     <string name="switch_sync_type_warning">Si previamente has usado un tipo de sincronización diferente, por favor realiza una copia de seguridad de tus suscripciones y listas de reproducción primero. Después puedes cambiar el tipo de sincronización en la configuración de la instancia y re-importar tus datos desde la copia de seguridad.</string>
     <string name="courses">Cursos</string>
+    <string name="tooltip_previous_video">Vídeo anterior</string>
+    <string name="tooltip_next_video">Vídeo siguiente</string>
+    <string name="tooltip_decrease">Disminuir</string>
+    <string name="tooltip_increase">Aumentar</string>
+    <string name="tooltip_remove_from_history">Eliminar del historial de búsqueda</string>
+    <string name="tooltip_edit_suggestion">Editar sugerencia</string>
+    <string name="hearted_by_creator">Le gusta al creador</string>
+    <string name="channel_banner">Banner del canal</string>
+    <string name="tooltip_back">Atrás</string>
+    <string name="tooltip_delete">Eliminar</string>
+    <string name="tooltip_edit_group">Editar grupo</string>
+    <string name="tooltip_delete_group">Eliminar grupo</string>
+    <string name="tooltip_swap_times">Intercambiar inicio y fin</string>
+    <string name="tooltip_lower_pitch">Bajar el tono un semitono</string>
+    <string name="tooltip_raise_pitch">Subir el tono un semitono</string>
+    <string name="tooltip_reset_pitch">Restablecer el tono</string>
 </resources>

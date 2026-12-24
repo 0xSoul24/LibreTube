@@ -64,6 +64,9 @@ class PlaylistBookmarkAdapter: ListAdapter<PlaylistBookmark, PlaylistBookmarkVie
                 bookmarkPlaylist.setImageResource(
                     if (isBookmarked) R.drawable.ic_bookmark else R.drawable.ic_bookmark_outlined
                 )
+                bookmarkPlaylist.contentDescription = root.context.getString(
+                    if (isBookmarked) R.string.remove_bookmark else R.string.add_to_bookmarks
+                )
                 CoroutineScope(Dispatchers.IO).launch {
                     if (!isBookmarked) {
                         UserDataRepositoryHelper.userDataRepository
