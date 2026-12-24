@@ -235,6 +235,13 @@ class PlaylistDownloadEnqueueService : LifecycleService() {
         return DownloadHelper.getDownloadDir(this, directory) / fileName
     }
 
+    /**
+     * The app crashes if the service isn't stopped immediately after reaching the time limit.
+     */
+    override fun onTimeout(startId: Int, fgsType: Int) {
+        stopSelf()
+    }
+
     override fun onDestroy() {
         ServiceCompat.stopForeground(this, ServiceCompat.STOP_FOREGROUND_REMOVE)
         stopSelf()

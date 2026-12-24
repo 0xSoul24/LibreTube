@@ -101,6 +101,12 @@ class DownloadService : LifecycleService() {
     val downloadFlow: SharedFlow<Pair<Int, DownloadStatus>> = _downloadFlow
 
     /**
+     * Whether the downloads were paused because the system doesn't allow the service to run any longer.
+     */
+    @Volatile
+    private var isTimedOut = false
+
+    /**
      * Cache that contains all the already-loaded video info.
      */
     private val cachedStreamsInfo: MutableMap<String, Streams> = mutableMapOf()
@@ -134,6 +140,8 @@ class DownloadService : LifecycleService() {
 
     override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int {
         super.onStartCommand(intent, flags, startId)
+        isTimedOut = false
+
         val downloadId = intent?.getIntExtra("id", -1)
         when (intent?.action) {
             ACTION_DOWNLOAD_RESUME -> resume(downloadId!!)
@@ -288,6 +296,8 @@ class DownloadService : LifecycleService() {
         item: DownloadItem,
         downloadProvider: DownloadProvider,
     ) {
+        if (isTimedOut) return
+
         downloadQueue[item.id] = true
         val notificationBuilder = getNotificationBuilder(item)
         setResumeNotification(notificationBuilder, item)
@@ -342,6 +352,8 @@ class DownloadService : LifecycleService() {
             sink.flush()
             sink.close()
         }
+
+        if (isTimedOut && !item.isFinished) setPauseNotification(notificationBuilder, item)
 
         // start the next download if there are any remaining ones enqueued
         startNextEnqueueDownload()
@@ -424,6 +436,7 @@ class DownloadService : LifecycleService() {
     fun resume(id: Int) {
         // If file is already downloading then avoid new download job.
         if (downloadQueue[id]) return
+        isTimedOut = false
 
         if (!mayStartNewDownload()) {
             toastFromMainThread(getString(R.string.concurrent_downloads_limit_reached))
@@ -598,8 +611,13 @@ class DownloadService : LifecycleService() {
             notificationBuilder
                 .setSmallIcon(R.drawable.ic_pause)
                 .setContentText(getString(R.string.download_paused))
-                .addAction(getResumeAction(item.id))
-                .addAction(getStopAction(item.id))
+            // Both actions restart the service, which the system doesn't allow after a timeout until the
+            // user has opened the app again, i.e. by clicking on the notification.
+            if (!isTimedOut) {
+                notificationBuilder
+                    .addAction(getResumeAction(item.id))
+                    .addAction(getStopAction(item.id))
+            }
         }
         notificationManager.notify(item.getNotificationId(), notificationBuilder.build())
     }
@@ -648,6 +666,19 @@ class DownloadService : LifecycleService() {
      */
     private fun getDownloadPath(directory: String, fileName: String): Path {
         return DownloadHelper.getDownloadDir(this, directory) / fileName
+    }
+
+    /**
+     * Since Android 15, services of type `dataSync` may only run for a few hours per day while the app
+     * is in the background. The app crashes if the service isn't stopped immediately afterwards.
+     */
+    override fun onTimeout(startId: Int, fgsType: Int) {
+        Log.w(TAG(), "time limit for downloads in the background reached")
+
+        // makes all running downloads pause after their current chunk
+        isTimedOut = true
+        downloadQueue.clear()
+        stopServiceIfDone()
     }
 
     override fun onDestroy() {
