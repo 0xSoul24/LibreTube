@@ -13,6 +13,7 @@ import com.github.libretube.extensions.dpToPx
 import com.github.libretube.helpers.PreferenceHelper
 import com.github.libretube.helpers.ThemeHelper
 import com.google.android.material.R
+import androidx.core.graphics.withSave
 
 /**
  * TimeBar that can be marked with SponsorBlock Segments
@@ -35,32 +36,32 @@ open class MarkableTimeBar(
     private fun drawSegments(canvas: Canvas) {
         if (exoPlayer == null) return
 
-        canvas.save()
-        val horizontalOffset = (parent as View).marginLeft
-        length = canvas.width - horizontalOffset * 2
-        val marginY =  (canvas.height - progressBarHeight) / 2
-        val themeColor = ThemeHelper.getThemeColor(context, R.attr.colorOnSecondary)
+        canvas.withSave {
+            val horizontalOffset = (parent as View).marginLeft
+            length = width - horizontalOffset * 2
+            val marginY = (height - progressBarHeight) / 2
+            val themeColor = ThemeHelper.getThemeColor(context, R.attr.colorOnSecondary)
 
-        segments.forEach {
-            val [start, end] = it.segmentStartAndEnd
+            segments.forEach {
+                val [start, end] = it.segmentStartAndEnd
 
-            canvas.drawRect(
-                Rect(
-                    start.toLength() + horizontalOffset,
-                    marginY,
-                    end.toLength() + horizontalOffset,
-                    marginY + progressBarHeight
-                ),
-                Paint().apply {
-                    color = if (PreferenceHelper.getBoolean("sb_enable_custom_colors", false)) {
-                        PreferenceHelper.getInt(it.category + "_color", themeColor)
-                    } else {
-                        themeColor
+                drawRect(
+                    Rect(
+                        start.toLength() + horizontalOffset,
+                        marginY,
+                        end.toLength() + horizontalOffset,
+                        marginY + progressBarHeight
+                    ),
+                    Paint().apply {
+                        color = if (PreferenceHelper.getBoolean("sb_enable_custom_colors", false)) {
+                            PreferenceHelper.getInt(it.category + "_color", themeColor)
+                        } else {
+                            themeColor
+                        }
                     }
-                }
-            )
+                )
+            }
         }
-        canvas.restore()
     }
 
     private fun Float.toLength(): Int {

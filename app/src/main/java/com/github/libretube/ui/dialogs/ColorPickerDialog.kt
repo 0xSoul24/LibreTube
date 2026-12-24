@@ -15,6 +15,7 @@ import com.github.libretube.databinding.DialogColorPickerBinding
 import com.github.libretube.extensions.buildBundle
 import com.github.libretube.extensions.put
 import com.google.android.material.dialog.MaterialAlertDialogBuilder
+import androidx.core.graphics.toColorInt
 
 class ColorPickerDialog : DialogFragment(), SeekBar.OnSeekBarChangeListener {
     private var initialColor: Int? = null
@@ -54,7 +55,7 @@ class ColorPickerDialog : DialogFragment(), SeekBar.OnSeekBarChangeListener {
                 if (hexColor.length == 9 && oldHex != hexColor) {
                     isValid = try {
                         oldHex = hexColor
-                        val color = Color.parseColor(hexColor)
+                        val color = hexColor.toColorInt()
                         setColor(color, true)
                         true
                     } catch (e: IllegalArgumentException) {

@@ -122,6 +122,7 @@ import kotlinx.coroutines.runBlocking
 import kotlinx.coroutines.withContext
 import kotlin.io.path.exists
 import kotlin.math.absoluteValue
+import androidx.core.graphics.createBitmap
 
 
 @androidx.annotation.OptIn(androidx.media3.common.util.UnstableApi::class)
@@ -788,11 +789,7 @@ class PlayerFragment : Fragment(R.layout.fragment_player), CustomPlayerCallback 
             val surfaceView =
                 binding.player.videoSurfaceView as? SurfaceView ?: return@setOnClickListener
 
-            val bmp = Bitmap.createBitmap(
-                surfaceView.width,
-                surfaceView.height,
-                Bitmap.Config.ARGB_8888
-            )
+            val bmp = createBitmap(surfaceView.width, surfaceView.height)
 
             PixelCopy.request(surfaceView, bmp, { _ ->
                 screenshotBitmap = bmp

@@ -10,6 +10,7 @@ import com.github.libretube.extensions.round
 import com.github.libretube.helpers.PreferenceHelper
 import com.google.android.material.dialog.MaterialAlertDialogBuilder
 import kotlin.math.roundToInt
+import androidx.core.content.withStyledAttributes
 
 /**
  * Preference that includes a slider
@@ -19,18 +20,18 @@ class SliderPreference(
     attributeSet: AttributeSet
 ) : Preference(context, attributeSet) {
     private lateinit var sliderBinding: DialogSliderBinding
-    private val defValue: Float
-    private val valueFrom: Float
-    private val valueTo: Float
-    private val stepSize: Float
+    private var defValue = 0f
+    private var valueFrom = 1f
+    private var valueTo = 10f
+    private var stepSize = 1f
 
     init {
-        val ta = context.obtainStyledAttributes(attributeSet, R.styleable.SliderPreference)
-        defValue = ta.getFloat(R.styleable.SliderPreference_defValue, 0f)
-        valueFrom = ta.getFloat(R.styleable.SliderPreference_valueFrom, 1f)
-        valueTo = ta.getFloat(R.styleable.SliderPreference_valueTo, 10f)
-        stepSize = ta.getFloat(R.styleable.SliderPreference_stepSize, 1f)
-        ta.recycle()
+        context.withStyledAttributes(attributeSet, R.styleable.SliderPreference) {
+            defValue = getFloat(R.styleable.SliderPreference_defValue, 0f)
+            valueFrom = getFloat(R.styleable.SliderPreference_valueFrom, 1f)
+            valueTo = getFloat(R.styleable.SliderPreference_valueTo, 10f)
+            stepSize = getFloat(R.styleable.SliderPreference_stepSize, 1f)
+        }
     }
 
     private var prefValue: Float
