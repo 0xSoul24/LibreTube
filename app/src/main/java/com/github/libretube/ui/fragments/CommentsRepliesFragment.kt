@@ -2,7 +2,6 @@ package com.github.libretube.ui.fragments
 
 import android.os.Bundle
 import android.view.View
-import androidx.core.os.bundleOf
 import androidx.core.view.isGone
 import androidx.core.view.isVisible
 import androidx.core.view.updatePadding
@@ -18,8 +17,10 @@ import com.github.libretube.R
 import com.github.libretube.api.obj.Comment
 import com.github.libretube.constants.IntentData
 import com.github.libretube.databinding.FragmentCommentsBinding
+import com.github.libretube.extensions.buildBundle
 import com.github.libretube.extensions.formatShort
 import com.github.libretube.extensions.parcelable
+import com.github.libretube.extensions.put
 import com.github.libretube.helpers.NavigationHelper
 import com.github.libretube.ui.adapters.CommentsPagingAdapter
 import com.github.libretube.ui.models.CommentRepliesViewModel
@@ -45,7 +46,7 @@ class CommentsRepliesFragment : Fragment(R.layout.fragment_comments) {
             handleLink = {
                 setFragmentResult(
                     CommentsSheet.HANDLE_LINK_REQUEST_KEY,
-                    bundleOf(IntentData.url to it),
+                    buildBundle { put(IntentData.url, it) },
                 )
             },
             saveToClipboard = { replyComment ->

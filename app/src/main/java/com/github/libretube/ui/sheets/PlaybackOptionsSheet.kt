@@ -5,7 +5,6 @@ import android.os.Bundle
 import android.view.View
 import android.view.inputmethod.EditorInfo
 import android.view.inputmethod.InputMethodManager
-import androidx.core.os.bundleOf
 import androidx.core.view.isGone
 import androidx.media3.common.PlaybackParameters
 import androidx.media3.session.MediaController
@@ -14,6 +13,8 @@ import com.github.libretube.R
 import com.github.libretube.constants.PreferenceKeys
 import com.github.libretube.databinding.PlaybackBottomSheetBinding
 import com.github.libretube.enums.PlayerCommand
+import com.github.libretube.extensions.buildBundle
+import com.github.libretube.extensions.put
 import com.github.libretube.extensions.round
 import com.github.libretube.helpers.PreferenceHelper
 import com.github.libretube.services.AbstractPlayerService
@@ -111,7 +112,7 @@ class PlaybackOptionsSheet(
         binding.skipSilence.setOnCheckedChangeListener { _, isChecked ->
             player.sendCustomCommand(
                 AbstractPlayerService.runPlayerActionCommand,
-                bundleOf(PlayerCommand.SKIP_SILENCE.name to isChecked)
+                buildBundle { put(PlayerCommand.SKIP_SILENCE.name, isChecked) }
             )
             PreferenceHelper.putBoolean(PreferenceKeys.SKIP_SILENCE, isChecked)
         }
@@ -157,7 +158,7 @@ class PlaybackOptionsSheet(
     //
     // And the defaultPlaybackPitch value is 1.0f, so we can omit that
     private fun semitoneToPlaybackPitch(semitone: Float): Float {
-        return SEMITONE_RATIO.pow(semitone).toFloat()
+        return SEMITONE_RATIO.pow(semitone)
     }
 
     // Get the exponent(or in this case semitone) value from a known base (the semitone's ratio)

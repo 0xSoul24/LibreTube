@@ -7,7 +7,6 @@ import android.os.Bundle
 import android.util.Patterns
 import android.widget.Toast
 import androidx.core.net.toUri
-import androidx.core.os.bundleOf
 import androidx.core.view.isVisible
 import androidx.fragment.app.DialogFragment
 import androidx.fragment.app.setFragmentResult
@@ -16,6 +15,8 @@ import com.github.libretube.BuildConfig
 import com.github.libretube.R
 import com.github.libretube.constants.IntentData
 import com.github.libretube.databinding.DialogLoginBinding
+import com.github.libretube.extensions.buildBundle
+import com.github.libretube.extensions.put
 import com.github.libretube.extensions.toastFromMainDispatcher
 import com.github.libretube.helpers.PreferenceHelper
 import com.github.libretube.repo.UserDataRepositoryHelper
@@ -103,7 +104,7 @@ class LoginDialog : DialogFragment() {
             withContext(Dispatchers.Main) {
                 setFragmentResult(
                     INSTANCE_DIALOG_REQUEST_KEY,
-                    bundleOf(IntentData.loginTask to true)
+                    buildBundle { put(IntentData.loginTask, true) }
                 )
             }
             dialog?.dismiss()

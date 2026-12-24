@@ -5,7 +5,6 @@ import android.os.Bundle
 import android.view.View
 import android.view.ViewTreeObserver
 import android.view.WindowManager
-import androidx.core.os.bundleOf
 import androidx.core.view.isVisible
 import androidx.fragment.app.activityViewModels
 import androidx.fragment.app.setFragmentResult
@@ -13,6 +12,8 @@ import androidx.recyclerview.widget.LinearLayoutManager
 import com.github.libretube.R
 import com.github.libretube.constants.IntentData
 import com.github.libretube.databinding.BottomSheetBinding
+import com.github.libretube.extensions.buildBundle
+import com.github.libretube.extensions.put
 import com.github.libretube.ui.adapters.ChaptersAdapter
 import com.github.libretube.ui.extensions.onSystemInsets
 import com.github.libretube.ui.models.ChaptersViewModel
@@ -37,7 +38,7 @@ class ChaptersBottomSheet : ExpandablePlayerSheet(R.layout.bottom_sheet) {
         binding.optionsRecycler.layoutManager = LinearLayoutManager(context)
         val adapter =
             ChaptersAdapter(chaptersViewModel.chapters, duration) {
-                setFragmentResult(SEEK_TO_POSITION_REQUEST_KEY, bundleOf(IntentData.currentPosition to it))
+                setFragmentResult(SEEK_TO_POSITION_REQUEST_KEY, buildBundle { put(IntentData.currentPosition, it) })
             }
         binding.optionsRecycler.adapter = adapter
 

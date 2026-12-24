@@ -4,7 +4,6 @@ import android.content.Context
 import android.content.res.Configuration
 import android.os.Bundle
 import android.view.View
-import androidx.core.os.bundleOf
 import androidx.core.view.isGone
 import androidx.fragment.app.Fragment
 import androidx.fragment.app.activityViewModels
@@ -21,6 +20,8 @@ import com.github.libretube.constants.IntentData
 import com.github.libretube.constants.PreferenceKeys
 import com.github.libretube.databinding.FragmentTrendsBinding
 import com.github.libretube.databinding.FragmentTrendsContentBinding
+import com.github.libretube.extensions.buildBundle
+import com.github.libretube.extensions.put
 import com.github.libretube.extensions.serializable
 import com.github.libretube.helpers.LocaleHelper
 import com.github.libretube.helpers.PreferenceHelper
@@ -100,9 +101,9 @@ class TrendsAdapter(fragment: Fragment, private val categories: List<TrendingCat
 
     override fun createFragment(position: Int): Fragment {
         val trendContentFragment = TrendsContentFragment().apply {
-            arguments = bundleOf(
-                IntentData.category to categories[position]
-            )
+            arguments = buildBundle {
+                put(IntentData.category, categories[position])
+            }
         }
         fragments[position] = trendContentFragment
         return trendContentFragment

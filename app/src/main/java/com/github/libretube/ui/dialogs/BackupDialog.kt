@@ -4,13 +4,14 @@ import android.app.Dialog
 import android.content.DialogInterface
 import android.os.Bundle
 import androidx.annotation.StringRes
-import androidx.core.os.bundleOf
 import androidx.fragment.app.DialogFragment
 import androidx.fragment.app.setFragmentResult
 import androidx.lifecycle.lifecycleScope
 import com.github.libretube.R
 import com.github.libretube.constants.IntentData
 import com.github.libretube.db.DatabaseHolder.Database
+import com.github.libretube.extensions.buildBundle
+import com.github.libretube.extensions.put
 import com.github.libretube.helpers.PreferenceHelper
 import com.github.libretube.obj.BackupFile
 import com.github.libretube.obj.PipedImportPlaylist
@@ -118,7 +119,7 @@ class BackupDialog : DialogFragment() {
                         val encodedBackupFile = Json.encodeToString(backupFile)
                         setFragmentResult(
                             BACKUP_DIALOG_REQUEST_KEY,
-                            bundleOf(IntentData.backupFile to encodedBackupFile)
+                            buildBundle { put(IntentData.backupFile, encodedBackupFile) }
                         )
 
                         dialog?.dismiss()

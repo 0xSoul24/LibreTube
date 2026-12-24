@@ -4,11 +4,12 @@ import android.annotation.SuppressLint
 import android.app.Dialog
 import android.os.Bundle
 import android.widget.Toast
-import androidx.core.os.bundleOf
 import androidx.fragment.app.DialogFragment
 import androidx.fragment.app.setFragmentResult
 import com.github.libretube.R
 import com.github.libretube.constants.IntentData
+import com.github.libretube.extensions.buildBundle
+import com.github.libretube.extensions.put
 import com.github.libretube.helpers.PreferenceHelper
 import com.github.libretube.ui.preferences.DataManagementSettings
 import com.google.android.material.dialog.MaterialAlertDialogBuilder
@@ -26,7 +27,7 @@ class LogoutDialog : DialogFragment() {
 
                 setFragmentResult(
                     DataManagementSettings.INSTANCE_DIALOG_REQUEST_KEY,
-                    bundleOf(IntentData.logoutTask to true)
+                    buildBundle { put(IntentData.logoutTask, true) }
                 )
             }
             .show()

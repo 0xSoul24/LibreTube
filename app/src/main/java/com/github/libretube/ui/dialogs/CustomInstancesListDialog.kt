@@ -3,13 +3,14 @@ package com.github.libretube.ui.dialogs
 import android.app.Dialog
 import android.content.DialogInterface
 import android.os.Bundle
-import androidx.core.os.bundleOf
 import androidx.fragment.app.DialogFragment
 import androidx.fragment.app.activityViewModels
 import androidx.lifecycle.lifecycleScope
 import com.github.libretube.R
 import com.github.libretube.constants.IntentData
 import com.github.libretube.databinding.DialogCustomIntancesListBinding
+import com.github.libretube.extensions.buildBundle
+import com.github.libretube.extensions.put
 import com.github.libretube.ui.adapters.CustomInstancesAdapter
 import com.github.libretube.ui.models.InstancesModel
 import com.google.android.material.dialog.MaterialAlertDialogBuilder
@@ -25,7 +26,7 @@ class CustomInstancesListDialog: DialogFragment() {
             onClickInstance = {
                 CreateCustomInstanceDialog()
                     .apply {
-                        arguments = bundleOf(IntentData.customInstance to it)
+                        arguments = buildBundle { put(IntentData.customInstance, it) }
                     }
                     .show(childFragmentManager, null)
             },

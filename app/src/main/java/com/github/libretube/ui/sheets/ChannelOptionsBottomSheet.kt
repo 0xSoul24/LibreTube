@@ -2,12 +2,13 @@ package com.github.libretube.ui.sheets
 
 import android.os.Bundle
 import android.util.Log
-import androidx.core.os.bundleOf
 import com.github.libretube.api.MediaServiceRepository
 import com.github.libretube.constants.IntentData
 import com.github.libretube.enums.ShareObjectType
 import com.github.libretube.enums.menuoption.ChannelBottomSheetItem
 import com.github.libretube.extensions.TAG
+import com.github.libretube.extensions.buildBundle
+import com.github.libretube.extensions.put
 import com.github.libretube.extensions.toID
 import com.github.libretube.helpers.BackgroundHelper
 import com.github.libretube.helpers.NavigationHelper
@@ -62,7 +63,7 @@ class ChannelOptionsBottomSheet : BaseBottomSheet() {
 
                 ChannelBottomSheetItem.AddToGroup -> {
                     val sheet = AddChannelToGroupSheet().apply {
-                        arguments = bundleOf(IntentData.channelId to channelId)
+                        arguments = buildBundle { put(IntentData.channelId, channelId) }
                     }
                     sheet.show(parentFragmentManager, null)
                 }

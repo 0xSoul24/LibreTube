@@ -13,7 +13,11 @@ object UserDataRepositoryHelper {
             else -> SyncServerType.NONE
         }
 
-    @Deprecated("DO NOT use this directly, use the wrappers from PlaylistHelper and SubscriptionHelper instead!")
+    /**
+     * For playlists and subscriptions, DO NOT use this directly, use the wrappers from
+     * [com.github.libretube.api.PlaylistsHelper] and [com.github.libretube.api.SubscriptionHelper]
+     * instead!
+     */
     val userDataRepository: UserDataRepository
         get() = when (syncServerType) {
             SyncServerType.PIPED -> PipedUserDataRepository()

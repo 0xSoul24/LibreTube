@@ -52,7 +52,7 @@ class ShareDialog : DialogFragment() {
         val timeStamp = shareData.currentPosition
         if (timeStamp == null) {
             lifecycleScope.launch(Dispatchers.IO) {
-                runCatching {
+                val _ = runCatching {
                     val timeStamp = UserDataRepositoryHelper.userDataRepository.getFromWatchHistory(id)
                         ?.metadata?.positionMillis?.div(10000) ?: return@runCatching
                     withContext(Dispatchers.Main) {

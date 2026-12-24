@@ -9,7 +9,6 @@ import com.github.libretube.repo.UserDataRepository
 import com.github.libretube.repo.UserDataRepositoryHelper
 
 object SubscriptionHelper {
-    @Suppress("DEPRECATION")
     private val userDataRepository: UserDataRepository
         get() = UserDataRepositoryHelper.userDataRepository
     @Suppress("DEPRECATION")

@@ -2,7 +2,6 @@ package com.github.libretube.ui.sheets
 
 import android.os.Bundle
 import androidx.activity.result.contract.ActivityResultContracts
-import androidx.core.os.bundleOf
 import androidx.fragment.app.setFragmentResult
 import androidx.media3.common.util.UnstableApi
 import com.github.libretube.api.obj.StreamItem
@@ -97,7 +96,7 @@ class DownloadOptionsBottomSheet : BaseBottomSheet() {
                 }
 
                 DownloadListMenuOption.Delete -> {
-                    setFragmentResult(DELETE_DOWNLOAD_REQUEST_KEY, bundleOf())
+                    setFragmentResult(DELETE_DOWNLOAD_REQUEST_KEY, Bundle())
                 }
 
                 DownloadListMenuOption.PlayNext -> {

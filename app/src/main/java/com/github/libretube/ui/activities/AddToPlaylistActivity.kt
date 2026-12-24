@@ -3,12 +3,13 @@ package com.github.libretube.ui.activities
 import android.content.Intent
 import android.os.Bundle
 import androidx.core.net.toUri
-import androidx.core.os.bundleOf
 import androidx.lifecycle.lifecycleScope
 import com.github.libretube.R
 import com.github.libretube.api.MediaServiceRepository
 import com.github.libretube.api.obj.StreamItem
 import com.github.libretube.constants.IntentData
+import com.github.libretube.extensions.buildBundle
+import com.github.libretube.extensions.put
 import com.github.libretube.extensions.toastFromMainDispatcher
 import com.github.libretube.helpers.IntentHelper
 import com.github.libretube.helpers.PreferenceHelper
@@ -55,7 +56,7 @@ class AddToPlaylistActivity : BaseActivity() {
 
             withContext(Dispatchers.Main) {
                 AddToPlaylistDialog().apply {
-                    arguments = bundleOf(IntentData.videoInfo to videoInfo)
+                    arguments = buildBundle { put(IntentData.videoInfo, videoInfo) }
                 }.show(supportFragmentManager, null)
             }
         }

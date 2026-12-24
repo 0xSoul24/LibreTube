@@ -6,7 +6,6 @@ import android.os.Bundle
 import android.text.InputType
 import android.util.Log
 import android.widget.Toast
-import androidx.core.os.bundleOf
 import androidx.fragment.app.DialogFragment
 import androidx.fragment.app.setFragmentResult
 import androidx.lifecycle.lifecycleScope
@@ -15,6 +14,8 @@ import com.github.libretube.api.PlaylistsHelper
 import com.github.libretube.constants.IntentData
 import com.github.libretube.databinding.DialogTextPreferenceBinding
 import com.github.libretube.extensions.TAG
+import com.github.libretube.extensions.buildBundle
+import com.github.libretube.extensions.put
 import com.github.libretube.extensions.toastFromMainDispatcher
 import com.github.libretube.ui.sheets.PlaylistOptionsBottomSheet.Companion.PLAYLIST_OPTIONS_REQUEST_KEY
 import com.google.android.material.dialog.MaterialAlertDialogBuilder
@@ -74,7 +75,7 @@ class RenamePlaylistDialog : DialogFragment() {
                             appContext.toastFromMainDispatcher(R.string.success)
                             setFragmentResult(
                                 PLAYLIST_OPTIONS_REQUEST_KEY,
-                                bundleOf(IntentData.playlistName to newPlaylistName)
+                                buildBundle { put(IntentData.playlistName, newPlaylistName) }
                             )
                         } else {
                             appContext.toastFromMainDispatcher(R.string.server_error)

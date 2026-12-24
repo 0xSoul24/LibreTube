@@ -3,7 +3,6 @@ package com.github.libretube.ui.preferences
 import android.os.Bundle
 import android.widget.Toast
 import androidx.core.app.ActivityCompat
-import androidx.core.os.bundleOf
 import androidx.lifecycle.lifecycleScope
 import androidx.preference.EditTextPreference
 import androidx.preference.ListPreference
@@ -14,6 +13,8 @@ import com.github.libretube.constants.IntentData
 import com.github.libretube.constants.PreferenceKeys
 import com.github.libretube.db.DatabaseHolder.Database
 import com.github.libretube.enums.SyncServerType
+import com.github.libretube.extensions.buildBundle
+import com.github.libretube.extensions.put
 import com.github.libretube.extensions.toastFromMainThread
 import com.github.libretube.helpers.PreferenceHelper
 import com.github.libretube.repo.UserDataRepositoryHelper
@@ -133,10 +134,10 @@ class DataManagementSettings : BasePreferenceFragment() {
     private fun showInstanceSelectionDialog(preference: ListPreference) {
         SelectInstanceDialog()
             .apply {
-                arguments = bundleOf(
-                    SelectInstanceDialog.SELECT_INSTANCE_TITLE_EXTRA to getString(R.string.auth_instance),
-                    SelectInstanceDialog.SELECT_INSTANCE_CURRENT_INSTANCE_API_URL_EXTRA to preference.value
-                )
+                arguments = buildBundle {
+                    put(SelectInstanceDialog.SELECT_INSTANCE_TITLE_EXTRA, getString(R.string.auth_instance))
+                    put(SelectInstanceDialog.SELECT_INSTANCE_CURRENT_INSTANCE_API_URL_EXTRA, preference.value)
+                }
             }
             .show(childFragmentManager, null)
         childFragmentManager.setFragmentResultListener(

@@ -3,7 +3,6 @@ package com.github.libretube.ui.adapters
 import android.content.Context
 import android.view.LayoutInflater
 import android.view.ViewGroup
-import androidx.core.os.bundleOf
 import androidx.core.view.isVisible
 import androidx.recyclerview.widget.ListAdapter
 import com.github.libretube.R
@@ -11,6 +10,8 @@ import com.github.libretube.constants.IntentData
 import com.github.libretube.databinding.PlaylistsRowBinding
 import com.github.libretube.db.obj.PlaylistBookmark
 import com.github.libretube.enums.PlaylistType
+import com.github.libretube.extensions.buildBundle
+import com.github.libretube.extensions.put
 import com.github.libretube.helpers.ImageHelper
 import com.github.libretube.helpers.NavigationHelper
 import com.github.libretube.repo.UserDataRepositoryHelper
@@ -36,12 +37,12 @@ class PlaylistBookmarkAdapter: ListAdapter<PlaylistBookmark, PlaylistBookmarkVie
 
     private fun showPlaylistOptions(context: Context, bookmark: PlaylistBookmark) {
         val sheet = PlaylistOptionsBottomSheet()
-        sheet.arguments = bundleOf(
-            IntentData.playlistId to bookmark.playlistId,
-            IntentData.playlistName to bookmark.playlistName,
-            IntentData.playlistType to PlaylistType.PUBLIC,
-            IntentData.playlistThumbnail to bookmark.thumbnailUrl,
-        )
+        sheet.arguments = buildBundle {
+            put(IntentData.playlistId, bookmark.playlistId)
+            put(IntentData.playlistName, bookmark.playlistName)
+            put(IntentData.playlistType, PlaylistType.PUBLIC)
+            put(IntentData.playlistThumbnail, bookmark.thumbnailUrl)
+        }
         sheet.show(
             (context as BaseActivity).supportFragmentManager
         )

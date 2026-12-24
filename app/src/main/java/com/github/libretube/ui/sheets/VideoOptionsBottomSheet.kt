@@ -1,7 +1,6 @@
 package com.github.libretube.ui.sheets
 
 import android.os.Bundle
-import androidx.core.os.bundleOf
 import androidx.fragment.app.setFragmentResult
 import androidx.lifecycle.lifecycleScope
 import androidx.navigation.fragment.NavHostFragment
@@ -12,7 +11,9 @@ import com.github.libretube.constants.IntentData
 import com.github.libretube.constants.PreferenceKeys
 import com.github.libretube.enums.ShareObjectType
 import com.github.libretube.enums.menuoption.VideoBottomSheetItem
+import com.github.libretube.extensions.buildBundle
 import com.github.libretube.extensions.parcelable
+import com.github.libretube.extensions.put
 import com.github.libretube.extensions.toID
 import com.github.libretube.extensions.toastFromMainDispatcher
 import com.github.libretube.helpers.DownloadHelper
@@ -60,7 +61,7 @@ class VideoOptionsBottomSheet : BaseBottomSheet() {
             // Add Video to Playlist Dialog
             VideoBottomSheetItem.AddToPlaylist -> {
                 AddToPlaylistDialog().apply {
-                    arguments = bundleOf(IntentData.videoInfo to streamItem)
+                    arguments = buildBundle { put(IntentData.videoInfo, streamItem) }
                 }.show(
                     parentFragmentManager,
                     AddToPlaylistDialog::class.java.name
@@ -100,7 +101,7 @@ class VideoOptionsBottomSheet : BaseBottomSheet() {
             VideoBottomSheetItem.MarkAsWatched -> {
                 withContext(Dispatchers.IO) {
                     if (PlayerHelper.watchHistoryEnabled) {
-                        runCatching {
+                        val _ = runCatching {
                             UserDataRepositoryHelper.userDataRepository.addToWatchHistory(
                                 streamItem.toWatchHistoryEntry(
                                     Long.MAX_VALUE
@@ -129,7 +130,7 @@ class VideoOptionsBottomSheet : BaseBottomSheet() {
                 }
                 setFragmentResult(
                     VIDEO_OPTIONS_SHEET_REQUEST_KEY,
-                    bundleOf(IS_VIDEO_WATCHED to true)
+                    buildBundle { put(IS_VIDEO_WATCHED, true) }
                 )
             }
 
@@ -145,7 +146,7 @@ class VideoOptionsBottomSheet : BaseBottomSheet() {
                 }
                 setFragmentResult(
                     VIDEO_OPTIONS_SHEET_REQUEST_KEY,
-                    bundleOf(IS_VIDEO_WATCHED to false)
+                    buildBundle { put(IS_VIDEO_WATCHED, false) }
                 )
             }
         }

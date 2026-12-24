@@ -5,7 +5,6 @@ import android.content.pm.ActivityInfo
 import android.os.Bundle
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.activity.viewModels
-import androidx.core.os.bundleOf
 import androidx.core.view.children
 import androidx.core.view.isVisible
 import com.github.libretube.R
@@ -13,6 +12,8 @@ import com.github.libretube.constants.IntentData
 import com.github.libretube.constants.PreferenceKeys
 import com.github.libretube.databinding.ActivityWelcomeBinding
 import com.github.libretube.enums.SyncServerType
+import com.github.libretube.extensions.buildBundle
+import com.github.libretube.extensions.put
 import com.github.libretube.helpers.PreferenceHelper
 import com.github.libretube.repo.UserDataRepositoryHelper
 import com.github.libretube.ui.base.BaseActivity
@@ -72,10 +73,10 @@ class WelcomeActivity : BaseActivity() {
             SelectInstanceDialog()
                 .apply {
                     val selectedInstance = this@WelcomeActivity.viewModel.uiState.value?.selectedPipedInstance
-                    arguments = bundleOf(
-                        SelectInstanceDialog.SELECT_INSTANCE_TITLE_EXTRA to this@WelcomeActivity.getString(R.string.auth_instance),
-                        SelectInstanceDialog.SELECT_INSTANCE_CURRENT_INSTANCE_API_URL_EXTRA to selectedInstance
-                    )
+                    arguments = buildBundle {
+                        put(SelectInstanceDialog.SELECT_INSTANCE_TITLE_EXTRA, this@WelcomeActivity.getString(R.string.auth_instance))
+                        put(SelectInstanceDialog.SELECT_INSTANCE_CURRENT_INSTANCE_API_URL_EXTRA, selectedInstance)
+                    }
                 }
                 .show(supportFragmentManager, null)
         }

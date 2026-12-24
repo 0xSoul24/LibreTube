@@ -4,13 +4,14 @@ import android.os.Bundle
 import android.view.View
 import android.widget.RadioButton
 import android.widget.RadioGroup
-import androidx.core.os.bundleOf
 import androidx.fragment.app.setFragmentResult
 import com.github.libretube.R
 import com.github.libretube.constants.IntentData
 import com.github.libretube.databinding.FilterSortSheetBinding
 import com.github.libretube.enums.ContentFilter
+import com.github.libretube.extensions.buildBundle
 import com.github.libretube.extensions.parcelableArrayList
+import com.github.libretube.extensions.put
 import com.github.libretube.obj.SelectableOption
 
 class FilterSortBottomSheet : ExpandedBottomSheet(R.layout.filter_sort_sheet) {
@@ -107,11 +108,11 @@ class FilterSortBottomSheet : ExpandedBottomSheet(R.layout.filter_sort_sheet) {
     private fun notifyChange() {
         setFragmentResult(
             requestKey = FILTER_SORT_REQUEST_KEY,
-            result = bundleOf(
-                IntentData.sortOptions to selectedIndex,
-                IntentData.hideWatched to hideWatched,
-                IntentData.showUpcoming to showUpcoming
-            )
+            result = buildBundle {
+                put(IntentData.sortOptions, selectedIndex)
+                put(IntentData.hideWatched, hideWatched)
+                put(IntentData.showUpcoming, showUpcoming)
+            }
         )
     }
 

@@ -6,7 +6,6 @@ import android.content.Context
 import android.content.Intent
 import android.os.Process
 import androidx.core.content.getSystemService
-import androidx.core.os.bundleOf
 import androidx.fragment.app.commitNow
 import androidx.fragment.app.replace
 import com.github.libretube.NavDirections
@@ -14,6 +13,8 @@ import com.github.libretube.R
 import com.github.libretube.constants.IntentData
 import com.github.libretube.constants.PreferenceKeys
 import com.github.libretube.enums.PlaylistType
+import com.github.libretube.extensions.buildBundle
+import com.github.libretube.extensions.put
 import com.github.libretube.extensions.toID
 import com.github.libretube.obj.ChannelIdentifier
 import com.github.libretube.parcelable.PlayerData
@@ -139,10 +140,10 @@ object NavigationHelper {
     ) {
         val activity = ContextHelper.unwrapActivity<BaseActivity>(context)
         activity.supportFragmentManager.commitNow {
-            val args = bundleOf(
-                IntentData.minimizeByDefault to minimizeByDefault,
-                IntentData.offlinePlayer to offlinePlayer
-            )
+            val args = buildBundle {
+                put(IntentData.minimizeByDefault, minimizeByDefault)
+                put(IntentData.offlinePlayer, offlinePlayer)
+            }
             replace<AudioPlayerFragment>(R.id.container, args = args)
         }
     }
@@ -157,10 +158,10 @@ object NavigationHelper {
     ) {
         val activity = ContextHelper.unwrapActivity<BaseActivity>(context)
 
-        val bundle = bundleOf(
-            IntentData.playerData to playerData,
-            IntentData.alreadyStarted to alreadyStarted,
-        )
+        val bundle = buildBundle {
+            put(IntentData.playerData, playerData)
+            put(IntentData.alreadyStarted, alreadyStarted)
+        }
         activity.supportFragmentManager.commitNow {
             replace<PlayerFragment>(R.id.container, args = bundle)
         }

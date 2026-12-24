@@ -7,7 +7,6 @@ import android.os.Parcelable
 import android.text.format.DateUtils
 import android.util.Log
 import android.view.View
-import androidx.core.os.bundleOf
 import androidx.core.text.parseAsHtml
 import androidx.core.view.isGone
 import androidx.core.view.isVisible
@@ -30,8 +29,10 @@ import com.github.libretube.databinding.FragmentPlaylistBinding
 import com.github.libretube.enums.PlaylistType
 import com.github.libretube.enums.menuoption.PlayListSortModeBottomSheetItem
 import com.github.libretube.extensions.TAG
+import com.github.libretube.extensions.buildBundle
 import com.github.libretube.extensions.ceilHalf
 import com.github.libretube.extensions.dpToPx
+import com.github.libretube.extensions.put
 import com.github.libretube.extensions.setOnDismissListener
 import com.github.libretube.extensions.toID
 import com.github.libretube.extensions.toastFromMainDispatcher
@@ -215,12 +216,12 @@ class PlaylistFragment : DynamicLayoutManagerFragment(R.layout.fragment_playlist
             // show playlist options
             binding.optionsMenu.setOnClickListener {
                 val sheet = PlaylistOptionsBottomSheet()
-                sheet.arguments = bundleOf(
-                    IntentData.playlistId to playlistId,
-                    IntentData.playlistName to playlistName.orEmpty(),
-                    IntentData.playlistType to playlistType,
-                    IntentData.playlistThumbnail to response.thumbnailUrl,
-                )
+                sheet.arguments = buildBundle {
+                    put(IntentData.playlistId, playlistId)
+                    put(IntentData.playlistName, playlistName.orEmpty())
+                    put(IntentData.playlistType, playlistType)
+                    put(IntentData.playlistThumbnail, response.thumbnailUrl)
+                }
 
                 val fragmentManager = (context as BaseActivity).supportFragmentManager
                 fragmentManager.setFragmentResultListener(

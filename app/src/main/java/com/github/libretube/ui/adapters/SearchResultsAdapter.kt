@@ -2,7 +2,6 @@ package com.github.libretube.ui.adapters
 
 import android.view.LayoutInflater
 import android.view.ViewGroup
-import androidx.core.os.bundleOf
 import androidx.core.view.isGone
 import androidx.core.view.isVisible
 import androidx.paging.PagingDataAdapter
@@ -16,7 +15,9 @@ import com.github.libretube.databinding.PlaylistsRowBinding
 import com.github.libretube.databinding.VideoRowBinding
 import com.github.libretube.db.DatabaseHolder
 import com.github.libretube.enums.PlaylistType
+import com.github.libretube.extensions.buildBundle
 import com.github.libretube.extensions.formatShort
+import com.github.libretube.extensions.put
 import com.github.libretube.extensions.toID
 import com.github.libretube.helpers.ImageHelper
 import com.github.libretube.helpers.NavigationHelper
@@ -121,7 +122,7 @@ class SearchResultsAdapter(
                 val sheet = VideoOptionsBottomSheet()
                 val contentItemString = JsonHelper.json.encodeToString(item)
                 val streamItem: StreamItem = JsonHelper.json.decodeFromString(contentItemString)
-                sheet.arguments = bundleOf(IntentData.streamItem to streamItem)
+                sheet.arguments = buildBundle { put(IntentData.streamItem, streamItem) }
                 sheet.show(fragmentManager, SearchResultsAdapter::class.java.name)
                 true
             }
@@ -182,12 +183,12 @@ class SearchResultsAdapter(
 
             root.setOnLongClickListener {
                 val channelOptionsSheet = ChannelOptionsBottomSheet()
-                channelOptionsSheet.arguments = bundleOf(
-                    IntentData.channelId to item.url.toID(),
-                    IntentData.channelName to item.name,
-                    IntentData.isSubscribed to subscribed,
-                    IntentData.channelAvatar to item.uploaderAvatar,
-                )
+                channelOptionsSheet.arguments = buildBundle {
+                    put(IntentData.channelId, item.url.toID())
+                    put(IntentData.channelName, item.name)
+                    put(IntentData.isSubscribed, subscribed)
+                    put(IntentData.channelAvatar, item.uploaderAvatar)
+                }
                 channelOptionsSheet.show((root.context as BaseActivity).supportFragmentManager)
                 true
             }
@@ -206,12 +207,12 @@ class SearchResultsAdapter(
 
             root.setOnLongClickListener {
                 val sheet = PlaylistOptionsBottomSheet()
-                sheet.arguments = bundleOf(
-                    IntentData.playlistId to item.url.toID(),
-                    IntentData.playlistName to item.name.orEmpty(),
-                    IntentData.playlistType to PlaylistType.PUBLIC,
-                    IntentData.playlistThumbnail to item.thumbnail,
-                )
+                sheet.arguments = buildBundle {
+                    put(IntentData.playlistId, item.url.toID())
+                    put(IntentData.playlistName, item.name.orEmpty())
+                    put(IntentData.playlistType, PlaylistType.PUBLIC)
+                    put(IntentData.playlistThumbnail, item.thumbnail)
+                }
                 sheet.show(
                     (root.context as BaseActivity).supportFragmentManager,
                     PlaylistOptionsBottomSheet::class.java.name

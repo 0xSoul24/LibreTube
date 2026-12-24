@@ -7,7 +7,6 @@ import android.os.Bundle
 import android.util.Log
 import android.widget.Toast
 import androidx.core.net.toUri
-import androidx.core.os.bundleOf
 import androidx.core.view.isVisible
 import androidx.fragment.app.DialogFragment
 import androidx.fragment.app.setFragmentResult
@@ -17,6 +16,8 @@ import com.github.libretube.R
 import com.github.libretube.constants.IntentData
 import com.github.libretube.databinding.DialogDeleteAccountBinding
 import com.github.libretube.extensions.TAG
+import com.github.libretube.extensions.buildBundle
+import com.github.libretube.extensions.put
 import com.github.libretube.extensions.toastFromMainDispatcher
 import com.github.libretube.repo.UserDataRepositoryHelper
 import com.github.libretube.ui.preferences.DataManagementSettings
@@ -89,7 +90,7 @@ class DeleteAccountDialog : DialogFragment() {
 
         setFragmentResult(
             DataManagementSettings.INSTANCE_DIALOG_REQUEST_KEY,
-            bundleOf(IntentData.logoutTask to true)
+            buildBundle { put(IntentData.logoutTask, true) }
         )
     }
 }

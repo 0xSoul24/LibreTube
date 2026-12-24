@@ -123,13 +123,13 @@ class PipedUserDataRepository : UserDataRepository {
     override suspend fun subscribe(
         channelId: String, name: String, uploaderAvatar: String?, verified: Boolean
     ) {
-        runCatching {
+        val _ = runCatching {
             RetrofitInstance.pipedAuthApi.subscribe(Subscribe(channelId))
         }
     }
 
     override suspend fun unsubscribe(channelId: String) {
-        runCatching {
+        val _ = runCatching {
             RetrofitInstance.pipedAuthApi.unsubscribe(Subscribe(channelId))
         }
     }

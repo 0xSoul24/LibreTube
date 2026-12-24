@@ -17,7 +17,6 @@ import androidx.appcompat.widget.SearchView
 import androidx.constraintlayout.motion.widget.Key
 import androidx.core.content.pm.ShortcutManagerCompat
 import androidx.core.net.toUri
-import androidx.core.os.bundleOf
 import androidx.core.splashscreen.SplashScreen.Companion.installSplashScreen
 import androidx.core.view.allViews
 import androidx.core.view.children
@@ -45,6 +44,9 @@ import com.github.libretube.enums.ImportFormat
 import com.github.libretube.enums.SearchType
 import com.github.libretube.enums.TopLevelDestination
 import com.github.libretube.extensions.anyChildFocused
+import com.github.libretube.extensions.buildBundle
+import com.github.libretube.extensions.parcelableExtra
+import com.github.libretube.extensions.put
 import com.github.libretube.helpers.ImportHelper
 import com.github.libretube.helpers.IntentHelper
 import com.github.libretube.helpers.NavBarHelper
@@ -433,7 +435,7 @@ class MainActivity : AbstractPlayerHostActivity() {
                         if (navController.currentDestination?.id != R.id.searchFragment) {
                             navController.navigate(
                                 R.id.searchFragment,
-                                bundleOf(IntentData.query to newText)
+                                buildBundle { put(IntentData.query, newText) }
                             )
                         } else {
                             searchViewModel.setQuery(newText)
@@ -568,7 +570,7 @@ class MainActivity : AbstractPlayerHostActivity() {
      * @return Whether the method handled the event and triggered the navigation to a new fragment
      */
     fun navigateToMediaByIntent(intent: Intent, actionBefore: () -> Unit = {}): Boolean {
-        intent.getParcelableExtra<ChannelIdentifier>(IntentData.channelIdentifier)?.let {
+        intent.parcelableExtra<ChannelIdentifier>(IntentData.channelIdentifier)?.let {
             actionBefore()
             navController.navigate(NavDirections.openChannel(it))
             return true
@@ -582,10 +584,10 @@ class MainActivity : AbstractPlayerHostActivity() {
             actionBefore()
             ImportTempPlaylistDialog()
                 .apply {
-                    arguments = bundleOf(
-                        IntentData.playlistName to intent.getStringExtra(IntentData.playlistName),
-                        IntentData.videoIds to it
-                    )
+                    arguments = buildBundle {
+                        put(IntentData.playlistName, intent.getStringExtra(IntentData.playlistName))
+                        put(IntentData.videoIds, it)
+                    }
                 }
                 .show(supportFragmentManager, null)
             return true

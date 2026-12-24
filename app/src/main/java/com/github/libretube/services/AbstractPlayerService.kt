@@ -8,7 +8,6 @@ import android.view.KeyEvent
 import androidx.annotation.CallSuper
 import androidx.annotation.OptIn
 import androidx.core.app.ServiceCompat
-import androidx.core.os.bundleOf
 import androidx.core.os.postDelayed
 import androidx.media3.common.C
 import androidx.media3.common.ForwardingPlayer
@@ -33,7 +32,9 @@ import com.github.libretube.enums.PlayerCommand
 import com.github.libretube.enums.PlayerEvent
 import com.github.libretube.enums.SbSkipOptions
 import com.github.libretube.extensions.TAG
+import com.github.libretube.extensions.buildBundle
 import com.github.libretube.extensions.parcelableExtra
+import com.github.libretube.extensions.put
 import com.github.libretube.extensions.toID
 import com.github.libretube.extensions.toastFromMainThread
 import com.github.libretube.extensions.updateParameters
@@ -287,7 +288,7 @@ abstract class AbstractPlayerService : MediaLibraryService(), MediaLibrarySessio
         updatePlaylistMetadata {
             // JSON-encode as work-around for https://github.com/androidx/media/issues/564
             val segments = JsonHelper.json.encodeToString(sponsorBlockSegments)
-            setExtras(bundleOf(IntentData.segments to segments))
+            setExtras(buildBundle { put(IntentData.segments, segments) })
         }
 
         checkForSegments()
@@ -407,7 +408,7 @@ abstract class AbstractPlayerService : MediaLibraryService(), MediaLibrarySessio
             .add(Player.COMMAND_SEEK_TO_PREVIOUS)
             .build()
 
-        return MediaSession.ConnectionResult.AcceptedResultBuilder(session)
+        return MediaSession.ConnectionResult.AcceptedResultBuilder()
             .setAvailableSessionCommands(mediaNotificationSessionCommands)
             .setAvailablePlayerCommands(playerCommands)
             .build()
@@ -451,7 +452,7 @@ abstract class AbstractPlayerService : MediaLibraryService(), MediaLibrarySessio
         isTransitioning = true
 
         updatePlaylistMetadata {
-            setExtras(bundleOf(IntentData.videoId to videoId))
+            setExtras(buildBundle { put(IntentData.videoId, videoId) })
         }
     }
 
@@ -521,12 +522,12 @@ abstract class AbstractPlayerService : MediaLibraryService(), MediaLibrarySessio
 
             handler.removeCallbacksAndMessages(null)
 
-            runCatching {
+            val _ = runCatching {
                 exoPlayer?.stop()
                 exoPlayer?.release()
             }
 
-            kotlin.runCatching {
+            val _ = runCatching {
                 mediaLibrarySession?.release()
                 mediaLibrarySession = null
             }

@@ -4,7 +4,6 @@ import android.annotation.SuppressLint
 import android.content.res.Configuration
 import android.os.Bundle
 import android.view.View
-import androidx.core.os.bundleOf
 import androidx.core.view.children
 import androidx.core.view.isGone
 import androidx.core.view.isVisible
@@ -18,6 +17,8 @@ import com.github.libretube.constants.IntentData
 import com.github.libretube.constants.PreferenceKeys
 import com.github.libretube.databinding.FragmentSubscriptionsBinding
 import com.github.libretube.db.DatabaseHelper
+import com.github.libretube.extensions.buildBundle
+import com.github.libretube.extensions.put
 import com.github.libretube.extensions.toID
 import com.github.libretube.extensions.toastFromMainDispatcher
 import com.github.libretube.helpers.NavigationHelper
@@ -222,11 +223,11 @@ class SubscriptionsFragment : DynamicLayoutManagerFragment(R.layout.fragment_sub
 
             FilterSortBottomSheet()
                 .apply {
-                    arguments = bundleOf(
-                        IntentData.sortOptions to fetchSortOptions(),
-                        IntentData.hideWatched to hideWatched,
-                        IntentData.showUpcoming to showUpcoming,
-                    )
+                    arguments = buildBundle {
+                        put(IntentData.sortOptions, fetchSortOptions())
+                        put(IntentData.hideWatched, hideWatched)
+                        put(IntentData.showUpcoming, showUpcoming)
+                    }
                 }
                 .show(childFragmentManager)
         }

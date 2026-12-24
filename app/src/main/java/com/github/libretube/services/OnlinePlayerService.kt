@@ -90,7 +90,7 @@ open class OnlinePlayerService : AbstractPlayerService() {
                             ?.toWatchHistoryEntry(exoPlayer?.currentPosition) ?: return
 
                         scope.launch(Dispatchers.IO) {
-                            runCatching {
+                            val _ = runCatching {
                                 UserDataRepositoryHelper.userDataRepository.addToWatchHistory(watchHistoryEntry)
                             }
                         }

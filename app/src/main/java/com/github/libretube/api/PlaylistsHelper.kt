@@ -17,7 +17,6 @@ import kotlinx.coroutines.withContext
 object PlaylistsHelper {
     const val MAX_CONCURRENT_IMPORT_CALLS = 5
 
-    @Suppress("DEPRECATION")
     private val userDataRepository: UserDataRepository get() = UserDataRepositoryHelper.userDataRepository
 
     suspend fun getPlaylists(): List<Playlists> = withContext(Dispatchers.IO) {

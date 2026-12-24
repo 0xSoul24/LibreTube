@@ -116,7 +116,7 @@ class SearchResultFragment : DynamicLayoutManagerFragment(R.layout.fragment_sear
         }
 
         setOnBackPressed {
-            findNavController().popBackStack(R.id.searchFragment, true) ||
+            val _ = findNavController().popBackStack(R.id.searchFragment, true) ||
                     findNavController().popBackStack()
         }
     }

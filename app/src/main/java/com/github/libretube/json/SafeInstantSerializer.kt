@@ -3,7 +3,7 @@ package com.github.libretube.json
 import android.util.Log
 import com.github.libretube.extensions.TAG
 import kotlinx.datetime.LocalDate
-import kotlinx.datetime.TimeZone
+import kotlinx.datetime.TimeZoneContext
 import kotlinx.datetime.atStartOfDayIn
 import kotlinx.serialization.KSerializer
 import kotlinx.serialization.descriptors.PrimitiveKind.STRING
@@ -21,7 +21,7 @@ object SafeInstantSerializer : KSerializer<Instant> {
             Instant.parse(string)
         } catch (e: IllegalArgumentException) {
             Log.e(TAG(), "Error parsing date '$string'", e)
-            LocalDate.parse(string).atStartOfDayIn(TimeZone.currentSystemDefault())
+            LocalDate.parse(string).atStartOfDayIn(TimeZoneContext.System.currentTimeZone())
         }
     }
 

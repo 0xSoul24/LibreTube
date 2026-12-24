@@ -13,7 +13,6 @@ import androidx.activity.OnBackPressedCallback
 import androidx.constraintlayout.motion.widget.MotionLayout
 import androidx.constraintlayout.motion.widget.TransitionAdapter
 import androidx.core.math.MathUtils.clamp
-import androidx.core.os.bundleOf
 import androidx.core.view.isGone
 import androidx.core.view.isVisible
 import androidx.fragment.app.Fragment
@@ -30,8 +29,10 @@ import com.github.libretube.api.obj.ChapterSegment
 import com.github.libretube.constants.IntentData
 import com.github.libretube.databinding.FragmentAudioPlayerBinding
 import com.github.libretube.enums.PlayerCommand
+import com.github.libretube.extensions.buildBundle
 import com.github.libretube.extensions.navigateVideo
 import com.github.libretube.extensions.normalize
+import com.github.libretube.extensions.put
 import com.github.libretube.extensions.seekBy
 import com.github.libretube.extensions.toID
 import com.github.libretube.extensions.togglePlayPauseState
@@ -202,9 +203,9 @@ class AudioPlayerFragment : Fragment(R.layout.fragment_audio_player), AudioPlaye
         binding.openChapters.setOnClickListener {
             ChaptersBottomSheet()
                 .apply {
-                    arguments = bundleOf(
-                        IntentData.duration to playerController?.duration?.div(1000)
-                    )
+                    arguments = buildBundle {
+                        put(IntentData.duration, playerController?.duration?.div(1000))
+                    }
                 }
                 .show(childFragmentManager)
         }
@@ -271,7 +272,7 @@ class AudioPlayerFragment : Fragment(R.layout.fragment_audio_player), AudioPlaye
     fun switchToVideoMode(videoId: String) {
         playerController?.sendCustomCommand(
             AbstractPlayerService.runPlayerActionCommand,
-            bundleOf(PlayerCommand.TOGGLE_AUDIO_ONLY_MODE.name to false)
+            buildBundle { put(PlayerCommand.TOGGLE_AUDIO_ONLY_MODE.name, false) }
         )
 
         killFragment(false)
@@ -484,7 +485,7 @@ class AudioPlayerFragment : Fragment(R.layout.fragment_audio_player), AudioPlaye
         val current = PlayingQueue.getCurrent() ?: return
         VideoOptionsBottomSheet()
             .apply {
-                arguments = bundleOf(IntentData.streamItem to current)
+                arguments = buildBundle { put(IntentData.streamItem, current) }
             }
             .show(childFragmentManager)
     }

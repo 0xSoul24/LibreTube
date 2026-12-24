@@ -18,7 +18,6 @@ import android.widget.ImageView
 import android.widget.TextView
 import androidx.appcompat.widget.TooltipCompat
 import androidx.core.content.ContextCompat
-import androidx.core.os.bundleOf
 import androidx.core.os.postDelayed
 import androidx.core.view.WindowInsetsCompat
 import androidx.core.view.isGone
@@ -47,9 +46,11 @@ import com.github.libretube.databinding.ExoStyledPlayerControlViewBinding
 import com.github.libretube.databinding.PlayerGestureControlsViewBinding
 import com.github.libretube.enums.PlayerCommand
 import com.github.libretube.enums.menuoption.ResizeBottomSheetItem
+import com.github.libretube.extensions.buildBundle
 import com.github.libretube.extensions.dpToPx
 import com.github.libretube.extensions.navigateVideo
 import com.github.libretube.extensions.normalize
+import com.github.libretube.extensions.put
 import com.github.libretube.extensions.round
 import com.github.libretube.extensions.seekBy
 import com.github.libretube.extensions.toID
@@ -274,9 +275,9 @@ class CustomExoPlayerView(
         binding.chapterName.setOnClickListener {
             val sheet = chaptersBottomSheet ?: ChaptersBottomSheet()
                 .apply {
-                    arguments = bundleOf(
-                        IntentData.duration to player.duration.div(1000)
-                    )
+                    arguments = buildBundle {
+                        put(IntentData.duration, player.duration.div(1000))
+                    }
                 }
                 .also {
                     chaptersBottomSheet = it
@@ -324,9 +325,9 @@ class CustomExoPlayerView(
         binding.sbToggle.setOnClickListener {
             sponsorBlockAutoSkip = !sponsorBlockAutoSkip
             (player as? MediaController)?.sendCustomCommand(
-                AbstractPlayerService.runPlayerActionCommand, bundleOf(
-                    PlayerCommand.SET_SB_AUTO_SKIP_ENABLED.name to sponsorBlockAutoSkip
-                )
+                AbstractPlayerService.runPlayerActionCommand, buildBundle {
+                    put(PlayerCommand.SET_SB_AUTO_SKIP_ENABLED.name, sponsorBlockAutoSkip)
+                }
             )
             updateSbImageResource()
         }
@@ -446,11 +447,11 @@ class CustomExoPlayerView(
         val duration = player?.duration?.takeIf { it != C.TIME_UNSET }
         val videoId = PlayingQueue.getCurrent()?.url?.toID() ?: return null
 
-        return bundleOf(
-            IntentData.currentPosition to currentPosition,
-            IntentData.duration to duration,
-            IntentData.videoId to videoId
-        )
+        return buildBundle {
+            put(IntentData.currentPosition, currentPosition)
+            put(IntentData.duration, duration)
+            put(IntentData.videoId, videoId)
+        }
     }
 
     /**
@@ -986,9 +987,9 @@ class CustomExoPlayerView(
         val player = player as? MediaController ?: return
 
         player.sendCustomCommand(
-            AbstractPlayerService.runPlayerActionCommand, bundleOf(
-                PlayerCommand.SET_CAPTION_TRACK.name to trackId
-            )
+            AbstractPlayerService.runPlayerActionCommand, buildBundle {
+                put(PlayerCommand.SET_CAPTION_TRACK.name, trackId)
+            }
         )
     }
 
@@ -1064,9 +1065,9 @@ class CustomExoPlayerView(
             }
 
         player.sendCustomCommand(
-            AbstractPlayerService.runPlayerActionCommand, bundleOf(
-                PlayerCommand.SET_RESOLUTION.name to transformedResolution
-            )
+            AbstractPlayerService.runPlayerActionCommand, buildBundle {
+                put(PlayerCommand.SET_RESOLUTION.name, transformedResolution)
+            }
         )
 
         selectedResolution = resolution
@@ -1112,14 +1113,14 @@ class CustomExoPlayerView(
             ) { index ->
                 val selectedAudioFormat = sortedAudioTracks[index]
                 player.sendCustomCommand(
-                    AbstractPlayerService.runPlayerActionCommand, bundleOf(
-                        PlayerCommand.SET_AUDIO_ROLE_FLAGS.name to selectedAudioFormat.second
-                    )
+                    AbstractPlayerService.runPlayerActionCommand, buildBundle {
+                        put(PlayerCommand.SET_AUDIO_ROLE_FLAGS.name, selectedAudioFormat.second)
+                    }
                 )
                 player.sendCustomCommand(
-                    AbstractPlayerService.runPlayerActionCommand, bundleOf(
-                        PlayerCommand.SET_AUDIO_LANGUAGE.name to selectedAudioFormat.first
-                    )
+                    AbstractPlayerService.runPlayerActionCommand, buildBundle {
+                        put(PlayerCommand.SET_AUDIO_LANGUAGE.name, selectedAudioFormat.first)
+                    }
                 )
                 selectedAudioLanguageAndRoleFlags = selectedAudioFormat
             }
@@ -1134,7 +1135,7 @@ class CustomExoPlayerView(
         val videoStats =
             PlayerHelper.getVideoStats(player.currentTracks, playerCallback.getVideoId())
         StatsSheet()
-            .apply { arguments = bundleOf(IntentData.videoStats to videoStats) }
+            .apply { arguments = buildBundle { put(IntentData.videoStats, videoStats) } }
             .show(supportFragmentManager)
     }
 

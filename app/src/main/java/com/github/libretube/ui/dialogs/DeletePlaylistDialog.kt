@@ -3,13 +3,14 @@ package com.github.libretube.ui.dialogs
 import android.app.AlertDialog
 import android.app.Dialog
 import android.os.Bundle
-import androidx.core.os.bundleOf
 import androidx.fragment.app.DialogFragment
 import androidx.fragment.app.setFragmentResult
 import androidx.lifecycle.lifecycleScope
 import com.github.libretube.R
 import com.github.libretube.api.PlaylistsHelper
 import com.github.libretube.constants.IntentData
+import com.github.libretube.extensions.buildBundle
+import com.github.libretube.extensions.put
 import com.github.libretube.extensions.toastFromMainDispatcher
 import com.github.libretube.ui.sheets.PlaylistOptionsBottomSheet
 import com.google.android.material.dialog.MaterialAlertDialogBuilder
@@ -46,7 +47,7 @@ class DeletePlaylistDialog : DialogFragment() {
 
                             setFragmentResult(
                                 PlaylistOptionsBottomSheet.PLAYLIST_OPTIONS_REQUEST_KEY,
-                                bundleOf(IntentData.playlistTask to true)
+                                buildBundle { put(IntentData.playlistTask, true) }
                             )
                         }
                     }

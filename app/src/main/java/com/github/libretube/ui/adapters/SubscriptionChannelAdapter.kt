@@ -2,11 +2,12 @@ package com.github.libretube.ui.adapters
 
 import android.view.LayoutInflater
 import android.view.ViewGroup
-import androidx.core.os.bundleOf
 import androidx.recyclerview.widget.ListAdapter
 import com.github.libretube.api.obj.Subscription
 import com.github.libretube.constants.IntentData
 import com.github.libretube.databinding.ChannelSubscriptionRowBinding
+import com.github.libretube.extensions.buildBundle
+import com.github.libretube.extensions.put
 import com.github.libretube.extensions.toID
 import com.github.libretube.helpers.ContextHelper
 import com.github.libretube.helpers.ImageHelper
@@ -45,12 +46,12 @@ class SubscriptionChannelAdapter :
             }
             root.setOnLongClickListener {
                 val channelOptionsSheet = ChannelOptionsBottomSheet()
-                channelOptionsSheet.arguments = bundleOf(
-                    IntentData.channelId to subscription.url.toID(),
-                    IntentData.channelName to subscription.name,
-                    IntentData.isSubscribed to true,
-                    IntentData.channelName to subscription.avatar,
-                )
+                channelOptionsSheet.arguments = buildBundle {
+                    put(IntentData.channelId, subscription.url.toID())
+                    put(IntentData.channelName, subscription.name)
+                    put(IntentData.isSubscribed, true)
+                    put(IntentData.channelName, subscription.avatar)
+                }
                 val activity = ContextHelper.unwrapActivity<BaseActivity>(root.context)
                 channelOptionsSheet.show(activity.supportFragmentManager)
                 true

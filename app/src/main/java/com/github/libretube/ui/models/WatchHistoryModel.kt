@@ -114,7 +114,7 @@ class WatchHistoryModel : ViewModel() {
 
     fun removeFromHistory(watchHistoryEntry: WatchHistoryEntry) =
         viewModelScope.launch(Dispatchers.IO) {
-            runCatching {
+            val _ = runCatching {
                 UserDataRepositoryHelper.userDataRepository.removeFromWatchHistory(
                     watchHistoryEntry.metadata.videoId
                 )

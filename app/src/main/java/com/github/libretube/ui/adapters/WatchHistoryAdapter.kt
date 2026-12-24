@@ -2,13 +2,14 @@ package com.github.libretube.ui.adapters
 
 import android.view.LayoutInflater
 import android.view.ViewGroup
-import androidx.core.os.bundleOf
 import androidx.core.view.isGone
 import androidx.core.view.isVisible
 import androidx.recyclerview.widget.ListAdapter
 import com.github.libretube.api.obj.WatchHistoryEntry
 import com.github.libretube.constants.IntentData
 import com.github.libretube.databinding.VideoRowBinding
+import com.github.libretube.extensions.buildBundle
+import com.github.libretube.extensions.put
 import com.github.libretube.extensions.toID
 import com.github.libretube.extensions.toLocalDate
 import com.github.libretube.helpers.ImageHelper
@@ -81,7 +82,7 @@ class WatchHistoryAdapter(
                     currentList.indexOf(item).takeIf { it >= 0 }?.let(::notifyItemChanged)
                 }
                 val sheet = VideoOptionsBottomSheet()
-                sheet.arguments = bundleOf(IntentData.streamItem to video)
+                sheet.arguments = buildBundle { put(IntentData.streamItem, video) }
                 sheet.show(fragmentManager, WatchHistoryAdapter::class.java.name)
                 true
             }

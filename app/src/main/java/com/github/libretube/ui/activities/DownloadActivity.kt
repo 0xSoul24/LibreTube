@@ -3,9 +3,10 @@ package com.github.libretube.ui.activities
 import android.content.Intent
 import android.os.Bundle
 import androidx.core.net.toUri
-import androidx.core.os.bundleOf
 import com.github.libretube.constants.IntentData
 import com.github.libretube.enums.PlaylistType
+import com.github.libretube.extensions.buildBundle
+import com.github.libretube.extensions.put
 import com.github.libretube.helpers.IntentHelper
 import com.github.libretube.ui.base.BaseActivity
 import com.github.libretube.ui.dialogs.DownloadDialog
@@ -30,15 +31,15 @@ class DownloadActivity : BaseActivity() {
             ) { _, _ -> finish() }
 
             DownloadDialog().apply {
-                arguments = bundleOf(IntentData.videoId to videoId)
+                arguments = buildBundle { put(IntentData.videoId, videoId) }
             }.show(supportFragmentManager, null)
         } else if (playlistId != null) {
             DownloadPlaylistDialog().apply {
-                arguments = bundleOf(
-                    IntentData.playlistId to playlistId,
-                    IntentData.playlistType to PlaylistType.PUBLIC,
-                    IntentData.playlistName to intent.getStringExtra(Intent.EXTRA_TITLE)
-                )
+                arguments = buildBundle {
+                    put(IntentData.playlistId, playlistId)
+                    put(IntentData.playlistType, PlaylistType.PUBLIC)
+                    put(IntentData.playlistName, intent.getStringExtra(Intent.EXTRA_TITLE))
+                }
             }.show(supportFragmentManager, null)
         } else {
             finish()

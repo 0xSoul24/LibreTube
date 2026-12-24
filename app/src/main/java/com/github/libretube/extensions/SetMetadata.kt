@@ -1,9 +1,8 @@
 package com.github.libretube.extensions
 
-import android.support.v4.media.MediaMetadataCompat
+import android.media.MediaMetadata as PlatformMediaMetadata
 import androidx.annotation.OptIn
 import androidx.core.net.toUri
-import androidx.core.os.bundleOf
 import androidx.media3.common.MediaItem
 import androidx.media3.common.MediaMetadata
 import androidx.media3.common.util.UnstableApi
@@ -17,14 +16,14 @@ import com.github.libretube.db.obj.DownloadWithItems
 fun MediaItem.Builder.setMetadata(streams: Streams, videoId: String) = apply {
     // Avoid reaching the max parcelable size of 1MB for binder transactions.
     val clearedStreams = streams.copy(audioStreams = emptyList(), videoStreams = emptyList())
-    val extras = bundleOf(
-        MediaMetadataCompat.METADATA_KEY_TITLE to streams.title,
-        MediaMetadataCompat.METADATA_KEY_ARTIST to streams.uploader,
-        IntentData.videoId to videoId,
+    val extras = buildBundle {
+        put(PlatformMediaMetadata.METADATA_KEY_TITLE, streams.title)
+        put(PlatformMediaMetadata.METADATA_KEY_ARTIST, streams.uploader)
+        put(IntentData.videoId, videoId)
         // JSON-encode as work-around for https://github.com/androidx/media/issues/564
-        IntentData.streams to JsonHelper.json.encodeToString(clearedStreams),
-        IntentData.chapters to JsonHelper.json.encodeToString(streams.chapters)
-    )
+        put(IntentData.streams, JsonHelper.json.encodeToString(clearedStreams))
+        put(IntentData.chapters, JsonHelper.json.encodeToString(streams.chapters))
+    }
     setMediaMetadata(
         MediaMetadata.Builder()
             .setTitle(streams.title)
@@ -45,13 +44,13 @@ fun MediaItem.Builder.setMetadata(downloadWithItems: DownloadWithItems) = apply 
     val chapters = downloadChapters.map(DownloadChapter::toChapterSegment)
     val streams = downloadWithItems.toStreams()
 
-    val extras = bundleOf(
-        MediaMetadataCompat.METADATA_KEY_TITLE to download.title,
-        MediaMetadataCompat.METADATA_KEY_ARTIST to download.uploader,
-        IntentData.videoId to download.videoId,
-        IntentData.streams to JsonHelper.json.encodeToString(streams),
-        IntentData.chapters to JsonHelper.json.encodeToString(chapters)
-    )
+    val extras = buildBundle {
+        put(PlatformMediaMetadata.METADATA_KEY_TITLE, download.title)
+        put(PlatformMediaMetadata.METADATA_KEY_ARTIST, download.uploader)
+        put(IntentData.videoId, download.videoId)
+        put(IntentData.streams, JsonHelper.json.encodeToString(streams))
+        put(IntentData.chapters, JsonHelper.json.encodeToString(chapters))
+    }
     setMediaMetadata(
         MediaMetadata.Builder()
             .setTitle(download.title)

@@ -7,12 +7,13 @@ import android.text.Editable
 import android.text.TextWatcher
 import android.widget.SeekBar
 import android.widget.Toast
-import androidx.core.os.bundleOf
 import androidx.fragment.app.DialogFragment
 import androidx.fragment.app.setFragmentResult
 import com.github.libretube.R
 import com.github.libretube.constants.IntentData
 import com.github.libretube.databinding.DialogColorPickerBinding
+import com.github.libretube.extensions.buildBundle
+import com.github.libretube.extensions.put
 import com.google.android.material.dialog.MaterialAlertDialogBuilder
 
 class ColorPickerDialog : DialogFragment(), SeekBar.OnSeekBarChangeListener {
@@ -72,7 +73,7 @@ class ColorPickerDialog : DialogFragment(), SeekBar.OnSeekBarChangeListener {
                 val color = getColor()
                 setFragmentResult(
                     COLOR_PICKER_REQUEST_KEY,
-                    bundleOf(IntentData.color to color)
+                    buildBundle { put(IntentData.color, color) }
                 )
             }
             .setNegativeButton(R.string.cancel, null)

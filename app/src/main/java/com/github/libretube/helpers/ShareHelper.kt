@@ -5,12 +5,13 @@ import android.content.Context
 import android.content.Intent
 import android.net.Uri
 import androidx.core.content.FileProvider
-import androidx.core.os.bundleOf
 import androidx.fragment.app.FragmentManager
 import com.github.libretube.BuildConfig
 import com.github.libretube.R
 import com.github.libretube.constants.IntentData
 import com.github.libretube.enums.ShareObjectType
+import com.github.libretube.extensions.buildBundle
+import com.github.libretube.extensions.put
 import com.github.libretube.obj.ShareData
 import com.github.libretube.ui.dialogs.ShareDialog
 import com.github.libretube.ui.dialogs.ShareDialog.Companion.YOUTUBE_FRONTEND_URL
@@ -29,9 +30,10 @@ object ShareHelper {
     ) {
         if (shareObjectType == ShareObjectType.VIDEO) {
             ShareDialog().apply {
-                arguments = bundleOf(
-                    IntentData.id to id, IntentData.shareData to shareData
-                )
+                arguments = buildBundle {
+                    put(IntentData.id, id)
+                    put(IntentData.shareData, shareData)
+                }
             }.show(fragmentManager, ShareDialog::class.java.name)
             return
         }

@@ -3,7 +3,6 @@ package com.github.libretube.ui.dialogs
 import android.app.Dialog
 import android.os.Bundle
 import android.widget.Toast
-import androidx.core.os.bundleOf
 import androidx.core.view.isVisible
 import androidx.fragment.app.DialogFragment
 import androidx.fragment.app.setFragmentResult
@@ -12,6 +11,8 @@ import com.github.libretube.R
 import com.github.libretube.api.PlaylistsHelper
 import com.github.libretube.constants.IntentData
 import com.github.libretube.databinding.DialogCreatePlaylistBinding
+import com.github.libretube.extensions.buildBundle
+import com.github.libretube.extensions.put
 import com.github.libretube.extensions.toastFromMainDispatcher
 import com.google.android.material.dialog.MaterialAlertDialogBuilder
 import kotlinx.coroutines.Dispatchers
@@ -47,10 +48,10 @@ class CreatePlaylistDialog : DialogFragment() {
                     if (playlistId != null) {
                         setFragmentResult(
                             CREATE_PLAYLIST_DIALOG_REQUEST_KEY,
-                            bundleOf(
-                                IntentData.playlistTask to true,
-                                IntentData.playlistId to playlistId
-                            ),
+                            buildBundle {
+                                put(IntentData.playlistTask, true)
+                                put(IntentData.playlistId, playlistId)
+                            },
                         )
                     }
                     appContext?.toastFromMainDispatcher(
@@ -82,10 +83,10 @@ class CreatePlaylistDialog : DialogFragment() {
                     playlistId?.let {
                         setFragmentResult(
                             CREATE_PLAYLIST_DIALOG_REQUEST_KEY,
-                            bundleOf(
-                                IntentData.playlistTask to true,
-                                IntentData.playlistId to playlistId
-                            )
+                            buildBundle {
+                                put(IntentData.playlistTask, true)
+                                put(IntentData.playlistId, playlistId)
+                            }
                         )
                     }
                     dismiss()

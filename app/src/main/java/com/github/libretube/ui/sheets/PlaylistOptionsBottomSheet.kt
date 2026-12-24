@@ -1,7 +1,6 @@
 package com.github.libretube.ui.sheets
 
 import android.os.Bundle
-import androidx.core.os.bundleOf
 import androidx.lifecycle.lifecycleScope
 import com.github.libretube.R
 import com.github.libretube.api.MediaServiceRepository
@@ -11,6 +10,8 @@ import com.github.libretube.enums.ImportFormat
 import com.github.libretube.enums.PlaylistType
 import com.github.libretube.enums.ShareObjectType
 import com.github.libretube.enums.menuoption.PlayListBottomSheetItem
+import com.github.libretube.extensions.buildBundle
+import com.github.libretube.extensions.put
 import com.github.libretube.extensions.serializable
 import com.github.libretube.extensions.toID
 import com.github.libretube.extensions.toastFromMainDispatcher
@@ -124,27 +125,27 @@ class PlaylistOptionsBottomSheet : BaseBottomSheet() {
 
             PlayListBottomSheetItem.Delete -> {
                 val newDeletePlaylistDialog = DeletePlaylistDialog()
-                newDeletePlaylistDialog.arguments = bundleOf(
-                    IntentData.playlistId to playlistId
-                )
+                newDeletePlaylistDialog.arguments = buildBundle {
+                    put(IntentData.playlistId, playlistId)
+                }
                 newDeletePlaylistDialog.show(mFragmentManager, null)
             }
 
             PlayListBottomSheetItem.Rename -> {
                 val newRenamePlaylistDialog = RenamePlaylistDialog()
-                newRenamePlaylistDialog.arguments = bundleOf(
-                    IntentData.playlistId to playlistId,
-                    IntentData.playlistName to playlistName
-                )
+                newRenamePlaylistDialog.arguments = buildBundle {
+                    put(IntentData.playlistId, playlistId)
+                    put(IntentData.playlistName, playlistName)
+                }
                 newRenamePlaylistDialog.show(mFragmentManager, null)
             }
 
             PlayListBottomSheetItem.ChangeDescription -> {
                 val newPlaylistDescriptionDialog = PlaylistDescriptionDialog()
-                newPlaylistDescriptionDialog.arguments = bundleOf(
-                    IntentData.playlistId to playlistId,
-                    IntentData.playlistDescription to ""
-                )
+                newPlaylistDescriptionDialog.arguments = buildBundle {
+                    put(IntentData.playlistId, playlistId)
+                    put(IntentData.playlistDescription, "")
+                }
                 newPlaylistDescriptionDialog.show(mFragmentManager, null)
             }
 

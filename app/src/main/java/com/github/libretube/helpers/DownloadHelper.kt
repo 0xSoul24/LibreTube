@@ -4,7 +4,6 @@ import android.content.Context
 import android.content.Intent
 import androidx.core.content.ContextCompat
 import androidx.core.net.toUri
-import androidx.core.os.bundleOf
 import androidx.fragment.app.FragmentManager
 import com.github.libretube.R
 import com.github.libretube.api.PlaylistsHelper
@@ -15,6 +14,8 @@ import com.github.libretube.db.obj.DownloadItem
 import com.github.libretube.db.obj.DownloadWithItems
 import com.github.libretube.enums.FileType
 import com.github.libretube.enums.PlaylistType
+import com.github.libretube.extensions.buildBundle
+import com.github.libretube.extensions.put
 import com.github.libretube.extensions.toID
 import com.github.libretube.extensions.toastFromMainDispatcher
 import com.github.libretube.parcelable.DownloadData
@@ -69,7 +70,7 @@ object DownloadHelper {
 
         if (externalProviderPackageName.isBlank()) {
             DownloadDialog().apply {
-                arguments = bundleOf(IntentData.videoId to videoId)
+                arguments = buildBundle { put(IntentData.videoId, videoId) }
             }.show(fragmentManager, DownloadDialog::class.java.name)
         } else {
             val intent = Intent(Intent.ACTION_VIEW)
@@ -79,7 +80,7 @@ object DownloadHelper {
                     VIDEO_MIMETYPE
                 )
 
-            runCatching { context.startActivity(intent) }
+            val _ = runCatching { context.startActivity(intent) }
         }
     }
 
@@ -95,11 +96,11 @@ object DownloadHelper {
 
         if (externalProviderPackageName.isBlank()) {
             val downloadPlaylistDialog = DownloadPlaylistDialog().apply {
-                arguments = bundleOf(
-                    IntentData.playlistId to playlistId,
-                    IntentData.playlistName to playlistName,
-                    IntentData.playlistType to playlistType
-                )
+                arguments = buildBundle {
+                    put(IntentData.playlistId, playlistId)
+                    put(IntentData.playlistName, playlistName)
+                    put(IntentData.playlistType, playlistType)
+                }
             }
             downloadPlaylistDialog.show(fragmentManager, null)
         } else if (playlistType == PlaylistType.PUBLIC) {
@@ -110,7 +111,7 @@ object DownloadHelper {
                     VIDEO_MIMETYPE
                 )
 
-            runCatching { context.startActivity(intent) }
+            val _ = runCatching { context.startActivity(intent) }
         } else {
             CoroutineScope(Dispatchers.IO).launch {
                 val playlistVideoIds = try {
@@ -128,7 +129,7 @@ object DownloadHelper {
                     )
 
                 withContext(Dispatchers.Main) {
-                    runCatching { context.startActivity(intent) }
+                    val _ = runCatching { context.startActivity(intent) }
                 }
             }
         }
@@ -157,7 +158,7 @@ object DownloadHelper {
         items.forEach {
             it.path.deleteIfExists()
         }
-        runCatching {
+        val _ = runCatching {
             download.thumbnailPath?.deleteIfExists()
         }
 

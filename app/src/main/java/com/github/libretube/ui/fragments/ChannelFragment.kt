@@ -3,7 +3,6 @@ package com.github.libretube.ui.fragments
 import android.os.Bundle
 import android.util.Log
 import android.view.View
-import androidx.core.os.bundleOf
 import androidx.core.view.isGone
 import androidx.core.view.isVisible
 import androidx.fragment.app.Fragment
@@ -19,7 +18,9 @@ import com.github.libretube.api.obj.ChannelTab
 import com.github.libretube.constants.IntentData
 import com.github.libretube.databinding.FragmentChannelBinding
 import com.github.libretube.extensions.TAG
+import com.github.libretube.extensions.buildBundle
 import com.github.libretube.extensions.formatShort
+import com.github.libretube.extensions.put
 import com.github.libretube.extensions.toastFromMainDispatcher
 import com.github.libretube.helpers.ClipboardHelper
 import com.github.libretube.helpers.ImageHelper
@@ -137,12 +138,12 @@ class ChannelFragment : Fragment(R.layout.fragment_channel) {
         binding.showMore.setOnClickListener {
             ChannelOptionsBottomSheet()
                 .apply {
-                    arguments = bundleOf(
-                        IntentData.channelId to channelId,
-                        IntentData.channelName to channelName,
-                        IntentData.isSubscribed to isSubscribed,
-                        IntentData.channelAvatar to channel.avatarUrl,
-                    )
+                    arguments = buildBundle {
+                        put(IntentData.channelId, channelId)
+                        put(IntentData.channelName, channelName)
+                        put(IntentData.isSubscribed, isSubscribed)
+                        put(IntentData.channelAvatar, channel.avatarUrl)
+                    }
                 }
                 .show(childFragmentManager)
         }
@@ -215,8 +216,8 @@ class ChannelContentAdapter(
     override fun getItemCount() = list.size
 
     override fun createFragment(position: Int) = ChannelContentFragment().apply {
-        arguments = bundleOf(
-            IntentData.tabData to list[position],
-        )
+        arguments = buildBundle {
+            put(IntentData.tabData, list[position])
+        }
     }
 }

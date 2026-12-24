@@ -31,7 +31,6 @@ import androidx.core.content.ContextCompat
 import androidx.core.content.getSystemService
 import androidx.core.graphics.drawable.toDrawable
 import androidx.core.net.toUri
-import androidx.core.os.bundleOf
 import androidx.core.os.postDelayed
 import androidx.core.view.WindowCompat
 import androidx.core.view.isGone
@@ -68,8 +67,10 @@ import com.github.libretube.enums.PlayerCommand
 import com.github.libretube.enums.PlayerEvent
 import com.github.libretube.enums.SbSkipOptions
 import com.github.libretube.enums.ShareObjectType
+import com.github.libretube.extensions.buildBundle
 import com.github.libretube.extensions.formatShort
 import com.github.libretube.extensions.parcelable
+import com.github.libretube.extensions.put
 import com.github.libretube.extensions.serializableExtra
 import com.github.libretube.extensions.toID
 import com.github.libretube.extensions.togglePlayPauseState
@@ -494,11 +495,11 @@ class PlayerFragment : Fragment(R.layout.fragment_player), CustomPlayerCallback 
             ).toTypedArray()
 
             PlayOfflineDialog().apply {
-                arguments = bundleOf(
-                    IntentData.videoId to videoId,
-                    IntentData.videoTitle to localDownloadVersion.download.title,
-                    IntentData.downloadInfo to downloadInfo
-                )
+                arguments = buildBundle {
+                    put(IntentData.videoId, videoId)
+                    put(IntentData.videoTitle, localDownloadVersion.download.title)
+                    put(IntentData.downloadInfo, downloadInfo)
+                }
             }.show(fragmentManager, null)
         } else {
             attachToPlayerService(playerData, createNewSession)
@@ -544,16 +545,16 @@ class PlayerFragment : Fragment(R.layout.fragment_player), CustomPlayerCallback 
         val [serviceClass, args] = if (isOffline) {
             val isNoInternet = activity is NoInternetActivity
 
-            OfflinePlayerService::class.java to bundleOf(
-                IntentData.playerData to playerData
-                    .copy(downloadTab = playerData.downloadTab ?: DownloadTab.VIDEO),
-                IntentData.noInternet to isNoInternet
-            )
+            OfflinePlayerService::class.java to buildBundle {
+                put(IntentData.playerData, playerData
+                    .copy(downloadTab = playerData.downloadTab ?: DownloadTab.VIDEO))
+                put(IntentData.noInternet, isNoInternet)
+            }
         } else {
-            OnlinePlayerService::class.java to bundleOf(
-                IntentData.playerData to playerData,
-                IntentData.audioOnly to false
-            )
+            OnlinePlayerService::class.java to buildBundle {
+                put(IntentData.playerData, playerData)
+                put(IntentData.audioOnly, false)
+            }
         }
 
         BackgroundHelper.startMediaService(
@@ -714,7 +715,7 @@ class PlayerFragment : Fragment(R.layout.fragment_player), CustomPlayerCallback 
             updateMaxSheetHeight()
             commentsViewModel.videoIdLiveData.updateIfChanged(videoId)
             CommentsSheet()
-                .apply { arguments = bundleOf(IntentData.channelAvatar to streams.uploaderAvatar) }
+                .apply { arguments = buildBundle { put(IntentData.channelAvatar, streams.uploaderAvatar) } }
                 .show(childFragmentManager)
         }
 
@@ -760,7 +761,7 @@ class PlayerFragment : Fragment(R.layout.fragment_player), CustomPlayerCallback 
             if (!::streams.isInitialized) return@setOnClickListener
 
             AddToPlaylistDialog().apply {
-                arguments = bundleOf(IntentData.videoInfo to streams.toStreamItem(videoId))
+                arguments = buildBundle { put(IntentData.videoInfo, streams.toStreamItem(videoId)) }
             }.show(childFragmentManager, AddToPlaylistDialog::class.java.name)
         }
 
@@ -816,15 +817,15 @@ class PlayerFragment : Fragment(R.layout.fragment_player), CustomPlayerCallback 
     fun switchToAudioMode() {
         playerController.sendCustomCommand(
             AbstractPlayerService.runPlayerActionCommand,
-            bundleOf(PlayerCommand.TOGGLE_AUDIO_ONLY_MODE.name to true)
+            buildBundle { put(PlayerCommand.TOGGLE_AUDIO_ONLY_MODE.name, true) }
         )
         // disable autoplay countdown while the audio player is running
         // otherwise playback of the next video wouldn't start automatically because
         // it awaits the start of the autoplay countdown
         playerController.sendCustomCommand(
-            AbstractPlayerService.runPlayerActionCommand, bundleOf(
-                PlayerCommand.SET_AUTOPLAY_COUNTDOWN_ENABLED.name to false
-            )
+            AbstractPlayerService.runPlayerActionCommand, buildBundle {
+                put(PlayerCommand.SET_AUTOPLAY_COUNTDOWN_ENABLED.name, false)
+            }
         )
 
         binding.player.detachPlayer()
@@ -955,9 +956,9 @@ class PlayerFragment : Fragment(R.layout.fragment_player), CustomPlayerCallback 
         this.autoPlayCountdownEnabled = enabled
 
         playerController.sendCustomCommand(
-            AbstractPlayerService.runPlayerActionCommand, bundleOf(
-                PlayerCommand.SET_AUTOPLAY_COUNTDOWN_ENABLED.name to enabled
-            )
+            AbstractPlayerService.runPlayerActionCommand, buildBundle {
+                put(PlayerCommand.SET_AUTOPLAY_COUNTDOWN_ENABLED.name, enabled)
+            }
         )
     }
 
@@ -965,9 +966,9 @@ class PlayerFragment : Fragment(R.layout.fragment_player), CustomPlayerCallback 
         if (!::playerController.isInitialized) return
 
         playerController.sendCustomCommand(
-            AbstractPlayerService.runPlayerActionCommand, bundleOf(
-                PlayerCommand.SET_VIDEO_TRACK_TYPE_DISABLED.name to disabled
-            )
+            AbstractPlayerService.runPlayerActionCommand, buildBundle {
+                put(PlayerCommand.SET_VIDEO_TRACK_TYPE_DISABLED.name, disabled)
+            }
         )
     }
 
@@ -990,16 +991,16 @@ class PlayerFragment : Fragment(R.layout.fragment_player), CustomPlayerCallback 
         // disable the auto PiP mode for SDK >= 32
         // wrapped in runCatching since the activity may already be finishing/destroyed
         // at this point, which makes the system throw an IllegalStateException
-        runCatching {
+        val _ = runCatching {
             PictureInPictureCompat
                 .setPictureInPictureParams(requireActivity(), pipParams)
         }
 
-        runCatching {
+        val _ = runCatching {
             if (fullscreenDialog.isShowing) fullscreenDialog.dismiss()
         }
 
-        runCatching {
+        val _ = runCatching {
             // unregister the receiver for player actions
             context?.unregisterReceiver(playerActionReceiver)
         }
@@ -1088,9 +1089,9 @@ class PlayerFragment : Fragment(R.layout.fragment_player), CustomPlayerCallback 
 
         // use the video's default audio track when starting playback
         playerController.sendCustomCommand(
-            AbstractPlayerService.runPlayerActionCommand, bundleOf(
-                PlayerCommand.SET_AUDIO_ROLE_FLAGS.name to C.ROLE_FLAG_MAIN
-            )
+            AbstractPlayerService.runPlayerActionCommand, buildBundle {
+                put(PlayerCommand.SET_AUDIO_ROLE_FLAGS.name, C.ROLE_FLAG_MAIN)
+            }
         )
 
         setAutoPlayCountdownEnabled(PlayerHelper.autoPlayCountdown)
@@ -1115,7 +1116,7 @@ class PlayerFragment : Fragment(R.layout.fragment_player), CustomPlayerCallback 
     fun playVideo(videoId: String) {
         playerController.sendCustomCommand(
             AbstractPlayerService.runPlayerActionCommand,
-            bundleOf(PlayerCommand.PLAY_VIDEO_BY_ID.name to videoId)
+            buildBundle { put(PlayerCommand.PLAY_VIDEO_BY_ID.name, videoId) }
         )
     }
 
@@ -1125,7 +1126,7 @@ class PlayerFragment : Fragment(R.layout.fragment_player), CustomPlayerCallback 
     fun playNextVideo() {
         playerController.sendCustomCommand(
             AbstractPlayerService.runPlayerActionCommand,
-            bundleOf(PlayerCommand.PLAY_NEXT_VIDEO.name to null)
+            buildBundle { putString(PlayerCommand.PLAY_NEXT_VIDEO.name, null) }
         )
     }
 
@@ -1269,7 +1270,7 @@ class PlayerFragment : Fragment(R.layout.fragment_player), CustomPlayerCallback 
         disableController()
         playerBackgroundBinding.autoplayCountdown.setHideSelfListener {
             // could fail if the video already got closed before
-            runCatching {
+            val _ = runCatching {
                 playerBackgroundBinding.autoplayCountdown.isGone = true
                 binding.player.useController = true
             }

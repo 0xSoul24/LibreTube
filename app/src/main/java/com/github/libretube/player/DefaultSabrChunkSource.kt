@@ -395,7 +395,8 @@ class DefaultSabrChunkSource(
             0,
             0,
             numberOfTracks,
-            numberOfExcludedTracks
+            numberOfExcludedTracks,
+            /* locationSteeringActive= */ false
         )
     }
 

@@ -3,12 +3,13 @@ package com.github.libretube.ui.dialogs
 import android.app.Dialog
 import android.os.Bundle
 import android.widget.ArrayAdapter
-import androidx.core.os.bundleOf
 import androidx.fragment.app.DialogFragment
 import androidx.fragment.app.setFragmentResult
 import com.github.libretube.R
 import com.github.libretube.constants.IntentData
 import com.github.libretube.databinding.DialogPlayOfflineBinding
+import com.github.libretube.extensions.buildBundle
+import com.github.libretube.extensions.put
 import com.github.libretube.util.TextUtils
 import com.google.android.material.dialog.MaterialAlertDialogBuilder
 
@@ -31,13 +32,13 @@ class PlayOfflineDialog : DialogFragment() {
             .setPositiveButton(R.string.yes) { _, _ ->
                 setFragmentResult(
                     PLAY_OFFLINE_DIALOG_REQUEST_KEY,
-                    bundleOf(IntentData.isPlayingOffline to true)
+                    buildBundle { put(IntentData.isPlayingOffline, true) }
                 )
             }
             .setNegativeButton(getString(R.string.cancel)) { _, _ ->
                 setFragmentResult(
                     PLAY_OFFLINE_DIALOG_REQUEST_KEY,
-                    bundleOf(IntentData.isPlayingOffline to false)
+                    buildBundle { put(IntentData.isPlayingOffline, false) }
                 )
             }
             .show()
