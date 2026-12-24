@@ -8,23 +8,27 @@ import androidx.fragment.app.DialogFragment
 import com.github.libretube.R
 import com.github.libretube.constants.IntentData.appUpdateChangelog
 import com.github.libretube.constants.IntentData.appUpdateURL
+import com.github.libretube.constants.IntentData.appUpdateVersion
 import com.google.android.material.dialog.MaterialAlertDialogBuilder
 
 class UpdateAvailableDialog : DialogFragment() {
     private var changelog: String? = null
     private var releaseUrl: String? = null
+    private var version: String? = null
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         arguments?.run {
             changelog = getString(appUpdateChangelog)
             releaseUrl = getString(appUpdateURL)
+            version = getString(appUpdateVersion)
         }
     }
 
     override fun onCreateDialog(savedInstanceState: Bundle?): Dialog {
         return MaterialAlertDialogBuilder(requireContext())
-            .setTitle(R.string.update_available)
+            // only some of the translations contain the version
+            .setTitle(getString(R.string.update_available).format(version.orEmpty()))
             .setMessage(changelog)
             .setPositiveButton(R.string.download) { _, _ ->
                 releaseUrl?.let {

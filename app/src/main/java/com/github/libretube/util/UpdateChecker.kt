@@ -9,6 +9,7 @@ import com.github.libretube.R
 import com.github.libretube.api.RetrofitInstance
 import com.github.libretube.constants.IntentData.appUpdateChangelog
 import com.github.libretube.constants.IntentData.appUpdateURL
+import com.github.libretube.constants.IntentData.appUpdateVersion
 import com.github.libretube.extensions.TAG
 import com.github.libretube.extensions.toastFromMainDispatcher
 import com.github.libretube.ui.dialogs.UpdateAvailableDialog
@@ -27,7 +28,7 @@ class UpdateChecker(private val context: Context) {
 
             if (currentAppVersion != update) {
                 withContext(Dispatchers.Main) {
-                    showUpdateAvailableDialog(response.body, response.htmlUrl)
+                    showUpdateAvailableDialog(response.name, response.body, response.htmlUrl)
                 }
                 Log.i(TAG(), response.toString())
             } else if (isManualCheck) {
@@ -39,6 +40,7 @@ class UpdateChecker(private val context: Context) {
     }
 
     private fun showUpdateAvailableDialog(
+        version: String,
         changelog: String,
         url: String
     ) {
@@ -47,6 +49,7 @@ class UpdateChecker(private val context: Context) {
             Bundle().apply {
                 putString(appUpdateChangelog, sanitizeChangelog(changelog))
                 putString(appUpdateURL, url)
+                putString(appUpdateVersion, version)
             }
         dialog.arguments = args
         val fragmentManager = (context as? FragmentActivity)?.supportFragmentManager
