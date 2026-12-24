@@ -10,7 +10,6 @@
     <string name="login">உள் நுழை</string>
     <string name="logout">வெளியேறு</string>
     <string name="share">பகிர்</string>
-    <string name="instances">தேர்ந்தெடு…</string>
     <string name="unsubscribe">சந்தா நீக்கு</string>
     <string name="subscribe">சந்தாசேர்</string>
     <string name="cancel">நிராகரி</string>
@@ -28,7 +27,6 @@
     <string name="app_theme">கருப்பொருள்</string>
     <string name="server_error">தேர்ந்தெடுக்கப்பட்ட சேவையகத்தில் சிக்கல் இருப்பதாகத் தெரிகிறது. மற்றொரு நிகழ்வை முயற்சிக்கவும்.</string>
     <string name="unknown_error">பிணைய பிழை.</string>
-    <string name="notgmail">இது ஒரு குழாய் கணக்குக்கானது</string>
     <string name="defres">வீடியோ தீர்மானம்</string>
     <string name="grid">கட்டம் நெடுவரிசைகள் (உருவப்படம்)</string>
     <string name="about">பற்றி</string>
@@ -51,7 +49,6 @@
     <string name="play_next">அடுத்து விளையாடுங்கள்</string>
     <string name="shuffle">கலக்கு</string>
     <string name="category_preview">முன்னோட்டம்/மறுபரிசீலனை</string>
-    <string name="deleteAccount_summary">உங்கள் குழாய் கணக்கை நீக்கவும்</string>
     <string name="never">ஒருபோதும்</string>
     <string name="autoRotatePlayer">ஆட்டோ-ஃபுல்ச்கிரீன்</string>
     <string name="none">எதுவுமில்லை</string>
@@ -68,8 +65,6 @@
     <string name="automatic_once">ஒரு முறை தானியங்கி</string>
     <string name="change">மாற்றம்</string>
     <string name="dialog_play_offline_title">இந்த வீடியோவின் உள்ளக பதிப்பு கிடைக்கிறது.</string>
-    <string name="local_feed_extraction">உள்ளக தீவன பிரித்தெடுத்தல்</string>
-    <string name="local_feed_extraction_summary">YouTube இலிருந்து நேரடியாக ஊட்டத்தைப் பெறுங்கள். இது கணிசமாக மெதுவாக இருக்கலாம்.</string>
     <string name="rewind">முன்னாடி</string>
     <string name="stats_for_nerds">மேதாவிகளுக்கான புள்ளிவிவரங்கள்</string>
     <string name="emptyPlaylistDescription">பிளேலிச்ட் விளக்கம் காலியாக இருக்க முடியாது</string>
@@ -87,7 +82,6 @@
     <string name="darkTheme">இருண்ட</string>
     <string name="subscribers">%1$s சந்தாதாரர்கள்</string>
     <string name="settings">அமைப்புகள்</string>
-    <string name="instance">சான்று</string>
     <string name="customization">சரிசெய்தல்</string>
     <string name="uploaderAndVideoCount">%1$s • %2$d வீடியோக்கள்</string>
     <string name="subscriberAndVideoCounts">%1$s சந்தாதாரர்கள் • %2$d வீடியோக்கள்</string>
@@ -120,7 +114,6 @@
     <string name="upcoming">வரவிருக்கும்</string>
     <string name="shareTo">முகவரி ஐ பகிரவும்</string>
     <string name="legacyIcon">இழந்த மரபு</string>
-    <string name="customInstance_summary">சேர்க்கவும்…</string>
     <string name="instance_name">சான்று பெயர்</string>
     <string name="instance_api_url">உதாரணமாக பநிஇ க்கு முகவரி</string>
     <string name="invalid_url">வேலை செய்யும் முகவரி ஐ உள்ளிடவும்</string>
@@ -142,7 +135,6 @@
     <string name="github">கிரப்</string>
     <string name="fullscreen_orientation">முழுத்திரை நோக்குநிலை</string>
     <string name="pure_theme_summary">தூய வெள்ளை/கருப்பு கருப்பொருள்</string>
-    <string name="reset_watch_positions">மீட்டமை</string>
     <string name="system_caption_style">கணினி தலைப்பு பாணி</string>
     <string name="rich_caption_rendering_summary">மிகவும் பணக்கார மற்றும் தனிப்பயனாக்கப்பட்ட அனுபவத்திற்கு வலை தலைப்புகளை வழங்கவும்</string>
     <string name="captions">தலைப்புகள்</string>
@@ -296,7 +288,6 @@
     <string name="birdIcon">பறவை உயர்த்தப்பட்டது</string>
     <string name="pauseOnScreenOff">சுய-சரிவு</string>
     <string name="title">தலைப்பு</string>
-    <string name="creation_date_reversed">உருவாக்கும் தேதி (தலைகீழ்)</string>
     <string name="alphabetic">அகரவரிசை</string>
     <string name="unknown_or_no_audio">தெரியாத அல்லது ஆடியோ இல்லை</string>
     <string name="screen_orientation">திரை நோக்குநிலை</string>
@@ -397,7 +388,6 @@
     <string name="data_saver_mode_summary">சிறு உருவங்கள் மற்றும் பிற படங்களைத் தவிர்க்கவும்</string>
     <string name="search_history_summary">தேடல்களை நினைவில் கொள்க</string>
     <string name="watch_history_summary">பார்த்த வீடியோக்களை உள்நாட்டில் கண்காணிக்கவும்</string>
-    <string name="history_summary">வரலாற்றைப் பார்த்து தேடல்</string>
     <string name="copy_tooltip">நகலெடு</string>
     <string name="autoplay_countdown">ஆட்டோபிளே கவுண்டவுன்</string>
     <string name="skip_segment">பிரிவைத் தவிர்க்கவும்</string>
@@ -409,9 +399,7 @@
     <string name="alternative_pip_controls">மாற்று குழாய் கட்டுப்பாடுகள்</string>
     <string name="external_download_provider_summary">வீடியோக்களைப் பதிவிறக்க நீங்கள் பயன்படுத்த விரும்பும் பயன்பாட்டின் தொகுப்பு பெயரை உள்ளிடவும். லிப்ரெட்யூப்பின் உள்ளடிக்கிய பதிவிறக்கத்தைப் பயன்படுத்த காலியாக விடவும்.</string>
     <string name="screenshot">திரைக்காட்சி</string>
-    <string name="local_stream_extraction">உள்ளக ச்ட்ரீம் பிரித்தெடுத்தல்</string>
     <string name="push_channel_description">புதிய ச்ட்ரீம்கள் கிடைக்கும்போது அறிவிப்பைக் காட்டுகிறது.</string>
-    <string name="unlimited_search_history">வரம்பற்ற தேடல் வரலாறு</string>
     <string name="import_temp_playlist_summary">\'%1$s\' என்ற புதிய பிளேலிச்ட்டை உருவாக்க விரும்புகிறீர்களா? பிளேலிச்ட்டில் %2$d வீடியோக்கள் இருக்கும்.</string>
     <string name="finished">முடிந்தது</string>
     <string name="download_completed">பதிவிறக்கம் முடிந்தது</string>
@@ -452,7 +440,6 @@
     <string name="contribute_to_sponsorblock">ஒப்புரவாளர் பிளாக் பங்களிப்பு</string>
     <string name="no_segments_found">இந்த வீடியோவுக்கு இன்னும் பிரிவுகள் எதுவும் இல்லை.</string>
     <string name="external_download_provider">வெளிப்புற பதிவிறக்க வழங்குநர்</string>
-    <string name="local_stream_extraction_summary">குழாய் பயன்படுத்தாமல் YouTube இலிருந்து வீடியோ பிளேபேக் தகவல்களை நேரடியாகப் பெறுங்கள்.</string>
     <plurals name="channel_new_streams">
         <item quantity="one">%d புதிய ச்ட்ரீம்</item>
         <item quantity="other">%d புதிய ச்ட்ரீம்கள்</item>
@@ -477,7 +464,6 @@
     <string name="shapedIcon">வேடிக்கையான வடிவம்</string>
     <string name="flameIcon">பறக்கும் சுடர்</string>
     <string name="auth_instance">அங்கீகார நிகழ்வு</string>
-    <string name="auth_instance_summary">அங்கீகரிக்கப்பட்ட அழைப்புகளுக்கு வேறு நிகழ்வைப் பயன்படுத்தவும்</string>
     <string name="network_metered">அளவிடப்பட்ட</string>
     <string name="background_mode">பின்னணி முறை</string>
     <string name="repeat_mode_all">அனைத்தையும் மீண்டும் செய்யவும்</string>
@@ -487,16 +473,11 @@
     <string name="trends">போக்குகள்</string>
     <string name="bookmarks">புக்மார்க்குகள்</string>
     <string name="bookmark">புத்தககுறி</string>
-    <string name="clear_bookmarks">தெளிவான புக்மார்க்குகள்</string>
     <string name="creation_date">உருவாக்கும் தேதி</string>
     <string name="alphabetic_reversed">அகரவரிசை (தலைகீழ்)</string>
-    <string name="full_local_mode">முழு உள்ளக பயன்முறை</string>
-    <string name="authentication">ஏற்பு</string>
     <string name="never_show_again">இதை மீண்டும் காட்ட வேண்டாம்</string>
     <string name="update_information">தகவலைப் புதுப்பிக்கவும்</string>
     <string name="updating_feed">ஊட்டத்தைப் புதுப்பித்தல்…</string>
-    <string name="mode_of_operation">செயல்பாட்டு முறை</string>
-    <string name="full_local_mode_desc">குழாய் பயன்படுத்தாமல், யூடியூப்பிலிருந்து எல்லாவற்றையும் நேரடியாகப் பெறுங்கள்.</string>
     <string name="show_upcoming_videos">வரவிருக்கும் வீடியோக்களைக் காண்பி</string>
     <string name="createNewPlaylist">புதிய ஒளிச்சரம்</string>
     <string name="gaming">கேமிங்</string>

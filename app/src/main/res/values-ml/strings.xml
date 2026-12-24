@@ -11,7 +11,6 @@
     <string name="register">രജിസ്റ്റർ ചെയ്യൂ</string>
     <string name="logout">പുറത്തു കടക്കുക</string>
     <string name="registered">രജിസ്റ്റർ ചെയ്തു. താങ്കൾക്ക് ചാനലുകൾ സബ്സ്ക്രൈബ് ചെയ്യാം.</string>
-    <string name="instances">തിരഞ്ഞെടുക്കുക…</string>
     <string name="region">പ്രദേശം</string>
     <string name="login_register">പ്രവേശിക്കുക/രജിസ്റ്റർ ചെയ്യുക</string>
     <string name="loggedIn">പ്രവേശിച്ചിരിക്കുന്നു.</string>
@@ -32,7 +31,6 @@
     <string name="password">രഹസ്യവാക്ക്</string>
     <string name="save">ചേർക്കുക</string>
     <string name="cancel">റദ്ദാക്കൂ</string>
-    <string name="notgmail">ഇത് നിങ്ങളുടെ ജിമെയിൽ അക്കൗണ്ട് അല്ല</string>
     <string name="importsuccess">സബ്സ്ക്രൈബ് ചെയ്തു</string>
     <string name="emptyList">ഇവിടെ ഒന്നും ഇല്ല.</string>
     <string name="deletePlaylist">പ്ലേലിസ്റ്റ് ഇല്ലാതാകുക</string>
@@ -48,7 +46,6 @@
     <string name="unsubscribe">സബ്സ്ക്രൈബ് ചെയ്യേണ്ടാ</string>
     <string name="loggedout">പറത്ത് കടന്നു.</string>
     <string name="customInstance">കസ്റ്റ്ം</string>
-    <string name="instance">ഉദാഹരണം</string>
     <string name="channels">ചാനലുകൾ</string>
     <string name="all">എല്ലാം</string>
     <string name="playlists">പ്ലേലിസ്റ്റുകൾ</string>
@@ -137,7 +134,6 @@
     <string name="category_music_offtopic">സംഗീതം: സംഗീതേതര വിഭാഗം</string>
     <string name="addInstance">ഉദാഹരണം ചേർക്കുക</string>
     <string name="related_streams">ബന്ധപ്പെട്ട ഉള്ളടക്കം</string>
-    <string name="customInstance_summary">ചേർക്കുക…</string>
     <string name="general_summary">ഭാഷ, പ്രദേശം</string>
     <string name="caption_settings">അടിക്കുറിപ്പുകൾ</string>
     <string name="none">ഒന്നുമില്ല</string>
@@ -178,8 +174,6 @@
     <string name="duration_reversed">ദൈർഘ്യം (വിപരീതമായി)</string>
     <string name="duration">ദൈർഘ്യം</string>
     <string name="show_search_suggestions">തിരയൽ നിർദ്ദേശങ്ങൾ കാണിക്കുക</string>
-    <string name="unlimited_search_history">പരിധിയില്ലാത്ത തിരയൽ ചരിത്രം</string>
     <string name="alphabetic_reversed">അക്ഷരമാലാക്രമം (വിപരീതമായി)</string>
-    <string name="creation_date_reversed">സൃഷ്‌ടിച്ച തീയതി (വിപരീതമായി)</string>
     <string name="pip">PiP</string>
 </resources>

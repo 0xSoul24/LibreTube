@@ -13,7 +13,6 @@
     <string name="loggedIn">Autenticação iniciada.</string>
     <string name="loggedout">Autenticação finalizada.</string>
     <string name="already_logged_in">Autenticação já iniciada. Se preferir, você pode sair da sua conta.</string>
-    <string name="instances">Escolher…</string>
     <string name="customInstance">Personalizada</string>
     <string name="login_register">Fazer login/criar conta</string>
     <string name="import_from_yt">Importar inscrições</string>
@@ -22,7 +21,6 @@
     <string name="unknown_error">Erro de Rede.</string>
     <string name="error">Algo deu errado.</string>
     <string name="empty">Digite seu nome de usuário e a senha.</string>
-    <string name="notgmail">Isto é para uma conta Piped</string>
     <string name="defres">Resolução dos vídeos</string>
     <string name="grid">Colunas da grade (modo vertical)</string>
     <string name="emptyList">Não há nada aqui.</string>
@@ -57,7 +55,6 @@
     <string name="settings">Configurações</string>
     <string name="videoCount">%1$d vídeos</string>
     <string name="location">Localização</string>
-    <string name="instance">Instância</string>
     <string name="website">Site</string>
     <string name="comments">Comentários</string>
     <string name="noInternet">Conecte-se à Internet primeiro.</string>
@@ -106,7 +103,6 @@
     <string name="shapedIcon">Forma boba</string>
     <string name="gradientIcon">Gradiente suave</string>
     <string name="torchIcon">Tocha moderna</string>
-    <string name="customInstance_summary">Adicionar…</string>
     <string name="version">Versão %1$s</string>
     <string name="category_filler">Enrolação/Piadas</string>
     <string name="category_music_offtopic">Música: Partes sem música</string>
@@ -150,11 +146,9 @@
     <string name="irreversible">Tem certeza\? Isto não pode ser desfeito!</string>
     <string name="least_views">Menos visualizados</string>
     <string name="require_restart">É necessário reiniciar o aplicativo</string>
-    <string name="deleteAccount_summary">Exclua sua conta Piped</string>
     <string name="no_audio">Sem áudio</string>
     <string name="always">Sempre</string>
     <string name="watch_history_summary">Mantenha o controle dos vídeos assistidos</string>
-    <string name="reset_watch_positions">Redefinir</string>
     <string name="autoRotatePlayer">Tela cheia automática</string>
     <string name="notify_new_streams">Receber notificações de novos vídeos</string>
     <string name="most_views">Mais visualizados</string>
@@ -171,7 +165,6 @@
     <string name="watch_history">Histórico de exibição</string>
     <string name="watch_positions">Lembrar posição</string>
     <string name="auth_instance">Instância de autenticação</string>
-    <string name="auth_instance_summary">Usar uma instância diferente para chamadas autenticadas</string>
     <string name="auth_instances">Escolha uma instância de autenticação</string>
     <string name="github">GitHub</string>
     <string name="audio_video">Áudio e vídeo</string>
@@ -193,7 +186,6 @@
     <string name="data_saver_mode">Economia de dados</string>
     <string name="data_saver_mode_summary">Ignorar miniaturas e outras imagens</string>
     <string name="search_history_summary">Lembrar buscas</string>
-    <string name="history_summary">Histórico de buscas e exibição</string>
     <string name="watch_positions_title">Reprodução organizada</string>
     <string name="system_caption_style">Estilo de legenda do sistema</string>
     <string name="captions">Legendas</string>
@@ -271,7 +263,6 @@
     <string name="trending">Em alta agora</string>
     <string name="bookmarks">Favoritos</string>
     <string name="bookmark">Favorito</string>
-    <string name="clear_bookmarks">Excluir favoritos</string>
     <string name="local_playlists">Playlist locais</string>
     <string name="auto">Auto</string>
     <string name="swipe_controls">Controles deslizantes</string>
@@ -346,13 +337,11 @@
         <item quantity="many">%d novos vídeos</item>
         <item quantity="other">%d novos vídeos</item>
     </plurals>
-    <string name="unlimited_search_history">Histórico de busca ilimitado</string>
     <string name="duration">Duração</string>
     <string name="duration_reversed">Duração (invertida)</string>
     <string name="shorts_notifications">Receber notificação de novos vídeos curtos</string>
     <string name="creation_date">Data de criação</string>
     <string name="alphabetic">Alfabética</string>
-    <string name="creation_date_reversed">Data de criação (invertida)</string>
     <string name="alphabetic_reversed">Alfabética (invertida)</string>
     <string name="import_subscriptions_from">Importar inscrições de</string>
     <string name="export_subscriptions_to">Exportar inscrições para</string>
@@ -475,8 +464,6 @@
     <string name="external_download_provider_summary">Digite o nome do pacote da aplicação que deseja usar para baixar vídeos. Deixe em branco para usar o provedor de download do LibreTube.</string>
     <string name="screenshot">Capturar tela</string>
     <string name="pip">PiP</string>
-    <string name="local_stream_extraction">Extrair informações do vídeo localmente</string>
-    <string name="local_stream_extraction_summary">Obtenha informações sobre a reprodução do vídeo diretamente do YouTube sem usar o Piped.</string>
     <string name="local_ryd">Habilitar \'Return Youtube Dislike\'</string>
     <string name="local_ryd_summary">Obtenha informações de \"Não gostei\" diretamente em https://returnyoutubedislikeapi.com</string>
     <string name="import_watch_history">Importar histórico de exibição</string>
@@ -491,14 +478,8 @@
     <string name="export_playlist">Exportar playlist</string>
     <string name="update_information">Informações sobre atualização</string>
     <string name="never_show_again">Não mostrar novamente</string>
-    <string name="local_feed_extraction_summary">Buscar diretamente o feed do YouTube. Isso pode ser significativamente mais lento.</string>
-    <string name="local_feed_extraction">Extração local de feed</string>
     <string name="show_upcoming_videos">Mostrar próximos vídeos</string>
     <string name="updating_feed">Atualizando o feed …</string>
-    <string name="mode_of_operation">Modo de operação</string>
-    <string name="full_local_mode_desc">Obtenha tudo diretamente do YouTube, sem usar o Piped.</string>
-    <string name="authentication">Autenticação</string>
-    <string name="full_local_mode">Modo local completo</string>
     <string name="createNewPlaylist">Criar nova playlist</string>
     <string name="playback_pitch_semitone_error_input">O valor deve estar entre -%1$.1f (mínimo) e %1$.1f (máximo)</string>
     <string name="gaming">Jogos</string>
@@ -544,11 +525,6 @@
     <string name="comment_verified">Verificado</string>
     <string name="comment_pinned">Fixado</string>
     <string name="welcome">Bem-vindo ao LibreTube! Para começar, selecione um modo de sincronização abaixo para decidir se deseja sincronizar seus dados de usuário entre dispositivos.</string>
-    <string name="choose_instance">Por favor, escolha uma instância primeiro!</string>
-    <string name="choose_instance_long">Escolha uma instância do Piped na lista abaixo. A instância do Piped atuará como intermediária entre você e o YouTube. Essas instâncias estão localizadas em diferentes lugares físicos, indicados pelas respectivas bandeiras dos países. Instâncias fisicamente mais próximas de você provavelmente serão mais rápidas do que aquelas que estão mais distantes. Você pode alterar a instância utilizada nas configurações a qualquer momento.</string>
-    <string name="load_data_from">Carregar dados do YouTube de</string>
-    <string name="load_data_from_local">Diretamente do YouTube</string>
-    <string name="load_data_from_piped">via Piped (descontinuado)</string>
     <string name="libretube_sync_server">Servidor de sincronização do LibreTube</string>
     <string name="data_synchronization">Sincronização de dados</string>
     <string name="sync_server_type">Sincronizar dados do usuário (assinaturas, playlists) via</string>

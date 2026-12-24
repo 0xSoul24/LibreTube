@@ -33,7 +33,6 @@
     <string name="subscribers">সাবস্ক্রাইবার সংখ্যা %1$s</string>
     <string name="settings">সেটিংস</string>
     <string name="location">অবস্থান</string>
-    <string name="instance">ইনস্ট্যান্স</string>
     <string name="website">ওয়েবসাইট</string>
     <string name="comments">মন্তব্যগুলো</string>
     <string name="channels">চ্যানেলগুলো</string>
@@ -83,7 +82,6 @@
     <string name="fireIcon">ফ্যাশনেবল আগুন</string>
     <string name="flameIcon">জ্বলন্ত শিখা</string>
     <string name="instance_summary">পাইপড, লগইন এবং অ্যাকাউন্ট</string>
-    <string name="customInstance_summary">যোগ করুন…</string>
     <string name="instance_name">ইনস্ট্যান্সের নাম</string>
     <string name="instance_api_url">ইনস্ট্যান্স এপিআই লিংক</string>
     <string name="addInstance">ইনস্ট্যান্স যোগ করুন</string>
@@ -133,7 +131,6 @@
     <string name="defaultIcon">ডিফল্ট</string>
     <string name="empty_instance">অ্যাপের নাম ও লিংক উল্লেখ করুন।</string>
     <string name="reset_message">সব সেটিংস রিসেট এবং লগ-আউট করুন\?</string>
-    <string name="notgmail">এটি একটি পাইপড অ্যাকাউন্টের জন্য</string>
     <string name="noInternet">প্রথমে ইন্টারনেট চালু করুন।</string>
     <string name="yes">হ্যাঁ</string>
     <string name="search_hint">অনুসন্ধান</string>
@@ -146,7 +143,6 @@
     <string name="loggedIn">লগ ইন করা হয়েছে।</string>
     <string name="loggedout">লগ আউট করা হয়েছে।</string>
     <string name="registered">নিবন্ধন করা হয়েছে। আপনি এখন চ্যানেলগুলো সাবস্ক্রাইব করতে পারবেন।</string>
-    <string name="instances">নির্বাচন করুন…</string>
     <string name="region">এলাকা</string>
     <string name="login_register">লগ ইন/নিবন্ধন</string>
     <string name="importsuccess">সাবস্ক্রাইব করা হয়েছে</string>
@@ -154,11 +150,9 @@
     <string name="login">লগ ইন</string>
     <string name="customInstance">কাস্টম</string>
     <string name="deleteAccount">অ্যাকাউন্ট মুছে ফেলুন</string>
-    <string name="deleteAccount_summary">পাইপড অ্যাকাউন্ট মুছে ফেলুন</string>
     <string name="restore">ফিরিয়ে আনুন</string>
     <string name="turnInternetOn">দয়া করেন ওয়াই-ফাই অথবা মোবাইল ডেটা অন করুন ইন্টারনেটের সাথে যুক্ত হতে।</string>
     <string name="open">খুলুন…</string>
-    <string name="auth_instance_summary">অথেনটিকেশনের জন্য ভিন্ন ইন্সটেন্স ব্যবহার করুন</string>
     <string name="always">সবসময়</string>
     <string name="never">কখনই না</string>
     <string name="watch_history">দেখার ইতিহাস</string>
@@ -215,9 +209,7 @@
     <string name="backup">ব্যাকআপ</string>
     <string name="autoRotatePlayer_summary">ডিভাইস ঘোরালে ফুলস্ক্রিণ প্লেব্যাক</string>
     <string name="watch_history_summary">দেখা ভিডিওগুলোতে ডিভাইসে ট্র্যাক রাখুন</string>
-    <string name="history_summary">দেখা এবং সার্চ হিস্ট্রি</string>
     <string name="watch_positions_title">প্লেব্যাকের পজিশন মনে রাখুন</string>
-    <string name="reset_watch_positions">রিসেট</string>
     <string name="system_caption_style">সিস্টেমের ক্যাপশন স্টাইল</string>
     <string name="general">সাধারণ</string>
     <string name="caption_settings">ক্যাপশনগুলো</string>
@@ -274,7 +266,6 @@
     <string name="exportsuccess">রপ্তানি করা।</string>
     <string name="bookmarks">বুকমার্কগুলো</string>
     <string name="bookmark">বুকমার্ক</string>
-    <string name="clear_bookmarks">বুকমার্ক মুছে দিন</string>
     <string name="replies">রিপ্লাইগুলা</string>
     <string name="download_completed">ডাউনলোড শেষ হয়েছে</string>
     <string name="no_subtitle">সাবটাইটেল নেই</string>
@@ -381,7 +372,6 @@
     <string name="group_name">গ্রুপের নাম</string>
     <string name="did_you_mean">তুমি কি বলতে চাইছো:</string>
     <string name="showing_results_for">এর জন্য ফলাফল দেখানো হচ্ছে:</string>
-    <string name="unlimited_search_history">সীমাহীন অনুসন্ধান ইতিহাস</string>
     <string name="chapters_videoHighlight">ভিডিও হাইলাইট</string>
     <string name="player_channel_name">প্লেয়ার সার্ভিস</string>
     <string name="player_channel_description">ভিডিও চলার সময় একটি বিজ্ঞপ্তি দেখায়</string>

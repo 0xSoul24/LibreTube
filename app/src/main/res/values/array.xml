@@ -1,14 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string-array name="loadDataFrom">
-        <item>@string/load_data_from_local</item>
-        <item>@string/load_data_from_piped</item>
-    </string-array>
-
-    <string-array name="loadDataFromValue">
-        <item>local</item>
-        <item>piped</item>
-    </string-array>
 
     <string-array name="syncProvider">
         <item>@string/none</item>
@@ -161,14 +152,6 @@
         <item>@string/alphabetic_reversed</item>
     </string-array>
 
-    <string-array name="playlistSortOptions">
-        <item>@string/least_recent</item>
-        <item>@string/most_recent</item>
-        <item>@string/duration</item>
-        <item>@string/duration_reversed</item>
-        <item>@string/alphabetic</item>
-        <item>@string/alphabetic_reversed</item>
-    </string-array>
 
     <string-array name="requiredNetwork">
         <item>@string/network_all</item>
@@ -182,12 +165,6 @@
         <item>metered</item>
     </string-array>
 
-    <string-array name="playlistSortingOptions">
-        <item>@string/creation_date</item>
-        <item>@string/creation_date_reversed</item>
-        <item>@string/alphabetic</item>
-        <item>@string/alphabetic_reversed</item>
-    </string-array>
 
     <string-array name="playlistSortingOptionsValues">
         <item>creation_date</item>

@@ -15,7 +15,6 @@
     <string name="cancel">Annuler</string>
     <string name="loggedIn">Connecté(e).</string>
     <string name="loggedout">Déconnecté(e).</string>
-    <string name="instances">Choisir…</string>
     <string name="customInstance">Personnalisé</string>
     <string name="importsuccess">Abonné(e)</string>
     <string name="registered">Inscription réussie ! Vous pouvez maintenant vous abonner à des chaînes.</string>
@@ -28,7 +27,6 @@
     <string name="unknown_error">Erreur réseau.</string>
     <string name="error">Quelque chose s’est mal passé.</string>
     <string name="empty">Vous devez saisir un nom d’utilisateur et un mot de passe.</string>
-    <string name="notgmail">Ceci est pour un compte Piped</string>
     <string name="defres">Résolution de la vidéo</string>
     <string name="addToPlaylist">Ajouter à la playlist</string>
     <string name="success">Fait.</string>
@@ -58,7 +56,6 @@
     <string name="retry">Réessayer</string>
     <string name="noInternet">Connectez-vous d’abord à Internet.</string>
     <string name="website">Site internet</string>
-    <string name="instance">Instance</string>
     <string name="settings">Paramètres</string>
     <string name="location">Emplacement</string>
     <string name="customization">Ajustements</string>
@@ -118,7 +115,6 @@
     <string name="torchIcon">Torche à tendances</string>
     <string name="instance_summary">Synchronisation des données, compte et historique</string>
     <string name="invalid_url">Veuillez saisir une URL qui fonctionne</string>
-    <string name="customInstance_summary">Ajouter…</string>
     <string name="instance_name">Nom de l’instance</string>
     <string name="flameIcon">Flamme volante</string>
     <string name="instance_api_url">URL de l’API de l’instance</string>
@@ -153,14 +149,12 @@
     <string name="pauseOnScreenOff">Pause automatique</string>
     <string name="pauseOnScreenOff_summary">Mettre la lecture en pause lorsque l’écran s’éteint</string>
     <string name="clonePlaylist">Cloner une playlist</string>
-    <string name="deleteAccount_summary">Supprimer votre compte Piped</string>
     <string name="deleteAccount">Supprimer le compte</string>
     <string name="restore">Restaurer</string>
     <string name="watch_history">Historique de lecture</string>
     <string name="watch_positions">Mémoriser la position</string>
     <string name="auth_instance">Instance d’authentification</string>
     <string name="github">GitHub</string>
-    <string name="auth_instance_summary">Utiliser une instance différente pour les appels authentifiés</string>
     <string name="auth_instances">Choisissez une instance d’authentification</string>
     <string name="audio_video">Audio et vidéo</string>
     <string name="fullscreen_orientation">Orientation du mode plein-écran</string>
@@ -180,9 +174,7 @@
     <string name="data_saver_mode">Mode économie de données</string>
     <string name="search_history_summary">Mémoriser les recherches</string>
     <string name="watch_history_summary">Mémoriser les vidéos regardées</string>
-    <string name="history_summary">Historique des vidéos regardées et des recherches</string>
     <string name="watch_positions_title">Mémoriser la position courante des lectures</string>
-    <string name="reset_watch_positions">Réinitialiser</string>
     <string name="system_caption_style">Style de légende du système</string>
     <string name="captions">Légendes</string>
     <string name="none">Aucun</string>
@@ -271,7 +263,6 @@
     <string name="trending">Les tendances du moment</string>
     <string name="bookmarks">Marque-pages</string>
     <string name="bookmark">Marque-page</string>
-    <string name="clear_bookmarks">Effacer les marque-pages</string>
     <string name="brightness">Luminosité</string>
     <string name="volume">Volume</string>
     <string name="no_comments_available">Cette vidéo n’a aucun commentaire.</string>
@@ -335,7 +326,6 @@
     <string name="unsupported_file_format">Format de fichier non pris en charge : %1$s</string>
     <string name="auto_fullscreen_shorts">Plein écran automatique sur les vidéos courtes</string>
     <string name="go_to_video">Aller à la vidéo</string>
-    <string name="creation_date_reversed">Date de création (inversée)</string>
     <string name="alphabetic_reversed">Alphabétique (inversée)</string>
     <string name="fullscreen_gestures">Gestes d’entrée / sortie en plein écran</string>
     <plurals name="channel_new_streams">
@@ -350,7 +340,6 @@
     <string name="duration">Durée</string>
     <string name="alphabetic">Alphabétique</string>
     <string name="creation_date">Date de création</string>
-    <string name="unlimited_search_history">Historique de recherche infini</string>
     <string name="shorts_notifications">Notifications pour les Shorts</string>
     <string name="play_automatically">Lancer automatiquement</string>
     <string name="play_automatically_summary">Lance la vidéo automatiquement durant la sélection</string>
@@ -475,8 +464,6 @@
     <string name="external_download_provider_summary">Entrez le nom du package de l’application que vous souhaitez utiliser pour télécharger des vidéos. Laissez vide pour utiliser le téléchargeur qui est intégré dans LibreTube.</string>
     <string name="screenshot">Capture d’écran</string>
     <string name="pip">PiP</string>
-    <string name="local_stream_extraction">Extraction de flux locaux</string>
-    <string name="local_stream_extraction_summary">Récupérer directement les informations de lecture vidéo de YouTube sans utiliser Piped</string>
     <string name="local_ryd">Extracteur Return Youtube Dislike local</string>
     <string name="local_ryd_summary">Récupérer les mentions « Je n’aime pas » de https://returnyoutubedislikeapi.com</string>
     <string name="import_watch_history">Importer l’historique des vidéos regardées</string>
@@ -489,15 +476,9 @@
     <string name="crashlog">Journal de plantage</string>
     <string name="import_format_list_of_urls">Liste d\'URLs ou d\'identifiants de vidéos</string>
     <string name="export_playlist">Exporter la playlist</string>
-    <string name="local_feed_extraction_summary">Récupérer directement le flux sur YouTube. Cela peut être beaucoup plus lent.</string>
-    <string name="local_feed_extraction">Extraction de flux local</string>
     <string name="never_show_again">Ne plus jamais afficher cela</string>
     <string name="update_information">Information mise à jour</string>
-    <string name="mode_of_operation">Mode de fonctionnement</string>
-    <string name="full_local_mode_desc">Récupérer directement tout de YouTube, sans utiliser Piped.</string>
     <string name="updating_feed">Mise à jour du flux…</string>
-    <string name="full_local_mode">Mode local complet</string>
-    <string name="authentication">Authentification</string>
     <string name="show_upcoming_videos">Afficher les vidéos à venir</string>
     <string name="playback_pitch_semitone_error_input">La valeur doit être comprise entre -%1$.1f (minimum) et %1$.1f (maximum)</string>
     <string name="gaming">Jeux Vidéo</string>
@@ -543,7 +524,6 @@
     <string name="comment_verified">Vérifié</string>
     <string name="comment_pinned">Épinglé</string>
     <string name="courses">Cours</string>
-    <string name="choose_instance">Veuillez d\'abord choisir une instance !</string>
     <string name="libretube_sync_server">Serveur de synchronisation LibreTube</string>
     <string name="export">Exporter</string>
     <string name="exporting">Exportation en cours…</string>
@@ -553,10 +533,6 @@
     <string name="already_downloaded">Vous avez déjà téléchargé cette vidéo !</string>
     <string name="welcome">Bienvenue dans LibreTube ! Pour débuter, sélectionnez un mode de synchronisation ci-dessous et indiquez comment synchroniser vos données utilisateur entre appareils.</string>
     <string name="data_synchronization">Synchronisation des données</string>
-    <string name="choose_instance_long">Veuillez choisir ci-dessous l\'instance Piped que vous souhaitez utiliser. L\'instance Piped servira d\'intermédiaire entre vous et YouTube. Ces instances sont situées à différents emplacements physiques, indiqués par leur(s) drapeau(x) national(aux). Les instances physiquement plus proches de vous sont généralement plus rapides que celles qui le sont moins. Vous pouvez modifier l\'instance que vous utilisez à tout moment dans les paramètres.</string>
-    <string name="load_data_from">Charger les données YouTube depuis</string>
-    <string name="load_data_from_local">En provenance directe de YouTube</string>
-    <string name="load_data_from_piped">via Piped (obsolète)</string>
     <string name="sync_server_type">Synchroniser les données utilisateur (abonnements, playlists) via</string>
     <string name="sync_server_url">URL du serveur de synchronisation LibreTube</string>
     <string name="sync_type_summary_none">Enregistrez toutes les données utilisateur hors ligne dans l\'application. Cela signifie que vous ne pouvez pas synchroniser les données entre vos appareils, mais cela peut être la solution idéale si vous n\'utilisez qu\'un seul appareil ou si la synchronisation entre appareils ne vous intéresse pas.</string>

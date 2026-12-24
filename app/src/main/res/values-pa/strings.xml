@@ -14,7 +14,6 @@
     <string name="login">ਲਾਗ ਇਨ</string>
     <string name="startpage">ਘਰ</string>
     <string name="subscriptions">ਸਬਸਕ੍ਰਿਪਸ਼ਨਾਂ</string>
-    <string name="instances">ਚੁਣੋ…</string>
     <string name="register">ਪੰਜੀਕਰਣ ਕਰੋ</string>
     <string name="logout">ਲਾਗ ਆਊਟ</string>
     <string name="cancel">ਰੱਦ ਕਰੋ</string>
@@ -39,7 +38,6 @@
     <string name="unknown_error">ਨੈੱਟਵਰਕ ਤਰੁੱਟੀ।</string>
     <string name="error">ਕੁਝ ਤਰੁੱਟੀ ਹੋਈ ਹੈ।</string>
     <string name="empty">ਤੁਹਾਨੂੰ ਇੱਕ ਉਪਭੋਗਤਾ ਨਾਮ ਅਤੇ ਪਾਸਵਰਡ ਦਰਜ ਕਰਨਾ ਹੋਵੇਗਾ।</string>
-    <string name="notgmail">ਇਹ ਪਾਈਪ ਖਾਤੇ ਲਈ ਹੈ</string>
     <string name="emptyList">ਇੱਥੇ ਕੁਝ ਨਹੀਂ।</string>
     <string name="deletePlaylist">ਪਲੇਲਿਸਟ ਮਿਟਾਓ</string>
     <string name="areYouSure">ਕੀ ਪਲੇਲਿਸਟ ਨੂੰ ਮਿਟਾਉਣਾ ਹੈ\?</string>
@@ -59,7 +57,6 @@
     <string name="subscribers">%1$s ਗਾਹਕ</string>
     <string name="settings">ਸੈਟਿੰਗਾਂ</string>
     <string name="location">ਲੋਕੇਸ਼ਨ</string>
-    <string name="instance">ਇੰਸਟੈਂਸ</string>
     <string name="website">ਵੈੱਬਸਾਈਟ</string>
     <string name="customization">ਤਬਦੀਲੀਆਂ</string>
     <string name="videoCount">%1$d ਵੀਡੀਓ</string>
@@ -129,7 +126,6 @@
     <string name="torchIcon">ਟਰੈਡੀ ਟਾਰਚ</string>
     <string name="birdIcon">ਬੂਸਟਡ ਪੰਛੀ</string>
     <string name="instance_summary">ਡੇਟਾ ਸਿੰਕ੍ਰੋਨਾਈਜ਼ੇਸ਼ਨ, ਖਾਤਾ ਅਤੇ ਇਤਿਹਾਸ</string>
-    <string name="customInstance_summary">ਸ਼ਾਮਲ ਕਰੋ…</string>
     <string name="instance_name">ਇੰਸਟੈਂਸ ਨਾਮ</string>
     <string name="instance_api_url">URL ਤੋਂ ਇੰਸਟੈਂਸ API</string>
     <string name="addInstance">ਇੰਸਟੈਂਸ ਜੋੜੋ</string>
@@ -155,12 +151,10 @@
     <string name="clonePlaylist">ਪਲੇਲਿਸਟ ਦੀ ਇੰਨ-ਬਿੰਨ ਕਾਪੀ ਤਿਆਰ ਕਰੋ</string>
     <string name="reset">ਡੀਫ਼ਾਲਟ ਰੀਸਟੋਰ ਕਰੋ</string>
     <string name="deleteAccount">ਖਾਤਾ ਮਿਟਾਓ</string>
-    <string name="deleteAccount_summary">ਆਪਣਾ ਪਾਈਪਡ ਖਾਤਾ ਮਿਟਾਓ</string>
     <string name="restore">ਰੀਸਟੋਰ</string>
     <string name="watch_history">ਵੇਖਿਆ ਇਤਿਹਾਸ</string>
     <string name="watch_positions">ਸਥਿਤੀ ਨੂੰ ਯਾਦ ਰੱਖੋ</string>
     <string name="auth_instance">ਪ੍ਰਮਾਣਿਕਤਾ ਇੰਸਟੈਂਸ</string>
-    <string name="auth_instance_summary">ਪ੍ਰਮਾਣਿਤ ਕਾਲਾਂ ਲਈ ਇੱਕ ਵੱਖਰਾ ਇੰਸਟੈਂਸ ਵਰਤੋ</string>
     <string name="auth_instances">ਇੱਕ ਪ੍ਰਮਾਣਿਕਤਾ ਇੰਸਟੈਂਸ ਚੁਣੋ</string>
     <string name="github">ਗਿਟਹੱਬ</string>
     <string name="audio_video">ਆਡੀਓ ਅਤੇ ਵੀਡੀਓ</string>
@@ -184,8 +178,6 @@
     <string name="data_saver_mode_summary">ਥੰਮਨੇਲ ਅਤੇ ਹੋਰ ਚਿੱਤਰ ਸਕਿਪ ਕਰੋ</string>
     <string name="search_history_summary">ਖੋਜਾਂ ਯਾਦ ਰੱਖੋ</string>
     <string name="watch_history_summary">ਵੇਖੇ ਗਏ ਵੀਡੀਓਜ਼ ਦੀ ਸੂਚੀ ਰੱਖੋ</string>
-    <string name="history_summary">ਵੇਖਿਆ \'ਤੇ ਖੋਜਿਆ ਇਤਿਹਾਸ</string>
-    <string name="reset_watch_positions">ਰੀਸੈਟ ਕਰੋ</string>
     <string name="watch_positions_title">ਯਾਦ ਰੱਖੀਆਂ ਪਲੇਬੈਕ ਸਥਿਤੀਆਂ</string>
     <string name="system_caption_style">ਸਿਸਟਮ ਕੈਪਸ਼ਨ ਸ਼ੈਲੀ</string>
     <string name="captions">ਕੈਪਸ਼ਨਾਂ</string>
@@ -281,7 +273,6 @@
     <string name="play_next">ਅਗਲਾ ਚਲਾਓ</string>
     <string name="livestreams">ਲਾਈਵ ਸਟ੍ਰੀਮਾਂ</string>
     <string name="defaultIconLight">ਡਿਫ਼ਾਲਟ ਸਫ਼ੈਦ</string>
-    <string name="clear_bookmarks">ਬੁੱਕਮਾਰਕਸ ਸਾਫ਼ ਕਰੋ</string>
     <string name="auto_quality">ਆਟੋ</string>
     <string name="notification_time">ਨੋਟੀਫਿਕੇਸ਼ਨ ਸਮਾਂ ਸੀਮਿਤ ਕਰੋ</string>
     <string name="layout">ਲੇਆਊਟ</string>
@@ -349,10 +340,8 @@
     <string name="mark_as_unwatched">ਅਣਡਿੱਠੀ ਵਜੋਂ ਨਿਸ਼ਾਨਦੇਹ ਕਰੋ</string>
     <string name="export_playlists_to">ਇਸ ਥਾਂ ਤੇ ਪਲੇਲਿਸਟਾਂ ਨਿਰਯਾਤ ਕਰੋ</string>
     <string name="import_playlists_from">ਪਲੇਲਿਸਟਾਂ ਆਯਾਤ ਕਰੋ</string>
-    <string name="unlimited_search_history">ਇਤਹਾਸ ਦੀ ਅਸੀਮਤ ਖੋਜ</string>
     <string name="duration_reversed">ਮਿਆਦ (ਲੰਬੀ ਤੋਂ ਛੋਟੀ)</string>
     <string name="creation_date">ਸੰਰਚਨਾ ਮਿਤੀ</string>
-    <string name="creation_date_reversed">ਸੰਰਚਨਾ ਮਿਤੀ (ਉਲਟੇ ਕ੍ਰਮ \'ਚ)</string>
     <string name="alphabetic">ਵਰਣਮਾਲਾ ਅਨੁਸਾਰ</string>
     <string name="shorts_notifications">ਸ਼ਾਰਟਸ ਲਈ ਸੂਚਨਾਵਾਂ</string>
     <string name="duration">ਮਿਆਦ</string>
@@ -474,8 +463,6 @@
     <string name="external_download_provider">ਬਾਹਰੀ ਡਾਊਨਲੋਡ ਪ੍ਰੋਵਾਈਡਰ</string>
     <string name="pip">PiP</string>
     <string name="screenshot">ਸਕਰੀਨਸ਼ਾਟ</string>
-    <string name="local_stream_extraction">ਸਥਾਨਕ ਸਟ੍ਰੀਮ ਪ੍ਰਾਪਤੀ</string>
-    <string name="local_stream_extraction_summary">Piped ਦੀ ਵਰਤੋਂ ਕੀਤੇ ਬਿਨਾਂ YouTube ਤੋਂ ਸਿੱਧੇ ਵੀਡੀਓ ਪਲੇਬੈਕ ਜਾਣਕਾਰੀ ਪ੍ਰਾਪਤ ਕਰੋ।</string>
     <string name="local_ryd">ਯੂਟਿਊਬ ਡਿਸਲਾਈਕ ਦੀ ਸਥਾਨਕ ਪ੍ਰਾਪਤੀ ਸਥਾਨਕ ਐਕਸਟਰੈਕਟਰ</string>
     <string name="local_ryd_summary">ਡਿਸਲਾਈਕ ਜਾਣਕਾਰੀ ਸਿੱਧੀ https://returnyoutubedislikeapi.com ਤੋਂ ਪ੍ਰਾਪਤ ਕਰੋ</string>
     <string name="import_watch_history">ਵੇਖਣ ਦਾ ਇਤਿਹਾਸ ਆਯਾਤ ਕਰੋ</string>
@@ -486,15 +473,9 @@
     <string name="upcoming">ਆਗਾਮੀ</string>
     <string name="export_playlist">ਪਲੇਲਿਸਟ ਨਿਰਯਾਤ ਕਰੋ</string>
     <string name="crashlog">ਕ੍ਰੈਸ਼ ਲੌਗ</string>
-    <string name="full_local_mode">ਫੁੱਲ ਸਥਾਨਕ ਮੋਡ</string>
-    <string name="full_local_mode_desc">ਪਾਈਪਡ ਦੀ ਵਰਤੋਂ ਕੀਤੇ ਬਿਨਾਂ, YouTube ਤੋਂ ਸਭ ਕੁਝ ਸਿੱਧੇ ਪ੍ਰਾਪਤ ਕਰੋ।</string>
-    <string name="authentication">ਪ੍ਰਮਾਣਿਕਤਾ</string>
     <string name="dialog_play_offline_title">ਇਸ ਵੀਡੀਓ ਦਾ ਸਥਾਨਕ ਸੰਸਕਰਣ ਉਪਲਬਧ ਹੈ।</string>
-    <string name="mode_of_operation">ਸੰਚਾਲਨ ਦਾ ਢੰਗ</string>
     <string name="dialog_play_offline_body">ਕੀ ਤੁਸੀਂ ਡਾਊਨਲੋਡ ਫ਼ੋਲਡਰ ਤੋਂ ਵੀਡੀਓ ਚਲਾਉਣਾ ਚਾਹੋਗੇ?</string>
     <string name="delete_only_watched_videos">ਸਿਰਫ਼ ਪਹਿਲਾਂ ਤੋਂ ਵੇਖੇ ਗਏ ਵੀਡੀਓ ਹੀ ਮਿਟਾਓ</string>
-    <string name="local_feed_extraction_summary">YouTube ਤੋਂ ਸਿੱਧਾ ਫ਼ੀਡ ਪ੍ਰਾਪਤ ਕਰੋ। ਇਹ ਕਾਫ਼ੀ ਹੌਲੀ ਹੋ ਸਕਦਾ ਹੈ।</string>
-    <string name="local_feed_extraction">ਸਥਾਨਕ ਫ਼ੀਡ ਐਕਸਟਰੈਕਸ਼ਨ</string>
     <string name="updating_feed">ਫੀਡ ਅੱਪਡੇਟ ਕੀਤੀ ਜਾ ਰਹੀ ਹੈ…</string>
     <string name="import_format_list_of_urls">URL ਜਾਂ ਵੀਡੀਓ IDs ਦੀ ਸੂਚੀ</string>
     <string name="show_upcoming_videos">ਆਗਾਮੀ ਵੀਡੀਓ ਵਿਖਾਓ</string>

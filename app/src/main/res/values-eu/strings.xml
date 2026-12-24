@@ -18,7 +18,6 @@
     <string name="loggedIn">Saioa hasita.</string>
     <string name="registered">Erregistratuta. Orain kanaletan harpidetu zaitezke.</string>
     <string name="already_logged_in">Saioa hasia duzu. Saioa itxi dezakezu.</string>
-    <string name="instances">Hautatu…</string>
     <string name="customInstance">Pertsonalizatua</string>
     <string name="region">Lurraldea</string>
     <string name="login_register">Saioa hasi/erregistratu</string>
@@ -29,7 +28,6 @@
     <string name="server_error">Badirudi arazo bat dagoela hautatutako zerbitzariarekin. Saiatu beste instantzia batekin.</string>
     <string name="unknown_error">Sareko akatsa.</string>
     <string name="error">Zerbait ez dabil ondo.</string>
-    <string name="notgmail">Hau Piped kontu baterako da</string>
     <string name="defres">Bideo bereizmena</string>
     <string name="grid">Lauki-sare zutabea (bertikala)</string>
     <string name="emptyList">Ezer hemen.</string>
@@ -47,7 +45,6 @@
     <string name="subscribers">%1$s harpidetu</string>
     <string name="settings">Ezarpenak</string>
     <string name="location">Lekua</string>
-    <string name="instance">Instantzia</string>
     <string name="customization">Ezarpenak</string>
     <string name="website">Webgunea</string>
     <string name="videoCount">%1$d bideo</string>
@@ -119,7 +116,6 @@
     <string name="update_summary">Klikatu aplikazioa eguneratzeko</string>
     <string name="live">Zuzenean</string>
     <string name="playback_speed">Erreprodukzio abiadura</string>
-    <string name="customInstance_summary">Gehitu…</string>
     <string name="instance_api_url">Intantziaren API URL-a</string>
     <string name="empty_instance">Izena eta API URL-a bete.</string>
     <string name="invalid_url">Mesedez, sartu badabilen URL bat</string>
@@ -154,11 +150,9 @@
     <string name="pauseOnScreenOff">Automatikoki gelditzea</string>
     <string name="clonePlaylist">Klonatu erreprodukzio zerrenda</string>
     <string name="deleteAccount">Ezabatu kontua</string>
-    <string name="deleteAccount_summary">Ezabatu zure Piped kontua</string>
     <string name="restore">Berreskuratu</string>
     <string name="watch_history">Ikusitakoen historia</string>
     <string name="watch_positions">Gogoratu posizioa</string>
-    <string name="auth_instance_summary">Autentifikaziorako erabili beste instantzia bat</string>
     <string name="auth_instance">Autentifikaziorako instantzia</string>
     <string name="auth_instances">Hautatu autentifikaziorako instantzia</string>
     <string name="github">GitHub</string>
@@ -182,8 +176,6 @@
     <string name="data_saver_mode">Datuak aurrezteko modua</string>
     <string name="data_saver_mode_summary">Ez kargatu miniaturarik, ez bestelako irudirik</string>
     <string name="search_history_summary">Gogoratu bilaketak</string>
-    <string name="history_summary">Bistaratze eta bilaketaren historia</string>
-    <string name="reset_watch_positions">Ezabatu posizioa</string>
     <string name="system_caption_style">Sistemaren azpitituluen estiloa</string>
     <string name="none">Bat ere ez</string>
     <string name="watch_history_summary">Gailuan ikusitako bideoen jarraipena egitea</string>
@@ -279,7 +271,6 @@
     <string name="trending">Uneko joera</string>
     <string name="bookmarks">Laster-markak</string>
     <string name="bookmark">Laster-marka</string>
-    <string name="clear_bookmarks">Ezabatu laster-markak</string>
     <string name="stop">Gelditu</string>
     <string name="replies">Erantzun</string>
     <string name="category_highlight_summary">Izenburua, aurrebista edo bideoaren unerik interesgarriena izan daiteke. Aurrera egin dezakezu nabarmendutako atalean ukituz</string>

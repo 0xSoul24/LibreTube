@@ -22,7 +22,6 @@
     <string name="loggedout">প্ৰস্থান কৰিছে।</string>
     <string name="registered">নাৰ্জন কৰি�ছে। এতিয়া আপুনি চেনেলত চাবস্ক্ৰাইব কৰিব পাৰে।</string>
     <string name="already_logged_in">ইতিমধ্যে প্ৰৱেশ কৰিছে। আপুনি একাউণ্টৰ পৰা প্ৰস্থান কৰিব পাৰে।</string>
-    <string name="instances">বাছনি কৰক…</string>
     <string name="customInstance">কাষ্টম</string>
     <string name="region">অঞ্চল</string>
     <string name="login_register">প্ৰৱেশ/নাৰ্জন</string>
@@ -34,7 +33,6 @@
     <string name="unknown_error">নেটৱৰ্ক ত্ৰুটি।</string>
     <string name="error">কিবা ভুল হৈছে।</string>
     <string name="empty">ব্যৱহাৰকাৰীৰ নাম আৰু পাছৱৰ্ড দিব লাগিব।</string>
-    <string name="notgmail">এইটো পাইপড একাউণ্টৰ বাবে</string>
     <string name="defres">ভিডিঅ’ৰ গুণমান</string>
     <string name="grid">গ্ৰিডৰ কলাম (পৰ্ট্ৰেইট)</string>
     <string name="grid_landscape">গ্ৰিডৰ কলাম (লেণ্ডস্কেপ)</string>
@@ -57,7 +55,6 @@
     <string name="subscribers">%1$s জন চাবস্ক্ৰাইবাৰ</string>
     <string name="settings">ছেটিং</string>
     <string name="location">অৱস্থান</string>
-    <string name="instance">ইনষ্টেন্স</string>
     <string name="customization">সালসলনি</string>
     <string name="website">ৱেবছাইট</string>
     <string name="donate">দান কৰক</string>
@@ -141,7 +138,6 @@
     <string name="flameIcon">ফ্লাইং ফ্লেম</string>
     <string name="birdIcon">বুষ্টেড বাৰ্ড</string>
     <string name="instance_summary">পাইপড, প্ৰৱেশ, আৰু একাউণ্ট</string>
-    <string name="customInstance_summary">যোগ কৰক…</string>
     <string name="instance_name">ইনষ্টেন্সৰ নাম</string>
     <string name="instance_api_url">ইনষ্টেন্স APIৰ URL</string>
     <string name="addInstance">ইনষ্টেন্স যোগ কৰক</string>
@@ -178,12 +174,10 @@
     <string name="reset">মূল অৱস্থালৈ ঘূৰাওক</string>
     <string name="reset_message">সকলো ছেটিং ৰিছেট আৰু প্ৰস্থান কৰিবনে?</string>
     <string name="deleteAccount">একাউণ্ট মচক</string>
-    <string name="deleteAccount_summary">আপোনাৰ পাইপড একাউণ্ট মচক</string>
     <string name="restore">পুনঃস্থাপন</string>
     <string name="watch_history">চোৱাৰ ইতিহাস</string>
     <string name="watch_positions">অৱস্থান মনত ৰাখক</string>
     <string name="auth_instance">প্ৰমাণীকৰণ ইনষ্টেন্স</string>
-    <string name="auth_instance_summary">প্ৰমাণীকৰণৰ বাবে বেলেগ ইনষ্টেন্স ব্যৱহাৰ কৰক</string>
     <string name="auth_instances">প্ৰমাণীকৰণ ইনষ্টেন্স বাছনি কৰক</string>
     <string name="github">GitHub</string>
     <string name="audio_video">অডিঅ’ আৰু ভিডিঅ’</string>
@@ -207,9 +201,7 @@
     <string name="data_saver_mode_summary">থাম্বনেইল আৰু অন্য চিত্ৰ এৰাই চলক</string>
     <string name="search_history_summary">সন্ধান মনত ৰাখক</string>
     <string name="watch_history_summary">চোৱা ভিডিঅ’ৰ স্থানীয় ট্ৰেক ৰাখক</string>
-    <string name="history_summary">চোৱা আৰু সন্ধানৰ ইতিহাস</string>
     <string name="watch_positions_title">মনত ৰখা প্লেবেক অৱস্থান</string>
-    <string name="reset_watch_positions">ৰিছেট</string>
     <string name="system_caption_style">চিষ্টেম কেপচন ষ্টাইল</string>
     <string name="rich_caption_rendering">ৰিচ কেপচন ৰেণ্ডাৰিং</string>
     <string name="rich_caption_rendering_summary">অধিক সমৃদ্ধ আৰু কাষ্টমাইজড অভিজ্ঞতাৰ বাবে ৱেব কেপচন ৰেণ্ডাৰ কৰক</string>
@@ -304,7 +296,6 @@
     <string name="trending">এতিয়া কি ট্ৰেণ্ডিং</string>
     <string name="bookmarks">চিহ্নিত</string>
     <string name="bookmark">চিহ্নিত কৰক</string>
-    <string name="clear_bookmarks">চিহ্নিত পৰিষ্কাৰ কৰক</string>
     <string name="local_playlists">স্থানীয় প্লেলিষ্ট</string>
     <string name="brightness">উজ্জ্বলতা</string>
     <string name="volume">ভলিউম</string>
@@ -371,7 +362,6 @@
     <string name="duration_reversed">সময়কাল (উলটি)</string>
     <string name="shorts_notifications">শ্বৰ্টৰ বাবে জাননী</string>
     <string name="creation_date">সৃষ্টিৰ তাৰিখ</string>
-    <string name="creation_date_reversed">সৃষ্টিৰ তাৰিখ (উলটি)</string>
     <string name="alphabetic">বৰ্ণানুক্ৰমিক</string>
     <string name="alphabetic_reversed">বৰ্ণানুক্ৰমিক (উলটি)</string>
     <string name="mark_as_unwatched">চোৱা নহয় বুলি চিহ্নিত কৰক</string>
@@ -413,7 +403,6 @@
     <string name="crashlog">ক্ৰেশ্বলগ</string>
     <string name="never_show_again">আৰু কেতিয়াও দেখুৱাব নালাগে</string>
     <string name="update_information">আপডেটৰ তথ্য</string>
-    <string name="mode_of_operation">কাৰ্য্যৰ ধৰণ</string>
     <string name="import_subscriptions_from">চাবস্ক্ৰিপচন আমদানিৰ উৎস</string>
     <string name="export_subscriptions_to">চাবস্ক্ৰিপচন এক্সপ’ৰ্টৰ গন্তব্য</string>
     <string name="import_playlists_from">প্লেলিষ্ট আমদানিৰ উৎস</string>
@@ -451,21 +440,14 @@
     <string name="gestures">অঙ্গভঙ্গি</string>
     <string name="external_download_provider">বাহ্যিক ডাউনলোড প্ৰদানকাৰী</string>
     <string name="external_download_provider_summary">ভিডিঅ’ ডাউনলোডৰ বাবে ব্যৱহাৰ কৰিব বিচৰা এপৰ পেকেজ নাম দিয়ক। লিব্ৰেটিউবৰ অন্তৰ্নিৰ্মিত ডাউনলোডাৰ ব্যৱহাৰ কৰিবলৈ খালী এৰি দিয়ক।</string>
-    <string name="local_stream_extraction">স্থানীয় ষ্ট্ৰীম নিষ্কাশন</string>
-    <string name="local_stream_extraction_summary">পাইপড ব্যৱহাৰ নকৰাকৈ ইউটিউবৰ পৰা প্ৰত্যক্ষভাৱে ভিডিঅ’ প্লেবেক তথ্য আনক।</string>
     <string name="local_ryd">স্থানীয় ৰিটাৰ্ন ইউটিউব ডিছলাইক নিষ্কাশক</string>
     <string name="local_ryd_summary">https://returnyoutubedislikeapi.com ৰ পৰা প্ৰত্যক্ষভাৱে ডিছলাইক তথ্য আনক</string>
     <string name="dialog_play_offline_title">এই ভিডিঅ’ৰ স্থানীয় সংস্কৰণ উপলব্ধ।</string>
     <string name="dialog_play_offline_body">আপুনি ডাউনলোড ফ’ল্ডাৰৰ পৰা ভিডিঅ’ চলাব বিচাৰে নেকি?</string>
     <string name="view_count">%1$s দৰ্শন</string>
     <string name="delete_only_watched_videos">কেৱল ইতিমধ্যে চোৱা ভিডিঅ’ মচক</string>
-    <string name="local_feed_extraction">স্থানীয় ফীড নিষ্কাশন</string>
-    <string name="local_feed_extraction_summary">ইউটিউবৰ পৰা প্ৰত্যক্ষভাৱে ফীড আনক। ইয়াৰ ফলত ল’ডিং সময় বহুত বাঢ়িব পাৰে।</string>
     <string name="show_upcoming_videos">আগন্তুক ভিডিঅ’ দেখুৱাওক</string>
     <string name="updating_feed">ফীড আপডেট হৈ আছে…</string>
-    <string name="full_local_mode">পূৰ্ণ স্থানীয় মোড</string>
-    <string name="full_local_mode_desc">পাইপড ব্যৱহাৰ নকৰাকৈ ইউটিউবৰ পৰা সকলো প্ৰত্যক্ষভাৱে আনক।</string>
-    <string name="authentication">প্ৰমাণীকৰণ</string>
     <string name="gaming">গেমিং</string>
     <string name="podcasts">পডকাষ্ট</string>
     <string name="trailers">ট্ৰেইলাৰ</string>
@@ -474,7 +456,6 @@
     <string name="download_channel_description">মিডিয়া ডাউনলোড কৰাৰ সময়ত জাননী দেখুৱায়।</string>
     <string name="push_channel_name">জাননী কৰ্মী</string>
     <string name="push_channel_description">নতুন ষ্ট্ৰীম উপলব্ধ হ’লে জাননী দেখুৱায়।</string>
-    <string name="unlimited_search_history">অসীম সন্ধান ইতিহাস</string>
     <string name="chapters_videoHighlight">ভিডিঅ’ হাইলাইট</string>
     <string name="player_channel_name">প্লেয়াৰ সেৱা</string>
     <string name="player_channel_description">চলোৱাৰ সময়ত জাননী দেখুৱায়</string>

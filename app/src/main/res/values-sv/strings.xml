@@ -19,7 +19,6 @@
     <string name="loggedout">Du är utloggad.</string>
     <string name="registered">Registreringen är klar. Du kan nu prenumerera på kanaler.</string>
     <string name="already_logged_in">Du är redan inloggad. Logga ut för att byta konto.</string>
-    <string name="instances">Välj…</string>
     <string name="region">Region</string>
     <string name="importsuccess">Prenumererar</string>
     <string name="defres">Videoupplösning</string>
@@ -65,7 +64,6 @@
     <string name="unknown_error">Nätverksfel.</string>
     <string name="error">Något gick fel.</string>
     <string name="empty">Du måste ange användarnamn och lösenord.</string>
-    <string name="notgmail">Det här gäller ett Piped-konto.</string>
     <string name="deletePlaylist">Ta bort spellista</string>
     <string name="areYouSure">Ta bort spellistan?</string>
     <string name="grid">Rutnätskolumner (stående)</string>
@@ -79,7 +77,6 @@
     <string name="about">Om</string>
     <string name="lightTheme">Ljust</string>
     <string name="darkTheme">Mörkt</string>
-    <string name="instance">Instans</string>
     <string name="customization">Anpassning</string>
     <string name="website">Webbplats</string>
     <string name="noInternet">Anslut till internet först.</string>
@@ -128,7 +125,6 @@
     <string name="app_uptodate">Du använder den senaste versionen.</string>
     <string name="related_streams">Relaterade videor</string>
     <string name="version">Version %1$s</string>
-    <string name="customInstance_summary">Lägg till…</string>
     <string name="category_filler">Utfyllnad/sidospår/skämt</string>
     <string name="category_filler_summary">Sidospår och extrascener som endast har lagts till som utfyllnad eller skämt och inte behövs för att förstå videons huvudsakliga innehåll.</string>
     <string name="category_music_offtopic">Musik: avsnitt utan musik</string>
@@ -158,12 +154,10 @@
         <item quantity="other">%d nya videor</item>
     </plurals>
     <string name="portrait">Stående</string>
-    <string name="history_summary">Visnings- och sökhistorik</string>
     <string name="auto_rotation">Automatisk rotation</string>
     <string name="downloading">Laddar ner…</string>
     <string name="translate">Översättning</string>
     <string name="misc">Övrigt</string>
-    <string name="deleteAccount_summary">Radera ditt Piped-konto</string>
     <string name="watch_history_summary">Spara visningshistoriken lokalt</string>
     <string name="unknown">Okänd</string>
     <string name="required_network">Nätverkskrav</string>
@@ -196,7 +190,6 @@
     <string name="export_subscriptions">Exportera prenumerationer</string>
     <string name="network_all">Alla</string>
     <string name="download_paused">Nedladdningen är pausad</string>
-    <string name="reset_watch_positions">Återställ uppspelningspositioner</string>
     <string name="add_to_queue">Lägg till i kön</string>
     <string name="captions">Textning</string>
     <string name="caption_settings">Textningsinställningar</string>
@@ -219,7 +212,6 @@
     <string name="general">Allmänt</string>
     <string name="sb_custom_colors">Anpassade segmentfärger</string>
     <string name="player_summary">Standardvärden och beteende</string>
-    <string name="auth_instance_summary">Använd en annan instans för autentiserade anrop</string>
     <string name="require_restart">Omstart av appen krävs</string>
     <string name="most_views">Flest visningar</string>
     <string name="replies">Svar</string>
@@ -295,7 +287,6 @@
     <string name="alternative_pip_controls_summary">Visa knappar för ”endast ljud” och ”nästa/föregående” i bild-i-bild-läget i stället för knappar för att spola framåt eller bakåt.</string>
     <string name="preferences">Inställningar</string>
     <string name="uploader_name">Uppladdarens namn</string>
-    <string name="clear_bookmarks">Rensa bokmärken</string>
     <string name="swipe_controls_summary">Svep för att justera ljusstyrkan och volymen i helskärmsläge</string>
     <string name="off">Av</string>
     <string name="help">Hjälp</string>
@@ -364,7 +355,6 @@
     <string name="playlistUrl">Spellistans URL</string>
     <string name="time_code">Tidskod (i sekunder)</string>
     <string name="username_email">Att använda en e-postadress som användarnamn rekommenderas inte. Fortsätt ändå?</string>
-    <string name="creation_date_reversed">Skapad (omvänd ordning)</string>
     <string name="shorts_notifications">Aviseringar för Shorts</string>
     <string name="all_caught_up_summary">Du har sett alla nya videor</string>
     <string name="export_playlists_to">Exportera spellistor till</string>
@@ -411,7 +401,6 @@
     <string name="player_channel_description">Visar en avisering vid uppspelning</string>
     <string name="tooltip_scroll_to_top">Rulla högst upp</string>
     <string name="sponsorblock_user_id">SponsorBlock-användar-ID</string>
-    <string name="unlimited_search_history">Obegränsad sökhistorik</string>
     <string name="segment_type">Typ av segment</string>
     <string name="tooltip_repeat">Upprepa</string>
     <string name="tooltip_fullscreen">Helskärm</string>
@@ -474,30 +463,22 @@
     <string name="import_temp_playlist">Importera tillfällig spellista?</string>
     <string name="screenshot">Skärmbild</string>
     <string name="pip">Bild-i-bild</string>
-    <string name="local_stream_extraction_summary">Hämta information för videouppspelning direkt från YouTube utan att använda Piped.</string>
     <string name="dialog_play_offline_title">En lokal version av den här videon finns tillgänglig.</string>
     <string name="import_watch_history">Importera visningshistorik</string>
     <string name="dialog_play_offline_body">Vill du spela upp videon från nedladdningsmappen?</string>
     <string name="local_ryd_summary">Hämta uppgifter om ogilla-markeringar direkt från https://returnyoutubedislikeapi.com</string>
     <string name="never_show_again">Visa aldrig detta igen</string>
     <string name="update_information">Uppdateringsinformation</string>
-    <string name="local_feed_extraction">Hämta flödet lokalt</string>
-    <string name="local_feed_extraction_summary">Hämta flödet direkt från YouTube. Detta kan vara betydligt långsammare.</string>
     <string name="upcoming">Kommande</string>
     <string name="view_count">%1$s visningar</string>
     <string name="import_format_list_of_urls">Lista med URL:er eller video-ID:n</string>
     <string name="local_ryd">Lokal hämtning från Return YouTube Dislike</string>
-    <string name="local_stream_extraction">Hämta ströminformation lokalt</string>
     <string name="category_exclusive_access">Exklusiv åtkomst</string>
     <string name="delete_only_watched_videos">Ta endast bort redan sedda videor</string>
     <string name="show_upcoming_videos">Visa kommande videor</string>
     <string name="export_playlist">Exportera spellista</string>
     <string name="crashlog">Kraschlogg</string>
-    <string name="mode_of_operation">Driftläge</string>
     <string name="updating_feed">Uppdaterar flödet…</string>
-    <string name="full_local_mode">Helt lokalt läge</string>
-    <string name="full_local_mode_desc">Hämta allt direkt från YouTube, utan att använda Piped.</string>
-    <string name="authentication">Autentisering</string>
     <string name="createNewPlaylist">Skapa ny spellista</string>
     <string name="playback_pitch_semitone_error_input">Värdet måste vara mellan -%1$.1f (minimivärde) och %1$.1f (maximivärde)</string>
     <string name="gaming">Spel</string>

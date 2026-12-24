@@ -42,7 +42,6 @@
     <string name="cancel">キャンセル</string>
     <string name="loggedIn">ログインしました。</string>
     <string name="download">ダウンロード</string>
-    <string name="instances">選択…</string>
     <string name="unknown_error">ネットワークエラー。</string>
     <string name="createPlaylist">再生リストを作成</string>
     <string name="playlistCreated">再生リストを作成しました。</string>
@@ -60,7 +59,6 @@
     <string name="about">このアプリについて</string>
     <string name="systemDefault">システム</string>
     <string name="lightTheme">ライト</string>
-    <string name="notgmail">Piped のアカウント用です</string>
     <string name="emptyList">何もありません。</string>
     <string name="addToPlaylist">再生リストに追加</string>
     <string name="changeLanguage">言語</string>
@@ -73,7 +71,6 @@
     <string name="retry">再試行</string>
     <string name="comments">コメント</string>
     <string name="all">すべて</string>
-    <string name="instance">インスタンス</string>
     <string name="videoCount">%1$d 本の動画</string>
     <string name="playlists">再生リスト</string>
     <string name="history">履歴</string>
@@ -109,7 +106,6 @@
     <string name="instance_name">インスタンス名</string>
     <string name="pauseOnScreenOff_summary">画面が消えた際に一時停止します</string>
     <string name="deleteAccount">アカウント削除</string>
-    <string name="deleteAccount_summary">このPipedアカウントを削除します</string>
     <string name="restore">復元</string>
     <string name="require_restart_message">アプリを再起動して変更を反映します。</string>
     <string name="playOnBackground">バックグラウンドで再生</string>
@@ -117,7 +113,6 @@
     <string name="app_icon">アイコン</string>
     <string name="disabled">オフ</string>
     <string name="instance_summary">Piped、ログイン、アカウント</string>
-    <string name="customInstance_summary">追加…</string>
     <string name="invalid_url">有効な URL を入力してください</string>
     <string name="version">バージョン %1$s</string>
     <string name="related_streams">関連動画</string>
@@ -142,7 +137,6 @@
     <string name="watch_history">再生履歴</string>
     <string name="watch_positions">位置を記憶</string>
     <string name="auth_instance">認証用インスタンス</string>
-    <string name="auth_instance_summary">認証に別のインスタンスを使用します</string>
     <string name="auth_instances">認証用インスタンスを選択</string>
     <string name="github">GitHub</string>
     <string name="buffering_goal_summary">動画をバッファする最大秒数</string>
@@ -176,9 +170,7 @@
     <string name="data_saver_mode">データ節約モード</string>
     <string name="search_history_summary">検索履歴を保存</string>
     <string name="watch_history_summary">視聴した動画の履歴を端末に保持</string>
-    <string name="history_summary">再生と検索の履歴</string>
     <string name="watch_positions_title">再生位置を記憶</string>
-    <string name="reset_watch_positions">リセット</string>
     <string name="system_caption_style">システムの字幕 (キャプション) のスタイル</string>
     <string name="captions">字幕</string>
     <string name="none">なし</string>
@@ -298,7 +290,6 @@
     <string name="trending">急上昇中</string>
     <string name="bookmarks">ブックマーク</string>
     <string name="bookmark">ブックマーク</string>
-    <string name="clear_bookmarks">ブックマークを消去</string>
     <string name="hide_watched_from_feed">視聴済みの動画を非表示</string>
     <string name="playlistUrl">再生リストのURL</string>
     <string name="shuffle">シャッフル再生</string>
@@ -348,14 +339,12 @@
     <string name="duration">長さ</string>
     <string name="shorts_notifications">ショートを通知</string>
     <string name="creation_date">作成日</string>
-    <string name="creation_date_reversed">作成日 (逆順)</string>
     <string name="alphabetic">アルファベット順</string>
     <string name="alphabetic_reversed">アルファベット順 (逆順)</string>
     <string name="import_subscriptions_from">以下から登録チャンネルをインポート</string>
     <string name="export_subscriptions_to">以下へ登録チャンネルをエクスポート</string>
     <string name="import_playlists_from">以下から再生リストをインポート</string>
     <string name="export_playlists_to">以下へ再生リストをエクスポート</string>
-    <string name="unlimited_search_history">無制限の検索履歴</string>
     <string name="home_tab_content">ホームタブに表示するコンテンツ</string>
     <string name="mark_as_unwatched">未視聴にする</string>
     <string name="change_playlist_description">再生リストの説明を変更</string>
@@ -473,8 +462,6 @@
     <string name="external_download_provider">外部のダウンロード機能を使用</string>
     <string name="screenshot">スクリーンショット</string>
     <string name="pip">PiP</string>
-    <string name="local_stream_extraction_summary">Pipedを経由せず、直接 YouTube から動画再生情報を取得。</string>
-    <string name="local_stream_extraction">ローカルストリームの抽出</string>
     <string name="local_ryd_summary">以下から低評価を直接取得 https://returnyoutubedislikeapi.com</string>
     <string name="local_ryd">Return Youtube Dislikes 取得ツール</string>
     <string name="import_watch_history">視聴履歴をインポート</string>
@@ -483,8 +470,6 @@
     <string name="dialog_play_offline_body">ダウンロードフォルダにある動画を再生しますか？</string>
     <string name="never_show_again">再度表示しない</string>
     <string name="update_information">更新のお知らせ</string>
-    <string name="local_feed_extraction">ローカルフィードの抽出</string>
-    <string name="local_feed_extraction_summary">YouTube から直接フィードを取得。かなり遅い可能性あり。</string>
     <string name="upcoming">配信予定</string>
     <string name="category_exclusive_access">独占的な広告</string>
     <string name="export_playlist">再生リストのエクスポート</string>
@@ -493,10 +478,6 @@
     <string name="delete_only_watched_videos">視聴済みの動画のみ削除</string>
     <string name="show_upcoming_videos">配信予定の動画を表示</string>
     <string name="updating_feed">フィードを更新中…</string>
-    <string name="mode_of_operation">操作の種類</string>
-    <string name="full_local_mode">完全ローカルモード</string>
-    <string name="full_local_mode_desc">Pipedを使わず、すべてをYouTubeから直接取得します。</string>
-    <string name="authentication">認証</string>
     <string name="playback_pitch_semitone_error_input">音量を指定できる範囲 -%1$.1f (最小) から %1$.1f (最大)</string>
     <string name="gaming">ゲーム</string>
     <string name="podcasts">ポッドキャスト</string>
@@ -524,13 +505,9 @@
     <string name="comment_verified">認証済み</string>
     <string name="comment_pinned">固定済み</string>
     <string name="welcome">LibreTubeへようこそ！ ご利用を開始するには、以下の同期モードから選択し、デバイス間でユーザーデータを同期するかどうかを決めてください。</string>
-    <string name="load_data_from">YouTubeのデータを以下から読み込む</string>
-    <string name="load_data_from_local">YouTubeから直接</string>
     <string name="libretube_sync_server">LibreTube 同期サーバー</string>
     <string name="data_synchronization">データの同期</string>
     <string name="ungrouped_channels_with_count">グループ化されていない (%1$d)</string>
-    <string name="choose_instance">まずインスタンスをお選びください！</string>
-    <string name="choose_instance_long">以下のリストから、使用するPipedインスタンスをお選びください。Pipedインスタンスは、ユーザーとYouTubeとの間の仲介役として機能します。これらのインスタンスは、国旗で示されているように、それぞれ異なる物理的な場所に設置されています。物理的に近いインスタンスほど、遠いインスタンスよりも高速に動作する傾向があります。設定画面から、いつでも使用するインスタンスを変更することができます。</string>
     <string name="export">エクスポート</string>
     <string name="exporting">エクスポート中…</string>
     <string name="did_you_mean">もしかして:</string>

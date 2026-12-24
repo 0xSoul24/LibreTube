@@ -7,7 +7,6 @@
     <string name="login">Logg inn</string>
     <string name="register">Registrering</string>
     <string name="registered">Registrert. Du kan nå abonnere på de kanalene du ønsker.</string>
-    <string name="instances">Velg …</string>
     <string name="customInstance">Egendefinert</string>
     <string name="region">Region</string>
     <string name="login_register">Logg inn/registrer deg</string>
@@ -15,7 +14,6 @@
     <string name="server_error">Problem med tjeneren. Prøv en annen instans\?</string>
     <string name="defres">Video-oppløsning</string>
     <string name="deletePlaylist">Slett spilleliste</string>
-    <string name="notgmail">Dette er for en Piped-konto</string>
     <string name="success">Ferdig.</string>
     <string name="fail">Mislykket :(</string>
     <string name="about">Om</string>
@@ -71,7 +69,6 @@
     <string name="darkTheme">Svaksynt svart</string>
     <string name="settings">Innstillinger</string>
     <string name="location">Sted</string>
-    <string name="instance">Instans</string>
     <string name="customization">Tilpasning</string>
     <string name="website">Nettside</string>
     <string name="videoCount">%1$d videoer</string>
@@ -120,7 +117,6 @@
     <string name="advanced">Avansert</string>
     <string name="player">Avspiller</string>
     <string name="instance_summary">Piped, innlogging, og konto</string>
-    <string name="customInstance_summary">Legg til …</string>
     <string name="instance_name">Navn på instans</string>
     <string name="instance_api_url">Nettadresse for instans-API</string>
     <string name="addInstance">Legg til instans</string>
@@ -154,14 +150,12 @@
     <string name="pauseOnScreenOff_summary">Sett avspilling når skjermen skrus av</string>
     <string name="clonePlaylist">Dupliser spillelisten</string>
     <string name="deleteAccount">Slett konto</string>
-    <string name="deleteAccount_summary">Slett din Piped-konto</string>
     <string name="restore">Gjenopprett</string>
     <string name="watch_history">Visningshistorikk</string>
     <string name="watch_positions">Husk posisjon</string>
     <string name="auth_instances">Velg en instans for identitetsbekreftelse</string>
     <string name="github">GitHub</string>
     <string name="auth_instance">Instans for identitetsbekreftelse</string>
-    <string name="auth_instance_summary">Bruk en annen instans for identitetsbekreftede kall</string>
     <string name="chapters">Kapitler</string>
     <string name="require_restart">Programomstart kreves</string>
     <string name="turnInternetOn">Skru på Wi-Fi eller mobildata for å koble deg til Internett.</string>
@@ -208,9 +202,7 @@
     <string name="autoRotatePlayer_summary">Fullskjerm når enheten ligger</string>
     <string name="data_saver_mode_summary">Spar data ved å unngå bilder</string>
     <string name="watch_history_summary">Holde rede på sette videoer</string>
-    <string name="history_summary">Visnings- og søkehistorikk</string>
     <string name="watch_positions_title">Huskede visningsposisjoner</string>
-    <string name="reset_watch_positions">Tilbakestill</string>
     <string name="system_caption_style">Systemundertekststil</string>
     <string name="captions">Undertekster</string>
     <string name="caption_settings">Undertekster</string>
@@ -272,7 +264,6 @@
     <string name="local_playlists">Lokale spillelister</string>
     <string name="bookmarks">Bokmerke</string>
     <string name="bookmark">Bokmerke</string>
-    <string name="clear_bookmarks">Tøm bokmerker</string>
     <string name="swipe_controls">Dragningskontroller</string>
     <string name="swipe_controls_summary">Bruk dragnings-håndvendinger for å justere lys- og lydstyrke</string>
     <string name="brightness">Lysstyrke</string>
@@ -353,7 +344,6 @@
     <string name="alphabetic_reversed">Alfabetisk Å-A</string>
     <string name="shorts_notifications">Merknader for kortvideoer</string>
     <string name="creation_date">Opprettelsesdato</string>
-    <string name="creation_date_reversed">Opprettelsesdato (eldste først)</string>
     <string name="alphabetic">Alfabetisk A-Å</string>
     <string name="duration_reversed">Varighet (lengste først)</string>
     <string name="import_subscriptions_from">Importer abonnementer fra</string>
@@ -361,7 +351,6 @@
     <string name="emptyPlaylistDescription">Spillelistebeskrivelsen kan ikke være tom</string>
     <string name="import_playlists_from">Importer spillelister fra</string>
     <string name="export_playlists_to">Eksporter spillelister til</string>
-    <string name="unlimited_search_history">Ubegrenset søkehistorikk</string>
     <string name="show_search_suggestions">Vis søkeforslag</string>
     <string name="stop">Stopp</string>
     <string name="sb_custom_colors_summary">Veksler egendefinerte fargesegmenter for SponsorBlock-segmenter</string>
@@ -472,8 +461,6 @@
     <string name="import_temp_playlist_summary">Opprett ny spilleliste som heter «%1$s» inneholdende %2$d videoer?</string>
     <string name="enqueueing_playlist_download">Legger til videoer som skal lastes ned i spillelisten «%1$s»</string>
     <string name="comments_count">Kommentarer (%1$s)</string>
-    <string name="local_stream_extraction_summary">Hent videoavspillingsinfo direkte fra YouTube, uten å bruke Piped.</string>
     <string name="pip">BiB</string>
     <string name="screenshot">Skjermavbildning</string>
-    <string name="local_stream_extraction">Uthenting fra lokal strøm</string>
 </resources>

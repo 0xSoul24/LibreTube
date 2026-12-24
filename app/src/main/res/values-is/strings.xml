@@ -51,7 +51,6 @@
     <string name="turnInternetOn">Kveiktu á Wi-Fi eða farsímagögnum til að tengjast við internetið.</string>
     <string name="open">Opna…</string>
     <string name="search_history_summary">Muna leitir</string>
-    <string name="history_summary">Áhorfs- og leitarferill</string>
     <string name="data_saver_mode">Gagnasparnaðarhamur</string>
     <string name="watch_positions_title">Geymdir spilunarstaðir</string>
     <string name="captions">Skýringatextar</string>
@@ -65,7 +64,6 @@
     <string name="playlistCloned">Spilunarlisti klónaður</string>
     <string name="end_time">Lokatími</string>
     <string name="audio_track">Hljóðspor</string>
-    <string name="clear_bookmarks">Hreinsa bókamerki</string>
     <string name="volume">Hljóðstyrkur</string>
     <string name="local_playlists">Spilunarlistar á tækinu</string>
     <string name="auto">Sjálfvirkt</string>
@@ -83,7 +81,6 @@
     <string name="sb_invalid_segment">Ógildur upphafs eða lokatími búts</string>
     <string name="gestures">Bendingar</string>
     <string name="push_channel_description">Birtir tilkynningu þegar ný streymi eru tiltæk.</string>
-    <string name="unlimited_search_history">Ótakmarkaður leitarferill</string>
     <string name="tooltip_edit_groups">Breyta hópum</string>
     <string name="tooltip_scroll_to_top">Skruna efst</string>
     <string name="search_hint">Leita</string>
@@ -100,7 +97,6 @@
     <string name="cancel">Hætta við</string>
     <string name="loggedIn">Skráð/ur inn.</string>
     <string name="loggedout">Skráð/ur út.</string>
-    <string name="instances">Velja…</string>
     <string name="customInstance">Sérsniðið</string>
     <string name="region">Hérað</string>
     <string name="login_register">Skrá inn / Nýskrá</string>
@@ -110,7 +106,6 @@
     <string name="unknown_error">Villa í nettengingu.</string>
     <string name="error">Eitthvað fór úrskeiðis.</string>
     <string name="empty">Þú þarft að setja inn notandanafn og lykilorð.</string>
-    <string name="notgmail">Þetta er fyrir Piped-aðgang</string>
     <string name="defres">Upplausn myndmerkis</string>
     <string name="emptyList">Ekkert hér.</string>
     <string name="areYouSure">Eyða þessum spilunarlista?</string>
@@ -205,7 +200,6 @@
     <string name="advanced">Ítarlegt</string>
     <string name="app_uptodate">Keyri nýjustu útgáfuna.</string>
     <string name="playback_speed">Afspilunarhraði</string>
-    <string name="customInstance_summary">Bæta við…</string>
     <string name="instance_name">Heiti tilviks</string>
     <string name="buffering_goal">Forhleðsla</string>
     <string name="no_audio">Ekkert hljóð</string>
@@ -224,7 +218,6 @@
     <string name="always">Alltaf</string>
     <string name="notify_new_streams">Birta tilkynningar fyrir ný streymi</string>
     <string name="pure_theme">Hreint þema</string>
-    <string name="reset_watch_positions">Endurstilla</string>
     <string name="default_subtitle_language">Tungumál skjátexta</string>
     <string name="notify_new_streams_summary">Birta tilkynningar um ný streymi fráframleiðendum efnis sem þú fylgist með</string>
     <string name="background_mode">Bakgrunnshamur</string>
@@ -269,8 +262,6 @@
     <string name="resume">Halda áfram</string>
     <string name="player_autoplay">Spila sjálfkrafa</string>
     <string name="auth_instance">Auðkenningarþjónn</string>
-    <string name="auth_instance_summary">Nota annan þjón fyrir auðkennd símtöl</string>
-    <string name="deleteAccount_summary">Eyða Piped-aðganginum þínum</string>
     <string name="fullscreen_orientation">Stefna í skjáfylliham</string>
     <string name="landscape">Lárétt</string>
     <string name="chapters">Kaflar</string>
@@ -374,7 +365,6 @@
     <string name="autoplay_countdown_summary">Birta 5 sekúndna niðurtalningu áður en næsta myndskeið er spilað sjálfvirkt</string>
     <string name="autoplay_countdown">Niðurtalning sjálfvirkrar afspilunar</string>
     <string name="creation_date">Upprunadagsetning</string>
-    <string name="creation_date_reversed">Upprunadagsetning (öfugt)</string>
     <string name="alphabetic">Stafrófsröð</string>
     <string name="duration_reversed">Tímalengd (öfug)</string>
     <string name="shorts_notifications">Tilkynningar fyrir uppréttar símamyndir</string>
@@ -445,7 +435,6 @@
     <string name="subscribers">%1$s áskrifendur</string>
     <string name="settings">Stillingar</string>
     <string name="location">Staðsetning</string>
-    <string name="instance">Netþjónstilvik</string>
     <string name="retry">Reyna aftur</string>
     <string name="comments">Athugasemdir</string>
     <string name="customization">Lagfæringar</string>
@@ -477,8 +466,6 @@
     <string name="import_watch_history">Flytja inn áhorfsferil</string>
     <string name="local_ryd">Staðvær skil á mislíkandi einkunn Youtube (dislikes)</string>
     <string name="local_ryd_summary">Sækja upplýsingar um misklíkandi einkunn (dislikes) beint frá https://returnyoutubedislikeapi.com</string>
-    <string name="local_stream_extraction">Afpökkun staðværs streymis</string>
-    <string name="local_stream_extraction_summary">Sækja afspilunarupplýsingar myndskeiðs beint frá YouTube án þess að nota Piped.</string>
     <string name="view_count">%1$s áhorf</string>
     <string name="dialog_play_offline_title">Staðbundin útgáfa þessa myndskeiðs er tiltæk.</string>
     <string name="dialog_play_offline_body">Viltu spila þetta myndskeið úr niðurhalsmöppunni?</string>
@@ -488,16 +475,10 @@
     <string name="crashlog">Hrunskýrsla</string>
     <string name="export_playlist">Flytja út spilunarlista</string>
     <string name="import_format_list_of_urls">Listi yfir slóðir eða auðkenni myndskeiða</string>
-    <string name="local_feed_extraction_summary">Sækja streymið beint frá YouTube. Þetta gæti verið umtalsvert hægvirkara.</string>
-    <string name="local_feed_extraction">Afþjöppun á staðværu streymi</string>
     <string name="never_show_again">Aldrei birta þetta framar</string>
     <string name="update_information">Uppfærðar upplýsingar</string>
     <string name="show_upcoming_videos">Sýna væntanleg myndskeið</string>
     <string name="updating_feed">Uppfæri streymi…</string>
-    <string name="mode_of_operation">Vinnsluhamur</string>
-    <string name="full_local_mode">Alveg staðbundinn hamur</string>
-    <string name="full_local_mode_desc">Sækja allt beint frá YouTube, á þess að nota Piped.</string>
-    <string name="authentication">Auðkenning</string>
     <string name="createNewPlaylist">Útbúa nýjan spilunarlista</string>
     <string name="playback_pitch_semitone_error_input">Gildið þarf að vara á milli -%1$.1f (lágmark) og %1$.1f (hámark)</string>
     <string name="gaming">Leikir</string>

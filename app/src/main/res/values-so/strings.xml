@@ -19,14 +19,12 @@
     <string name="loggedout">Ka baxay</string>
     <string name="registered">Waad is diiwaan galisay. Hadda waad rukuman kartaa kannaalada</string>
     <string name="already_logged_in">Horey ayaad u gashay. Waad ka bixi kartaa akoonkaaga.</string>
-    <string name="instances">Xulo</string>
     <string name="region">Gobol</string>
     <string name="login_register">Gal/is diiwaan gali</string>
     <string name="server_error">Waxay u muuqataa inay dhibaato ka jirto server-ka la doortay. Isku day mid kale.</string>
     <string name="unknown_error">Khalad shabakadeed.</string>
     <string name="error">Wax baa qaldamay.</string>
     <string name="empty">Waa inaad gelisaa magaca isticmaalaha iyo eraygaaga sirta ah.</string>
-    <string name="notgmail">Tani waa akoon Piped ah</string>
     <string name="defres">Tayada muuqaalka</string>
     <string name="emptyList">Waxba ma yaalaan.</string>
     <string name="success">Waa la dhammeeyay.</string>

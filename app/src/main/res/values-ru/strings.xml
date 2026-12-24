@@ -17,7 +17,6 @@
     <string name="loggedout">Выполнен выход.</string>
     <string name="registered">Зарегистрирован. Теперь вы можете подписаться на каналы.</string>
     <string name="already_logged_in">Вы уже авторизованы. Вы можете выйти из своей учетной записи.</string>
-    <string name="instances">Выбрать…</string>
     <string name="customInstance">Личное</string>
     <string name="region">Регион</string>
     <string name="login_register">Войти/зарегистрироваться</string>
@@ -28,7 +27,6 @@
     <string name="unknown_error">Ошибка сети.</string>
     <string name="error">Что-то пошло не так.</string>
     <string name="empty">Вам необходимо ввести имя пользователя и пароль.</string>
-    <string name="notgmail">Это для аккаунта Piped</string>
     <string name="defres">Разрешение видео</string>
     <string name="grid">Колонки сетки (портретная ориентация)</string>
     <string name="emptyList">Здесь ничего нет.</string>
@@ -59,7 +57,6 @@
     <string name="retry">Повторить</string>
     <string name="settings">Настройки</string>
     <string name="location">Местоположение</string>
-    <string name="instance">Сервер</string>
     <string name="customization">Конфигурация</string>
     <string name="website">Веб-сайт</string>
     <string name="channels">Каналы</string>
@@ -117,7 +114,6 @@
     <string name="category_preview">Пред осмотр/Краткий обзор</string>
     <string name="category_preview_summary">Для сегментов с подробным описанием будущего контента без дополнительной информации. Если он включает в себя клипы, которые появляются только здесь, скорее всего, это неправильная категория</string>
     <string name="appearance">Внешний вид</string>
-    <string name="customInstance_summary">Добавить…</string>
     <string name="addInstance">Добавить сервер</string>
     <string name="empty_instance">Введите название и ссылку на API.</string>
     <string name="related_streams">Связанный контент</string>
@@ -154,12 +150,10 @@
     <string name="pauseOnScreenOff_summary">Пауза воспроизведения при выключении экрана</string>
     <string name="clonePlaylist">Клонировать плейлист</string>
     <string name="deleteAccount">Удалить аккаунт</string>
-    <string name="deleteAccount_summary">Удалить свой аккаунт Piped</string>
     <string name="restore">Восстановить</string>
     <string name="watch_history">История просмотра</string>
     <string name="watch_positions">Запоминание позиции</string>
     <string name="auth_instance">Сервер аутентификации</string>
-    <string name="auth_instance_summary">Использовать другой сервер для аутентификации</string>
     <string name="github">GitHub</string>
     <string name="audio_video">Аудио и видео</string>
     <string name="fullscreen_orientation">Полноэкранный режим</string>
@@ -185,8 +179,6 @@
     <string name="autoRotatePlayer_summary">Полноэкранное воспроизведение при включении устройства</string>
     <string name="always">Всегда</string>
     <string name="data_saver_mode_summary">Пропускать скачивание миниатюр и других изображений</string>
-    <string name="history_summary">История просмотра и поиска</string>
-    <string name="reset_watch_positions">Сбросить позиции</string>
     <string name="captions">Субтитры</string>
     <string name="general">Общие</string>
     <string name="general_summary">Скачивания и экономия данных</string>
@@ -269,7 +261,6 @@
     <string name="trends">Тренды</string>
     <string name="bookmarks">Закладки</string>
     <string name="trending">Сейчас в тренде</string>
-    <string name="clear_bookmarks">Удалить закладки</string>
     <string name="featured">Рекомендации</string>
     <string name="bookmark">Закладка</string>
     <string name="local_playlists">Локальные плейлисты</string>
@@ -347,13 +338,11 @@
         <item quantity="many">%d новых трансляций</item>
         <item quantity="other">%d новых трансляций</item>
     </plurals>
-    <string name="unlimited_search_history">Неограниченная история поиска</string>
     <string name="duration_reversed">Продолжительность (обратная)</string>
     <string name="duration">Длительность</string>
     <string name="shorts_notifications">Уведомлять о Shorts</string>
     <string name="alphabetic">По алфавиту</string>
     <string name="creation_date">Дата создания</string>
-    <string name="creation_date_reversed">Дата создания (обратная)</string>
     <string name="alphabetic_reversed">По алфавиту (наоборот)</string>
     <string name="import_subscriptions_from">Импорт подписок из</string>
     <string name="export_subscriptions_to">Экспорт подписок в</string>
@@ -476,8 +465,6 @@
     <string name="external_download_provider_summary">Название пакета приложения, которое будет использоваться для скачивания видео. Оставьте пустым, чтобы скачивать через LibreTube.</string>
     <string name="screenshot">Сохранить кадр</string>
     <string name="pip">КвК</string>
-    <string name="local_stream_extraction">Локальное извлечение потока</string>
-    <string name="local_stream_extraction_summary">Получать информацию о потоках напрямую из YouTube, не используя Piped.</string>
     <string name="local_ryd">Локальный экстрактор «Возврат дизлайков на YouTube»</string>
     <string name="local_ryd_summary">Запрашивать информацию о дизлайках напрямую с https://returnyoutubedislikeapi.com</string>
     <string name="import_watch_history">Импортировать историю просмотра</string>
@@ -491,15 +478,9 @@
     <string name="import_format_list_of_urls">Список ссылок или идентификаторов видео</string>
     <string name="export_playlist">Экспортировать плейлист</string>
     <string name="never_show_again">Больше не показывать</string>
-    <string name="local_feed_extraction">Извлечение локального источника</string>
-    <string name="local_feed_extraction_summary">Получать поток непосредственно с YouTube. Это может быть значительно медленнее.</string>
     <string name="update_information">Информация об обновлении</string>
     <string name="show_upcoming_videos">Показывать следующие видео</string>
     <string name="updating_feed">Обновление ленты…</string>
-    <string name="mode_of_operation">Режим работы</string>
-    <string name="authentication">Аутентификация</string>
-    <string name="full_local_mode_desc">Работать непосредственно с YouTube, не используя Piped.</string>
-    <string name="full_local_mode">Полный локальный режим</string>
     <string name="createNewPlaylist">Создать новый плейлист</string>
     <string name="playback_pitch_semitone_error_input">Значение должно быть в диапазоне от -%1$.1f (минимум) до %1$.1f (максимум)</string>
     <string name="gaming">Игры</string>
@@ -547,11 +528,6 @@
     <string name="comment_pinned">Закреплено</string>
     <string name="courses">Курсы</string>
     <string name="welcome">Добро пожаловать в LibreTube! Чтобы начать, выберите режим синхронизации ниже, чтобы определить, синхронизировать ли данные пользователя на разных устройствах.</string>
-    <string name="choose_instance">Пожалуйста, сначала выберите экземпляр!</string>
-    <string name="choose_instance_long">Пожалуйста, выберите экземпляр Piped для использования из перечисленных ниже. Экземпляр Piped будет выступать в качестве посредника между вами и YouTube. Эти экземпляры расположены в разных физических местах – обозначенных флагом(ами) их стран. Экземпляры, физически расположенные ближе к вам, вероятно, работают быстрее, чем те, которые не расположены ближе. Вы можете в любое время изменить используемый экземпляр в настройках.</string>
-    <string name="load_data_from">Загрузить данные YouTube с</string>
-    <string name="load_data_from_local">Прямо с YouTube</string>
-    <string name="load_data_from_piped">через Piped (устарело)</string>
     <string name="libretube_sync_server">Сервер (sync) LibreTube</string>
     <string name="data_synchronization">Синхронизация данных</string>
     <string name="sync_server_type">Синхронизировать пользовательские данные (подписки, плейлисты) с помощью</string>

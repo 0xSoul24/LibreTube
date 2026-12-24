@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="instances">选择…</string>
     <string name="password">密码</string>
     <string name="download">下载</string>
     <string name="share">分享</string>
@@ -52,12 +51,10 @@
     <string name="playlistName">播放列表名称</string>
     <string name="location">位置</string>
     <string name="addToPlaylist">添加到播放列表</string>
-    <string name="instance">实例</string>
     <string name="customization">调节</string>
     <string name="clear_history">清除历史记录</string>
     <string name="music_videos">YT Music 视频</string>
     <string name="music_playlists">YT Music 播放列表</string>
-    <string name="notgmail">请在此输入 Piped 账户</string>
     <string name="defres">视频分辨率</string>
     <string name="playlistCreated">已创建播放列表。</string>
     <string name="lightTheme">浅色</string>
@@ -125,7 +122,6 @@
     <string name="invalid_url">请输入有效的URL</string>
     <string name="related_streams">相关内容</string>
     <string name="related_streams_summary">在您观看的内容旁边显示相似的影音流</string>
-    <string name="customInstance_summary">添加…</string>
     <string name="instance_name">实例名称</string>
     <string name="version">版本 %1$s</string>
     <string name="buffering_goal">预加载</string>
@@ -153,12 +149,10 @@
     <string name="category_preview_summary">用于详细说明未来内容的片段，但没有其他信息。如果它包含只出现在这里的剪辑，则很可能是错误的类别</string>
     <string name="reset">恢复默认值</string>
     <string name="reset_message">重置所有设置并退出账户吗？</string>
-    <string name="deleteAccount_summary">删除你的 Piped 账户</string>
     <string name="restore">恢复</string>
     <string name="deleteAccount">删除账户</string>
     <string name="watch_history">观看历史</string>
     <string name="watch_positions">记住观看位置</string>
-    <string name="auth_instance_summary">对认证指令(call)使用不同实例</string>
     <string name="auth_instances">选择认证实例</string>
     <string name="auth_instance">认证实例</string>
     <string name="github">GitHub</string>
@@ -182,9 +176,7 @@
     <string name="data_saver_mode">省流量模式</string>
     <string name="search_history_summary">记住搜索词</string>
     <string name="watch_history_summary">保留已观看视频的痕迹</string>
-    <string name="history_summary">观看和搜索记录</string>
     <string name="watch_positions_title">记住观看位置</string>
-    <string name="reset_watch_positions">重置</string>
     <string name="system_caption_style">系统字幕样式</string>
     <string name="captions">字幕</string>
     <string name="none">无</string>
@@ -271,7 +263,6 @@
     <string name="trending">时下热门</string>
     <string name="bookmarks">书签</string>
     <string name="bookmark">加入书签</string>
-    <string name="clear_bookmarks">清除书签</string>
     <string name="local_playlists">本地播放列表</string>
     <string name="brightness">亮度</string>
     <string name="auto">自动</string>
@@ -344,13 +335,11 @@
     <string name="play_automatically">自动播放</string>
     <string name="play_automatically_summary">选择视频时自动开始播放</string>
     <string name="auto_fullscreen_shorts">观看短视频时自动全屏</string>
-    <string name="unlimited_search_history">不限制搜索历史记录数量</string>
     <string name="duration">时长</string>
     <string name="duration_reversed">时长（倒序）</string>
     <string name="shorts_notifications">短视频通知</string>
     <string name="creation_date">创建日期</string>
     <string name="alphabetic">字母表</string>
-    <string name="creation_date_reversed">创建日期（倒序）</string>
     <string name="alphabetic_reversed">字母表（倒序）</string>
     <string name="import_subscriptions_from">自以下位置导入订阅</string>
     <string name="export_subscriptions_to">将订阅导出到</string>
@@ -473,8 +462,6 @@
     <string name="external_download_provider_summary">输入你想用于下载视频的包的名称。留空使用 LibreTube 的内置下载器。</string>
     <string name="screenshot">屏幕截图</string>
     <string name="pip">画中画</string>
-    <string name="local_stream_extraction">本地流提取</string>
-    <string name="local_stream_extraction_summary">不使用 Piped 直接从 YouTube 取得视频播放信息。</string>
     <string name="local_ryd">本地 Return Youtube Dislikes 提取器</string>
     <string name="local_ryd_summary">直接从 https://returnyoutubedislikeapi.com 获取 disllike 信息</string>
     <string name="import_watch_history">导入观看历史</string>
@@ -487,16 +474,10 @@
     <string name="crashlog">崩溃记录</string>
     <string name="import_format_list_of_urls">URI 或视频 ID 列表</string>
     <string name="export_playlist">导出播放列表</string>
-    <string name="local_feed_extraction">本地源提取</string>
-    <string name="local_feed_extraction_summary">直接从 YouTube 提取源。这可能会相当慢。</string>
     <string name="update_information">更新信息</string>
     <string name="never_show_again">不再显示</string>
     <string name="show_upcoming_videos">显示即将到来的视频</string>
     <string name="updating_feed">正在更新源…</string>
-    <string name="full_local_mode">完全本地模式</string>
-    <string name="mode_of_operation">运行模式</string>
-    <string name="full_local_mode_desc">直接从 YT 获取一切数据，不使用 Piped。</string>
-    <string name="authentication">身份验证</string>
     <string name="playback_pitch_semitone_error_input">值须在 %1$.1f（最小值）和 %1$.1f（最大值）之间</string>
     <string name="gaming">游戏</string>
     <string name="podcasts">播客</string>
@@ -538,11 +519,6 @@
     <string name="comment_pinned">已置顶</string>
     <string name="courses">课程</string>
     <string name="welcome">欢迎来到 LibreTube！要开始，请在下方选择同步模式来确定是否在不同设备间同步你的用户数据。</string>
-    <string name="choose_instance">请先选择实例！</string>
-    <string name="choose_instance_long">请从下面选择一个要使用的 Piped 实例。 Piped 实例起到你和 YouTube 间中间人的作用。这些实例位于不同的物理位置——由不同的旗帜所表示。物理距离较近的实例可能比较远的实例速度要快。你可以随时在设置中更改使用的实例。</string>
-    <string name="load_data_from">YouTube 数据加载源</string>
-    <string name="load_data_from_local">直接从 YouTube 加载</string>
-    <string name="load_data_from_piped">通过 Piped（已废弃）</string>
     <string name="libretube_sync_server">LibreTube 同步服务器</string>
     <string name="data_synchronization">数据同步</string>
     <string name="sync_server_type">用户数据同步（订阅、播放列表）服务器类型</string>

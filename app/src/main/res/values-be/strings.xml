@@ -10,7 +10,6 @@
     <string name="cancel">Адмена</string>
     <string name="loggedIn">Увайсці ў.</string>
     <string name="loggedout">Выйсці з.</string>
-    <string name="instances">Абярыце сервер…</string>
     <string name="customInstance">Карыстацкі</string>
     <string name="region">Рэгіён</string>
     <string name="importsuccess">Падпісаны</string>
@@ -20,7 +19,6 @@
     <string name="unknown_error">Памылка сеткі.</string>
     <string name="error">Нешта пайшло не так.</string>
     <string name="empty">Вы павінны ўвесці імя карыстальніка і пароль.</string>
-    <string name="notgmail">Гэта для ўліковага запісу Piped</string>
     <string name="grid">Стоўбцы (ў вертыкальным рэжыме)</string>
     <string name="emptyList">Нічога тут.</string>
     <string name="success">Гатова.</string>
@@ -28,7 +26,6 @@
     <string name="systemLanguage">Сістэмны</string>
     <string name="subscribers">%1$s падпісчыкаў</string>
     <string name="settings">Налады</string>
-    <string name="instance">Сервер</string>
     <string name="videoCount">%1$d відэа</string>
     <string name="comments">Каментарыі</string>
     <string name="replies">Адказы</string>
@@ -68,7 +65,6 @@
     <string name="flameIcon">Пырхаючы полымя</string>
     <string name="birdIcon">Прыкольная птушка</string>
     <string name="instance_summary">Piped, лагін і ўліковы запіс</string>
-    <string name="customInstance_summary">Дадаць…</string>
     <string name="instance_name">Назва сервера</string>
     <string name="instance_api_url">URL для API сервера</string>
     <string name="addInstance">Дадаць сервер</string>
@@ -98,7 +94,6 @@
     <string name="reset">Аднавіць значэнні па змаўчанні</string>
     <string name="reset_message">Скінуць усе налады і выйсці\?</string>
     <string name="deleteAccount">Выдаліць уліковы запіс</string>
-    <string name="deleteAccount_summary">Выдаліце ўліковы запіс Piped</string>
     <string name="restore">Аднавіць</string>
     <string name="watch_history">Гісторыя прагляду</string>
     <string name="watch_positions">Запомніць пазіцыю</string>
@@ -124,8 +119,6 @@
     <string name="data_saver_mode_summary">Прапусціць мініяцюры і іншыя выявы</string>
     <string name="search_history_summary">Запомніце пошукавыя запыты</string>
     <string name="watch_history_summary">Сачыце за прагледжанымі відэа лакальна</string>
-    <string name="history_summary">Гісторыя прагляду і пошуку</string>
-    <string name="reset_watch_positions">Скінуць</string>
     <string name="captions">Субтытры</string>
     <string name="none">Адсутнічае</string>
     <string name="general">Агульныя</string>
@@ -196,7 +189,6 @@
     <string name="no_video">Няма відэа</string>
     <string name="no_subtitle">Без субтытраў</string>
     <string name="downloading">Спампоўка…</string>
-    <string name="auth_instance_summary">Выкарыстоўвайце іншы сервер для аўтэнтыфікаваных выклікаў</string>
     <string name="watch_positions_title">Запомненыя пазіцыі прайгравання</string>
     <string name="system_caption_style">Сістэмны стыль субтытраў</string>
     <string name="instance_frontend_url">Спасылка на сервер (неабавязкова)</string>
@@ -266,7 +258,6 @@
     <string name="unsupported_file_format">Фармат файла не падтрымліваецца: %1$s</string>
     <string name="trends">Трэнды</string>
     <string name="bookmark">Закладка</string>
-    <string name="clear_bookmarks">Ачысціць закладкі</string>
     <string name="trending">Зараз у трэндзе</string>
     <string name="bookmarks">Закладкі</string>
     <string name="local_playlists">Лакальныя плэйлісты</string>
@@ -347,13 +338,11 @@
         <item quantity="many">%d новых стрымаў</item>
         <item quantity="other">%d новых стрымаў</item>
     </plurals>
-    <string name="unlimited_search_history">Неабмежаваная гісторыя пошуку</string>
     <string name="duration">Працягласць</string>
     <string name="duration_reversed">Працягласць (зваротная)</string>
     <string name="shorts_notifications">Апавяшчэнні для shorts</string>
     <string name="creation_date">Дата стварэння</string>
     <string name="alphabetic">Алфавітны</string>
-    <string name="creation_date_reversed">Дата стварэння (зваротная)</string>
     <string name="alphabetic_reversed">Алфавітны (зваротны)</string>
     <string name="import_subscriptions_from">Імпартаваць падпіскі з</string>
     <string name="export_subscriptions_to">Экспарт падпісак у</string>
@@ -476,8 +465,6 @@
     <string name="external_download_provider">Знешні запамповальнік</string>
     <string name="pip">КўК</string>
     <string name="screenshot">Скрыншот</string>
-    <string name="local_stream_extraction">Лакальнае выманне патоку</string>
-    <string name="local_stream_extraction_summary">Атрымліваць інфармацыю аб патоках напрамую з YouTube, не выкарыстоўваючы Piped.</string>
     <string name="local_ryd">Лакальны экстрактар «Зварот дызлайкаў на Youtube»</string>
     <string name="local_ryd_summary">Запытваць інфармацыю аб дызлайках напрамую з https://returnyoutubedislikeapi.com</string>
     <string name="import_watch_history">Імпартаваць гісторыю прагляду</string>
@@ -486,8 +473,6 @@
     <string name="dialog_play_offline_body">Прайграць відэа з тэчкі загрузак?</string>
     <string name="never_show_again">Ніколі больш не паказваць гэта</string>
     <string name="update_information">Інфармацыя пра абнаўленне</string>
-    <string name="local_feed_extraction">Выдаленне лакальнай крыніцы</string>
-    <string name="local_feed_extraction_summary">Непасрэдна атрымайце паток з YouTube. Гэта можа быць значна павольней.</string>
     <string name="upcoming">Хутка</string>
     <string name="delete_only_watched_videos">Выдаліць толькі прагледжаныя відэа</string>
     <string name="category_exclusive_access">Эксклюзіўны доступ</string>
@@ -495,10 +480,6 @@
     <string name="import_format_list_of_urls">Спіс спасылак або ідэнтыфікатараў відэа</string>
     <string name="show_upcoming_videos">Паказаць наступны відэа</string>
     <string name="crashlog">Часопіс адпраўлення</string>
-    <string name="mode_of_operation">Рэжым працы</string>
-    <string name="full_local_mode">Поўны лакальны рэжым</string>
-    <string name="full_local_mode_desc">Працаваць непасрэдна з YouTube, не выкарыстоўваючы Piped.</string>
-    <string name="authentication">Аўтэнтыфікацыя</string>
     <string name="updating_feed">Абнаўленне стужкі…</string>
     <string name="createNewPlaylist">Стварыць новы плэйліст</string>
     <string name="playback_pitch_semitone_error_input">Значэнне павінна быць у дыяпазоне ад -%1$.1f (мінімум) да %1$.1f (максімум)</string>

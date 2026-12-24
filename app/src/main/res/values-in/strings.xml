@@ -18,9 +18,7 @@
     <string name="login">Masuk</string>
     <string name="videos">Video</string>
     <string name="import_from_yt">Impor langganan</string>
-    <string name="notgmail">Ini untuk akun Piped Anda</string>
     <string name="already_logged_in">Anda sudah masuk, Anda dapat keluar dari akun Anda.</string>
-    <string name="instances">Pilih…</string>
     <string name="customInstance">Kustom</string>
     <string name="region">Wilayah</string>
     <string name="login_register">Masuk/daftar</string>
@@ -55,7 +53,6 @@
     <string name="subscribers">%1$s pelanggan</string>
     <string name="settings">Pengaturan</string>
     <string name="location">Lokasi</string>
-    <string name="instance">Instansi</string>
     <string name="customization">Penyesuaian</string>
     <string name="website">Situs web</string>
     <string name="videoCount">%1$d video</string>
@@ -147,7 +144,6 @@
     <string name="require_restart_message">Mulai ulang aplikasi untuk menggunakan perubahan baru.</string>
     <string name="search_history_summary">Ingat penelusuran</string>
     <string name="watch_positions_title">Posisi pemainan diingat</string>
-    <string name="reset_watch_positions">Atur ulang</string>
     <string name="caption_settings">Takarir</string>
     <string name="worst_quality">Terburuk</string>
     <string name="network_wifi">Hanya pada Wi-Fi</string>
@@ -184,7 +180,6 @@
     <string name="backup">Cadangkan</string>
     <string name="fireIcon">Api modis</string>
     <string name="birdIcon">Burung berdaya</string>
-    <string name="customInstance_summary">Tambahkan…</string>
     <string name="invalid_url">Mohon masukkan URL yang dapat digunakan</string>
     <string name="related_streams">Konten terkait</string>
     <string name="related_streams_summary">Tampilkan saluran yang terkait dengan apa yang Anda tonton</string>
@@ -195,16 +190,13 @@
     <string name="instance_frontend_url">URL ke frontend instansi (opsional)</string>
     <string name="seek_increment">Kenaikan seek</string>
     <string name="clonePlaylist">Gandakan daftar putar</string>
-    <string name="deleteAccount_summary">Hapus akun Piped Anda</string>
     <string name="auth_instance">Instansi otentikasi</string>
-    <string name="auth_instance_summary">Gunakan instansi yang lain untuk panggilan terotentikasi</string>
     <string name="github">GitHub</string>
     <string name="chapters">Bab</string>
     <string name="pure_theme">Tema murni</string>
     <string name="pure_theme_summary">Tema putih/hitam murni</string>
     <string name="data_saver_mode">Mode penghemat data</string>
     <string name="watch_history_summary">Lacak video yang sudah ditonton</string>
-    <string name="history_summary">Riwayat tontonan dan penelusuran</string>
     <string name="system_caption_style">Gaya takarir sistem</string>
     <string name="captions">Takarir</string>
     <string name="none">Tidak ada</string>
@@ -271,7 +263,6 @@
     <string name="trending">Sedang Tren</string>
     <string name="bookmarks">Markah</string>
     <string name="bookmark">Markah</string>
-    <string name="clear_bookmarks">Hapus markah</string>
     <string name="local_playlists">Daftar putar lokal</string>
     <string name="volume">Volume</string>
     <string name="auto">Otomatis</string>
@@ -344,13 +335,11 @@
     <plurals name="channel_new_streams">
         <item quantity="other">%d saluran baru</item>
     </plurals>
-    <string name="unlimited_search_history">Riwayat pencarian tidak terbatas</string>
     <string name="duration">Durasi</string>
     <string name="duration_reversed">Durasi (dibalik)</string>
     <string name="shorts_notifications">Notifikasi untuk video shorts</string>
     <string name="alphabetic">Abjad</string>
     <string name="alphabetic_reversed">Abjad (dibalik)</string>
-    <string name="creation_date_reversed">Tanggal pembuatan (dibalik)</string>
     <string name="creation_date">Tanggal pembuatan</string>
     <string name="import_subscriptions_from">Import langganan dari</string>
     <string name="export_subscriptions_to">Ekspor langganan ke</string>
@@ -476,8 +465,6 @@
     <string name="local_ryd_summary">Dapatkan informasi tidak suka secara langsung dari https://returnyoutubedislikeapi.com</string>
     <string name="pip">Gambar didalam Gambar</string>
     <string name="screenshot">Tangkapan layar</string>
-    <string name="local_stream_extraction">Ekstraksi aliran lokal</string>
-    <string name="local_stream_extraction_summary">Dapatkan informasi pemutaran video secara langsung dari YouTube tanpa menggunakan Piped.</string>
     <string name="view_count">%1$s tampilan</string>
     <string name="dialog_play_offline_title">Tersedia versi lokal video.</string>
     <string name="dialog_play_offline_body">Apakah Anda ingin memutar video dari folder unduhan?</string>
@@ -487,16 +474,10 @@
     <string name="crashlog">Log kemogokan</string>
     <string name="import_format_list_of_urls">Daftar URL atau ID video</string>
     <string name="export_playlist">Ekspor daftar putar</string>
-    <string name="local_feed_extraction">Ekstraksi umpan lokal</string>
-    <string name="local_feed_extraction_summary">Dapatkan umpan secara langsung dari YouTube. Ini mungkin lebih lambat.</string>
     <string name="never_show_again">Jangan tampilkan ini lagi</string>
     <string name="update_information">Informasi pembaruan</string>
     <string name="show_upcoming_videos">Tampilkan video yang akan datang</string>
     <string name="updating_feed">Memperbarui umpan…</string>
-    <string name="authentication">Autentikasi</string>
-    <string name="full_local_mode_desc">Langsung dapatkan semuanya dari YouTube, tanpa menggunakan Piped.</string>
-    <string name="mode_of_operation">Mode tindakan</string>
-    <string name="full_local_mode">Mode lokal penuh</string>
     <string name="createNewPlaylist">Buat daftar putar baru</string>
     <string name="playback_pitch_semitone_error_input">Nilai harus antara -%1$.1f (minimum) dan %1$.1f (maksimum)</string>
     <string name="unsubscribe_snackbar_message">Berhasil berhenti berlangganan dari %1$s</string>
@@ -538,11 +519,6 @@
     <string name="comment_pinned">Disematkan</string>
     <string name="comment_verified">Terverifikasi</string>
     <string name="welcome">Selamat datang di LibreTube! Untuk memulai, silahkan pilih mode sinkronisasi di bawah ini untuk memutuskan apakah ingin menyinkronkan data pengguna Anda di seluruh perangkat.</string>
-    <string name="choose_instance">Silahkan pilih sebuah instansi terlebih dahulu!</string>
-    <string name="choose_instance_long">Silahkan pilih instansi Piped untuk digunakan dari bawah. Instansi Piped akan bertindak sebagai perantara antara Anda dan YouTube. Instansi ini berlokasi di tempat fisik yang berbeda - ditandai dengan bendera negaranya. Instansi yang secara fisik lebih dekat dengan Anda kemungkinan besar akan lebih cepat daripada instansi yang tidak dekat. Anda dapat mengganti instansi yang Anda gunakan di pengaturan kapan saja.</string>
-    <string name="load_data_from">Muat data YouTube dari</string>
-    <string name="load_data_from_local">Langsung dari YouTube</string>
-    <string name="load_data_from_piped">melalui Piped (tidak disarankan lagi)</string>
     <string name="libretube_sync_server">Server sinkronisasi LibreTube</string>
     <string name="data_synchronization">Sinkronisasi data</string>
     <string name="sync_server_type">Sinkronkan data pengguna (langganan, daftar putar) melalui</string>

@@ -35,7 +35,6 @@
     <string name="login">เข้าสู่ระบบ</string>
     <string name="registered">ลงทะเบียนแล้ว ตอนนี้คุณสามารถสมัครรับข้อมูลช่องต่างๆได้แล้ว</string>
     <string name="loggedIn">ล็อกอินเรียบร้อย</string>
-    <string name="notgmail">นี่สำหรับบัญชี Piped</string>
     <string name="donate">โดเนท</string>
     <string name="already_logged_in">เข้าสู่ระบบแล้ว คุณสามารถออกจากระบบบัญชีของคุณได้</string>
     <string name="library">คลัง</string>
@@ -50,7 +49,6 @@
     <string name="subscribers">ผู้ติดตาม %1$s คน</string>
     <string name="settings">ตั้งค่า</string>
     <string name="location">สถานที่</string>
-    <string name="instance">อินสแตนซ์</string>
     <string name="customization">การปรับเปลี่ยน</string>
     <string name="website">เว็บไซต์</string>
     <string name="retry">ลองอีกครั้ง</string>
@@ -68,7 +66,6 @@
     <string name="unsubscribe">เลิกติดตาม</string>
     <string name="areYouSure">ลบเพลย์ลิสต์นี้หรือไม่?</string>
     <string name="loggedout">ออกจากระบบแล้ว</string>
-    <string name="instances">เลือก…</string>
     <string name="empty">คุณต้องป้อนชื่อผู้ใช้และรหัสผ่าน</string>
     <string name="grid">คอลัมน์ตาราง (แนวตั้ง)</string>
     <string name="emptyList">ไม่มีอะไรอยู่ที่นี้</string>
@@ -178,9 +175,7 @@
     <string name="data_saver_mode">โหมดประหยัดข้อมูล</string>
     <string name="data_saver_mode_summary">ข้ามการโหลดรูปวิดีโอและรูปอื่นๆ</string>
     <string name="search_history_summary">จดจำการค้นหา</string>
-    <string name="history_summary">ประวัติการดูและค้นหา</string>
     <string name="watch_positions_title">จดจำตำแหน่งวิดีโอ</string>
-    <string name="reset_watch_positions">รีเซ็ต</string>
     <string name="system_caption_style">รูปแบบระบบคำบรรยาย</string>
     <string name="rich_caption_rendering">แสดงคำบรรยายพิเศษ</string>
     <string name="rich_caption_rendering_summary">แสดงคำบรรยายที่สวยขึ้นและปรับแต่งให้เข้ากัน</string>
@@ -261,7 +256,6 @@
     <string name="auto_fullscreen_shorts">เต็มหน้าจออัตโนมัติบนวิดีโอ Short</string>
     <string name="creation_date">วันที่สร้าง</string>
     <string name="duration_reversed">ระยะเวลา (กลับกัน)</string>
-    <string name="creation_date_reversed">วันที่สร้าง (กลับกัน)</string>
     <string name="alphabetic">ตัวอักษร</string>
     <string name="alphabetic_reversed">ตัวอักษร (กลับกัน)</string>
     <string name="mark_as_unwatched">ทำเครื่องหมายว่ายังไม่ได้ดู</string>
@@ -296,7 +290,6 @@
     <string name="screenshot_saved">ถ่ายภาพเรียบร้อยแล้ว</string>
     <string name="never_show_again">ไม่แสดงสิ่งนี้อีกต่อไป</string>
     <string name="update_information">ข้อมูลอัปเดต</string>
-    <string name="mode_of_operation">โหมดของการปฏิบัติการ</string>
     <string name="delete_playlist_include_vidoes">ลบวิดีโอทั้งหมดจากเพลย์ลิสต์ด้วยหรือไม่?</string>
     <string name="import_subscriptions_from">นำเข้าการติดตามจาก</string>
     <string name="export_subscriptions_to">ส่งการติดตามออกสู่</string>
@@ -336,20 +329,14 @@
     <string name="gestures">ท่าทาง</string>
     <string name="external_download_provider">ผู้ให้ดาวน์โหลดจากภายนอก</string>
     <string name="external_download_provider_summary">ใส่ชื่อแพ็คเกจของแอปที่คุณจะใช้ในการดาวน์โหลดวิดีโอ ปล่อยเว้นว้างเอาไว้เพื่อใช้ตัวดาวน์โหลดของ LibreTube</string>
-    <string name="local_stream_extraction_summary">โหลดข้อมูลวิดีโอจาก YouTube โดยตรงโดยไม่ต้องผ่าน Piped</string>
     <string name="local_ryd">ใช้ตัวดึงข้อมูล Return Youtube Dislike โดยตรง</string>
     <string name="local_ryd_summary">ดึงข้อมูลไม่ถูกใจวิดีโอผ่านทาง https://returnyoutubedislikeapi.com โดยตรง</string>
     <string name="dialog_play_offline_title">มีวิดีโอนี้อยู่ในระบบอยู่แล้ว</string>
     <string name="dialog_play_offline_body">ต้องการเล่นวิดีโอนี้จากโฟลเดอร์ดาวน์โหลดหรือไม่?</string>
     <string name="view_count">%1$s วิว</string>
     <string name="delete_only_watched_videos">ลบเฉพาะวิดีโอที่ดูแล้วเท่านั้น</string>
-    <string name="local_feed_extraction">ใช้ตัวดึงข้อมูลฟีดโดยตรง</string>
-    <string name="local_feed_extraction_summary">โหลดข้อมูลฟีดจาก YouTube โดยตรง อาจจะใช้เวลาในการโหลดนานยิ่งขึ้น</string>
-    <string name="local_stream_extraction">ใช้ตัวดึงข้อมูลสตรีมโดยตรง</string>
     <string name="show_upcoming_videos">แสดงวิดีโอที่กำลังจะมาเร็วๆ นี้</string>
     <string name="updating_feed">กำลังอัปเดตฟีด…</string>
-    <string name="full_local_mode">โหมดโหลดข้อมูลโดยตรงทั้งหมด</string>
-    <string name="full_local_mode_desc">โหลดข้อมูลทุกอย่างจาก YouTube โดยตรงโดยไม่ต้องผ่าน Piped</string>
     <string name="music">เพลง</string>
     <string name="did_you_mean">คุณหมายถึง:</string>
     <string name="tooltip_close">ปิด</string>
@@ -361,7 +348,6 @@
     <string name="also_clear_watch_positions">ลบตำแหน่งที่ดูเอาไว้ด้วย</string>
     <string name="import_temp_playlist">นำเข้าเพลย์ลิสต์ชั่วคราว?</string>
     <string name="import_temp_playlist_summary">คุณต้องการสร้างเพลย์ลิสต์ใหม่ด้วยชื่อ \'%1$s\' หรือไม่? เพลย์ลิสต์นี้จะมี %2$d วิดีโอ</string>
-    <string name="customInstance_summary">เพิ่ม…</string>
     <string name="instance_summary">ซิงค์ข้อมูล บัญชีและประวัติ</string>
     <string name="instance_name">ชื่ออินสแตนซ์</string>
     <string name="instance_api_url">URL สำหรับ API ของอินสแตนซ์นี้</string>
@@ -395,7 +381,6 @@
     <string name="clonePlaylist">โคลนเพลย์ลิสต์</string>
     <string name="reset_message">รีเซ็ตการตั้งค่าทั้งหมดและออกจากระบบ?</string>
     <string name="deleteAccount">ลบบัญชี</string>
-    <string name="deleteAccount_summary">ลบบัญชี Piped ของคุณ</string>
     <string name="restore">คืนกลับ</string>
     <string name="watch_history">ประวัติการดู</string>
     <string name="watch_positions">จดจำตำแหน่งที่ดู</string>
@@ -414,12 +399,10 @@
     <string name="tooltip_watch_position">ตำแหน่งที่ดู</string>
     <string name="nothing_selected">ไม่มีอะไรเลือกเอาไว้!</string>
     <string name="auth_instance">อินสแตนซ์ยืนยันผู้ใช้งาน</string>
-    <string name="auth_instance_summary">ใช้อินสแตนซ์อื่นสำหรับเรียกการยืนยันผู้ใช้งาน</string>
     <string name="auth_instances">เลือกอินสแตนซ์สำหรับการยืนยันผู้ใช้</string>
     <string name="backup_customInstances">อินสแตนซ์กำหนดเอง</string>
     <string name="change_instance">เปลี่ยนอินสแตนซ์</string>
     <string name="suggest_change_instance">ใช้เวลาโหลดนานกว่าปกติ ลองเปลี่ยนอินสแตนซ์</string>
-    <string name="clear_bookmarks">เคลียร์บุ๊กมาร์ก</string>
     <string name="local_playlists">เพลย์ลิสต์</string>
     <string name="swipe_controls">ควบคุมด้วยการปัด</string>
     <string name="bookmarks">บุ๊กมาร์ก</string>
@@ -485,7 +468,6 @@
     <string name="visibility">สถานะวิดีโอ</string>
     <string name="visibility_unlisted">ไม่เป็นสาธารณะ</string>
     <string name="crashlog">รายการข้อผิดพลาด</string>
-    <string name="authentication">ระบบยืนยันผู้ใช้</string>
     <string name="gaming">เกม</string>
     <string name="podcasts">พอดแคสต์</string>
     <string name="trailers">ตัวอย่างวิดีโอ</string>
@@ -495,7 +477,6 @@
     <string name="download_channel_description">แสดงการแจ้งเตือนในขณะดาวน์โหลดสื่อ</string>
     <string name="push_channel_name">ระบบแจ้งเตือน</string>
     <string name="push_channel_description">แสดงการแจ้งเตือนเมื่อมีวิดีโอใหม่</string>
-    <string name="unlimited_search_history">ไม่จำกัดประวัติการค้นหา</string>
     <string name="chapters_videoHighlight">จุดสำคัญของวิดีโอ</string>
     <string name="player_channel_name">ระบบตัวเล่นวิดีโอ</string>
     <string name="player_channel_description">แสดงการแจ้งเตือนในขณะเล่นวิดีโอ</string>
@@ -528,9 +509,6 @@
     <string name="resume_all">ดาวน์โหลดต่อ</string>
     <string name="comment_verified">ผ่านการอนุมัติแล้ว</string>
     <string name="comment_pinned">ปักหมุด</string>
-    <string name="load_data_from">โหลดข้อมูล YouTube จาก</string>
-    <string name="load_data_from_local">ผ่าน YouTube โดยตรง</string>
-    <string name="load_data_from_piped">Piped (เลิกใช้แล้ว)</string>
     <string name="libretube_sync_server">ซิงค์เซิฟเวอร์ของ LibreTube</string>
     <string name="data_synchronization">ซิงค์ข้อมูล</string>
     <string name="sync_server_type">ซิงค์ข้อมูลผู้ใช้ (การติดตาม, เพลย์ลิสต์) ด้วย</string>
@@ -549,6 +527,4 @@
     <string name="channel_sort_latest">ล่าสุด</string>
     <string name="channel_sort_popular">ยอดนิยม</string>
     <string name="channel_sort_oldest">เก่าสุด</string>
-    <string name="choose_instance_long">กรุณาเลือกอินสแตนซ์ Piped ที่จะใช้จากด้านล่าง อินสแตนซ์ Piped จะเปรียบเสมือนคนกลางระหว่างคุณกับ YouTube อินสแตนซ์เหล่านี้ตั้งอยู่บนตำแหน่งต่างๆ กันออกไป ระบุไว้ด้วยธงของประเทศนั้นๆ อินสแตนซ์ที่ตั้งอยู่ใกล้กับคุณจะสามารถเชื่อมต่อเร็วกว่าอินสแตนซ์อื่นๆ คุณสามารถเปลี่ยนอินสแตนซ์ที่คุณใช้ในการตั้งค่าได้ตลอดเวลา</string>
-    <string name="choose_instance">กรุณาเลือกอินสแตนซ์!</string>
 </resources>

@@ -25,7 +25,6 @@
     <string name="subscribers">%1$s abonnenter</string>
     <string name="settings">Indstillinger</string>
     <string name="location">Lokation</string>
-    <string name="instance">Instans</string>
     <string name="website">Hjemmeside</string>
     <string name="videoCount">%1$d videoer</string>
     <string name="noInternet">Opret forbindelse til internettet først.</string>
@@ -72,7 +71,6 @@
     <string name="birdIcon">Forstærket fugl</string>
     <string name="startpage">Hjem</string>
     <string name="subscriptions">Abonnementer</string>
-    <string name="instances">Vælg…</string>
     <string name="app_theme">Tema</string>
     <string name="yes">Ja</string>
     <string name="search_hint">Søg</string>
@@ -91,7 +89,6 @@
     <string name="customInstance">Brugerdefineret</string>
     <string name="import_from_yt">Importér abonnementer</string>
     <string name="import_from_yt_summary">Fra YouTube eller NewPipe</string>
-    <string name="notgmail">Dette er til en Piped-konto</string>
     <string name="deletePlaylist">Slet playliste</string>
     <string name="success">Færdig.</string>
     <string name="playlistName">Playlistenavn</string>
@@ -120,7 +117,6 @@
     <string name="category_outro">Slutinfo og rulletekst</string>
     <string name="category_outro_summary">Info efter afslutningen. Ikke til konklusioner med info</string>
     <string name="instance_summary">Piped, login og konto</string>
-    <string name="customInstance_summary">Tilføj…</string>
     <string name="instance_name">Instansnavn</string>
     <string name="instance_api_url">URL til instans-API</string>
     <string name="addInstance">Tilføj instans</string>
@@ -141,7 +137,6 @@
     <string name="pauseOnScreenOff">Auto-pause</string>
     <string name="pauseOnScreenOff_summary">Sæt afspilning på pause, når skærmen er slukket</string>
     <string name="reset_message">Nulstil alle indstillinger, og log ud?</string>
-    <string name="deleteAccount_summary">Slet din Piped-konto</string>
     <string name="reset">Gendan standardindstillinger</string>
     <string name="chapters">Kapitler</string>
     <string name="deleteAccount">Slet konto</string>
@@ -152,7 +147,6 @@
     <string name="watch_history">Visningshistorik</string>
     <string name="watch_positions">Husk position</string>
     <string name="auth_instance">Godkendelsesinstans</string>
-    <string name="auth_instance_summary">Brug en anden instans til godkendte opkald</string>
     <string name="auth_instances">Vælg en godkendelsesinstans</string>
     <string name="github">GitHub</string>
     <string name="category_filler_summary">For tangentielle scener, der kun er tilføjet som fyld eller humor, der ikke er nødvendig for at forstå videoens hovedindhold</string>
@@ -179,9 +173,7 @@
     <string name="data_saver_mode_summary">Spring over miniaturebilleder og andre billeder</string>
     <string name="search_history_summary">Husk søgninger</string>
     <string name="watch_history_summary">Hold styr på sete videoer lokalt</string>
-    <string name="history_summary">Visnings- og søgehistorik</string>
     <string name="watch_positions_title">Huskede afspilningspositioner</string>
-    <string name="reset_watch_positions">Nulstil</string>
     <string name="system_caption_style">Systemets undertekststil</string>
     <string name="captions">Undertekster</string>
     <string name="none">Ingen</string>
@@ -297,7 +289,6 @@
     <string name="new_group">Ny</string>
     <string name="group_name_error_exists">Vælg venligst et navn, der er unikt</string>
     <string name="go_to_video">Gå til video</string>
-    <string name="creation_date_reversed">Oprettelsesdato (omvendt)</string>
     <string name="emptyPlaylistDescription">Playlistebeskrivelsen må ikke være tom</string>
     <string name="automatic">Automatisk</string>
     <string name="automatic_once">Automatisk én gang</string>
@@ -329,7 +320,6 @@
     <string name="tooltip_sponsorblock">Slå SponsorBlock til/fra</string>
     <string name="player_channel_description">Viser en notifikation ved afspilning</string>
     <string name="bookmark">Bogmærke</string>
-    <string name="clear_bookmarks">Ryd bogmærker</string>
     <string name="duration_span">Varighed: %1$s</string>
     <string name="queue">Kø</string>
     <string name="remove_bookmark">Fjern bogmærke</string>
@@ -401,7 +391,6 @@
     <string name="disable_sleep_timer">Deaktivér søvntimer</string>
     <string name="uptime">%.2f%% oppetid</string>
     <string name="push_channel_description">Viser en notifikation, når nye streams er tilgængelige.</string>
-    <string name="unlimited_search_history">Ubegrænset søgehistorik</string>
     <string name="chapters_videoHighlight">Videoens højdepunkt</string>
     <plurals name="channel_new_streams">
         <item quantity="one">%d ny stream</item>
@@ -476,26 +465,18 @@
     <string name="screenshot">Skærmbillede</string>
     <string name="pip">BiB</string>
     <string name="view_count">%1$s visninger</string>
-    <string name="authentication">Godkendelse</string>
     <string name="never_show_again">Vis aldrig dette igen</string>
     <string name="update_information">Opdateringsoplysninger</string>
     <string name="dialog_play_offline_body">Vil du afspille videoen fra downloads-mappen?</string>
-    <string name="local_feed_extraction">Lokal udtrækning af feed</string>
-    <string name="local_feed_extraction_summary">Hent feedet direkte fra YouTube. Dette kan være betydeligt langsommere.</string>
     <string name="upcoming">Kommende</string>
     <string name="updating_feed">Opdaterer feed…</string>
-    <string name="local_stream_extraction">Lokal udtrækning af stream</string>
     <string name="import_format_list_of_urls">Liste over URL\'er eller video-ID\'er</string>
     <string name="local_ryd">Lokal udtrækning af Return YouTube Dislike</string>
-    <string name="full_local_mode_desc">Hent alt direkte fra YouTube uden brug af Piped.</string>
-    <string name="mode_of_operation">Funktionsmåde</string>
     <string name="local_ryd_summary">Hent dislike-oplysninger direkte fra https://returnyoutubedislikeapi.com</string>
     <string name="dialog_play_offline_title">En lokal version af denne video er tilgængelig.</string>
     <string name="category_exclusive_access">Eksklusiv adgang</string>
-    <string name="local_stream_extraction_summary">Hent oplysninger om videoafspilning direkte fra YouTube uden brug af Piped.</string>
     <string name="export_playlist">Eksportér playliste</string>
     <string name="delete_only_watched_videos">Slet kun sete videoer</string>
-    <string name="full_local_mode">Fuld lokaltilstand</string>
     <string name="show_upcoming_videos">Vis kommende videoer</string>
     <string name="crashlog">Nedbrudslog</string>
 </resources>

@@ -16,7 +16,6 @@
     <string name="loggedIn">Zalogowano.</string>
     <string name="loggedout">Wylogowano.</string>
     <string name="already_logged_in">Już zalogowano. Możesz się wylogować ze swojego konta.</string>
-    <string name="instances">Wybierz…</string>
     <string name="customInstance">Niestandardowa</string>
     <string name="login_register">Zaloguj się/zarejestruj</string>
     <string name="importsuccess">Zasubskrybowano</string>
@@ -26,7 +25,6 @@
     <string name="server_error">Serwer napotkał problem. Spróbuj użyć innej instancji.</string>
     <string name="unknown_error">Błąd sieci.</string>
     <string name="error">Coś poszło nie tak.</string>
-    <string name="notgmail">Dotyczy konta Piped</string>
     <string name="defres">Rozdzielczość wideo</string>
     <string name="grid">Kolumny siatki (pionowo)</string>
     <string name="emptyList">Nic tu nie ma.</string>
@@ -76,7 +74,6 @@
     <string name="license">Licencja</string>
     <string name="location">Lokalizacja</string>
     <string name="settings">Ustawienia</string>
-    <string name="instance">Instancja</string>
     <string name="customization">Dostosowywanie</string>
     <string name="website">Strona WWW</string>
     <string name="videoCount">%1$d filmów</string>
@@ -109,7 +106,6 @@
     <string name="addInstance">Dodaj instancję</string>
     <string name="empty_instance">Wpisz nazwę i adres URL interfejsu API.</string>
     <string name="invalid_url">Proszę podać poprawny adres URL</string>
-    <string name="customInstance_summary">Dodaj…</string>
     <string name="update_summary">Sprawdź czy jest nowa wersja</string>
     <string name="instance_name">Nazwa instancji</string>
     <string name="version">Wersja %1$s</string>
@@ -135,7 +131,6 @@
     <string name="reset">Przywróć domyślne</string>
     <string name="reset_message">Zresetować wszystkie ustawienia i wylogować się\?</string>
     <string name="deleteAccount">Usuń konto</string>
-    <string name="deleteAccount_summary">Usuń konto Piped</string>
     <string name="restore">Przywróć kopię zapasową</string>
     <string name="require_restart_message">Zrestartuj aplikację aby zastosować zmiany.</string>
     <string name="notifications">Powiadomienia</string>
@@ -175,7 +170,6 @@
     <string name="clonePlaylist">Sklonuj playlistę</string>
     <string name="watch_history">Historia oglądania</string>
     <string name="auth_instance">Instancja uwierzytelniająca</string>
-    <string name="auth_instance_summary">Użyj innej instancji do obsługi konta Piped</string>
     <string name="auth_instances">Wybierz instancję autoryzacyjną</string>
     <string name="audio_video">Dźwięk i wideo</string>
     <string name="fullscreen_orientation">Wyświetlanie pełnoekranowe</string>
@@ -186,9 +180,7 @@
     <string name="data_saver_mode_summary">Pomiń miniatury i inne obrazy</string>
     <string name="search_history_summary">Zapamiętaj wyszukiwania</string>
     <string name="watch_history_summary">Przechowuj historię obejrzanych filmów</string>
-    <string name="history_summary">Ostatnio obejrzane i wyszukiwane</string>
     <string name="watch_positions_title">Zapamiętane pozycje odtwarzania</string>
-    <string name="reset_watch_positions">Zresetuj</string>
     <string name="system_caption_style">Styl napisów systemowych</string>
     <string name="captions">Napisy</string>
     <string name="general">Ogólne</string>
@@ -270,7 +262,6 @@
     <string name="trending">Aktualnie na czasie</string>
     <string name="bookmarks">Zakładki</string>
     <string name="bookmark">Zakładka</string>
-    <string name="clear_bookmarks">Usuń zakładki</string>
     <string name="local_playlists">Lokalne playlisty</string>
     <string name="brightness">Jasność</string>
     <string name="volume">Głośność</string>
@@ -338,7 +329,6 @@
     <string name="group_name">Nazwa grupy</string>
     <string name="play_automatically">Automatyczne odtwarzanie</string>
     <string name="play_automatically_summary">Automatycznie rozpocznij odtwarzanie wideo po wybraniu</string>
-    <string name="unlimited_search_history">Nieograniczona historia wyszukiwania</string>
     <string name="duration">Czas trwania</string>
     <string name="duration_reversed">Czas trwania (odwrócony)</string>
     <string name="fullscreen_gestures">Pełnoekranowe gesty wejścia/wyjścia</string>
@@ -350,7 +340,6 @@
         <item quantity="other">%d nowych filmów</item>
     </plurals>
     <string name="shorts_notifications">Powiadomienia dla krótkich wideo</string>
-    <string name="creation_date_reversed">Data utworzenia (odwrotnie)</string>
     <string name="creation_date">Data utworzenia</string>
     <string name="alphabetic">Alfabetycznie</string>
     <string name="alphabetic_reversed">Alfabetycznie (odwrotnie)</string>
@@ -476,8 +465,6 @@
     <string name="external_download_provider_summary">Wpisz nazwę pakietu aplikacji której chcesz używać do pobierania wideo. Pozostaw puste aby używać wbudowanego narzędzia LibreTube.</string>
     <string name="pip">OwO</string>
     <string name="screenshot">Zrzut ekranu</string>
-    <string name="local_stream_extraction">Lokalna ekstrakcja strumieniowa</string>
-    <string name="local_stream_extraction_summary">Otrzymuj informacje o strumieniach bezpośrednio z YouTube bez korzystania Piped.</string>
     <string name="dialog_play_offline_title">Dostępna jest lokalna wersja tego filmu.</string>
     <string name="dialog_play_offline_body">Czy chcesz odtworzyć wideo z folderu pobierania?</string>
     <string name="upcoming">Nadchodzące</string>
@@ -490,14 +477,8 @@
     <string name="view_count">%1$s wyświetleń</string>
     <string name="delete_only_watched_videos">Usuwaj tylko już obejrzane filmy</string>
     <string name="crashlog">Dziennik wykrzaczeń</string>
-    <string name="local_feed_extraction_summary">Bezpośrednie pobieranie kanału z YouTube. Może to być znacznie wolniejsze.</string>
     <string name="never_show_again">Nigdy nie pokazuj więcej</string>
     <string name="update_information">Informacje o aktualizacji</string>
-    <string name="full_local_mode_desc">Bezpośrednio uzyskaj wszystkie treści z YouTube bez korzystania z Piped.</string>
-    <string name="mode_of_operation">Tryb działania</string>
-    <string name="full_local_mode">Pełny tryb lokalny</string>
-    <string name="authentication">Autoryzacja</string>
-    <string name="local_feed_extraction">Lokalna ekstrakcja kanału</string>
     <string name="updating_feed">Aktualizowanie kanału …</string>
     <string name="show_upcoming_videos">Pokaż nadchodzące filmy</string>
     <string name="createNewPlaylist">Utwórz nową playlistę</string>
@@ -538,10 +519,6 @@
     <string name="courses">Kursy</string>
     <string name="ungrouped_channels">Niepogrupowane</string>
     <string name="welcome">Witamy w LibreTube! Aby rozpocząć, wybierz tryb synchronizacji poniżej aby móc synchronizować dane użytkownika między urządzeniami.</string>
-    <string name="choose_instance">Najpierw wybiesz i stancję!</string>
-    <string name="load_data_from">Załaduj dane z YouTube</string>
-    <string name="load_data_from_local">Bezpośrednio z YouTube</string>
-    <string name="load_data_from_piped">przez Piped (przestarzałe)</string>
     <string name="libretube_sync_server">Serwer synchronizacji LibreTube</string>
     <string name="data_synchronization">Synchronizacja danych</string>
     <string name="sync_server_type">Synchronizuj dane użytkownika (subskrypcje, listy odtwarzania) przez</string>
@@ -559,7 +536,6 @@
     <string name="comment_verified">Zweryfikowano</string>
     <string name="comment_pinned">Przypięte</string>
     <string name="ungrouped_channels_with_count">Niepogrupowane (%1$d)</string>
-    <string name="choose_instance_long">Proszę wybrać instancję Piped do użycia poniżej. Instancja Piped będzie pośrednikiem między Tobą a YouTube. Te instancje znajdują się w różnych lokalizacjach fizycznych – oznaczonych flagami kraju. Instancje fizycznie bliżej Ciebie prawdopodobnie są szybsze niż te, które nie są. Możesz w każdej chwili zmienić instancję używaną w ustawieniach.</string>
     <plurals name="sleep_timer_chip_minutes">
         <item quantity="one">%d minuta</item>
         <item quantity="few">%d minuty</item>

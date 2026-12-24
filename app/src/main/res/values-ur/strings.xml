@@ -8,7 +8,6 @@
     <string name="logout">لاگ آؤٹ کریں</string>
     <string name="loggedIn">لاگ ان ہو گیا۔</string>
     <string name="registered">رجسٹر ہو گیا. اب آپ چینل سبسکرائب کر سکتے ہیں۔</string>
-    <string name="instances">منتخب کریں…</string>
     <string name="already_logged_in">پہلے سے لاگ ان ہے۔ آپ اپنے اکاؤنٹ سے لاگ آؤٹ کر سکتے ہیں۔</string>
     <string name="videos">ویڈیوز</string>
     <string name="subscribe">سبسکرائب</string>
@@ -34,7 +33,6 @@
     <string name="import_from_yt">سبسکرپشن درآمد کریں</string>
     <string name="server_error">سرور میں ایک مسئلہ ہے۔ دوسری انسٹنش آزمائیں؟</string>
     <string name="import_from_yt_summary">یوٹیوب یا نیو پائپ سے</string>
-    <string name="notgmail">یہ پائپڈ اکاؤنٹ کے لیے ہے</string>
     <string name="defres">ویڈیو ریزولوشن</string>
     <string name="deletePlaylist">پلے لسٹ ڈیلیٹ کریں</string>
     <string name="username">صارف نام</string>
@@ -49,7 +47,6 @@
     <string name="success">مکمل۔</string>
     <string name="fail">ناکام :(</string>
     <string name="emptyList">یہاں کچھ بھی نہیں ہے.</string>
-    <string name="instance">انسٹنش</string>
     <string name="location">مقام</string>
     <string name="website">ویب سائٹ</string>
     <string name="changeLanguage">زبان</string>
@@ -134,7 +131,6 @@
     <string name="trending">اب کیا ٹرینڈ ہو رہا ہے۔</string>
     <string name="bookmarks">بک مارکس</string>
     <string name="bookmark">بک مارکس</string>
-    <string name="clear_bookmarks">بُک مارکس صاف کریں۔</string>
     <string name="all_caught_up_summary">آپ نے تمام نئی ویڈیوز دیکھی ہیں۔</string>
     <string name="pinch_control_summary">زوم ان/آؤٹ کرنے کے لیے چوٹکی کے اشارے کا استعمال کریں</string>
     <string name="play_latest_videos">تازہ ترین ویڈیوز چلائیں۔</string>
@@ -155,7 +151,6 @@
     <string name="torchIcon">جدید ٹارچ</string>
     <string name="shapedIcon">بے وقوف شکل</string>
     <string name="flameIcon">اڑتا ہوا شعلہ</string>
-    <string name="customInstance_summary">شامل کریں…</string>
     <string name="appearance_summary">ایپ کو اپنی پسند کے مطابق ایڈجسٹ کریں</string>
     <string name="instance_summary">پائپ، لاگ ان، اور سبسکرپشنز</string>
     <string name="birdIcon">بڑھا ہوا پرندہ</string>
@@ -175,7 +170,6 @@
     <string name="concurrent_downloads_limit_reached">زیادہ سے زیادہ ہم آہنگی ڈاؤن لوڈ کی حد تک پہنچ گئی۔</string>
     <string name="unknown">نامعلوم</string>
     <string name="reset_message">تمام سیٹنگز ری سیٹ کریں اور لاگ آؤٹ کریں؟</string>
-    <string name="deleteAccount_summary">اپنا پائپڈ کھاتہ ڈیلیٹ کریں</string>
     <string name="restore">بحال کریں</string>
     <string name="watch_history">دیکھے گیۓ سرگزشت</string>
     <string name="watch_positions">پوزیشن یاد رکھیں</string>
@@ -192,7 +186,6 @@
     <string name="no_subtitle">کوئی سب ٹائٹل نہیں</string>
     <string name="download_completed">ڈاؤن لوڈ مکمل ہو گیا</string>
     <string name="deleteAccount">کھاتہ ڈیلیٹ کریں</string>
-    <string name="auth_instance_summary">تصدیق شدہ کالوں کے لیے ایک مختلف انسٹنش استعمال کریں</string>
     <string name="empty_instance">نام اور API URL کو پُر کریں۔</string>
     <string name="buffering_goal_summary">زیادہ سے زیادہ بفر کرنے کے لیے ویڈیو کے سیکنڈ کی مقدار</string>
     <string name="require_restart">ایپ کو دوبارہ شروع کرنے کی ضرورت ہے</string>
@@ -222,9 +215,7 @@
     <string name="data_saver_mode_summary">تھمب نیلز اور دیگر تصاویر کو چھوڑ دیں</string>
     <string name="search_history_summary">تلاشیں یاد رکھیں</string>
     <string name="watch_history_summary">مقامی طور پر دیکھے گئے ویڈیوز پر نظر رکھیں</string>
-    <string name="history_summary">دیکھنے اور تلاش کی سرگزشت</string>
     <string name="watch_positions_title">یاد کردہ پلے بیک پوزیشنز</string>
-    <string name="reset_watch_positions">ری سیٹ کریں</string>
     <string name="system_caption_style">سسٹم کیپشن اسٹائل</string>
     <string name="captions">کیپشنز</string>
     <string name="none">کوئی نہیں</string>

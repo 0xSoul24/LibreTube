@@ -13,7 +13,6 @@
     <string name="cancel">Zrušit</string>
     <string name="loggedIn">Úspěšně přihlášen.</string>
     <string name="already_logged_in">Jste již přihlášeni, můžete se odhlásit ze svého účtu.</string>
-    <string name="instances">Vybrat…</string>
     <string name="customInstance">Vlastní</string>
     <string name="importsuccess">Úspěšně přihlášeno k odběru</string>
     <string name="app_theme">Motiv aplikace</string>
@@ -39,7 +38,6 @@
     <string name="defres">Rozlišení videa</string>
     <string name="import_from_yt">Importovat odběry</string>
     <string name="empty">Uživatelské jméno a heslo nesmí být prázdné.</string>
-    <string name="notgmail">Toto je pro účet Piped</string>
     <string name="about">O aplikaci</string>
     <string name="emptyPlaylistName">Název playlistu nesmí být prázdný</string>
     <string name="import_from_yt_summary">Z YouTube nebo NewPipe</string>
@@ -56,7 +54,6 @@
     <string name="settings">Nastavení</string>
     <string name="retry">Zkusit znovu</string>
     <string name="location">Lokace</string>
-    <string name="instance">Instance</string>
     <string name="customization">Přizpůsobení</string>
     <string name="website">Webové stránky</string>
     <string name="videoCount">%1$d videí</string>
@@ -118,7 +115,6 @@
     <string name="flameIcon">Létající plamen</string>
     <string name="birdIcon">Posílený pták</string>
     <string name="instance_summary">Synchronizace dat, účet a historie</string>
-    <string name="customInstance_summary">Přidat…</string>
     <string name="version">Verze %1$s</string>
     <string name="category_filler">Výplň / vtipy</string>
     <string name="category_music_offtopic">Hudba: nehudební sekce</string>
@@ -130,7 +126,6 @@
     <string name="watch_history">Historie sledování</string>
     <string name="watch_positions">Pamatovat si pozici</string>
     <string name="auth_instance">Autentifikační instance</string>
-    <string name="auth_instance_summary">Použít jinou instanci pro autentifikační volání</string>
     <string name="auth_instances">Vyberte autent. instanci</string>
     <string name="github">GitHub</string>
     <string name="category_filler_summary">Pro výplňové scény přidané jen jako přídavek nebo humor, které nejsou vyžadovány pro pochopení hlavního obsahu videa</string>
@@ -164,7 +159,6 @@
     <string name="torchIcon">Módní pochodeň</string>
     <string name="behavior">Chování</string>
     <string name="player_summary">Výchozí hodnoty a chování</string>
-    <string name="deleteAccount_summary">Odstranit účet Piped</string>
     <string name="no_audio">Žádný zvuk</string>
     <string name="audio">Zvuk</string>
     <string name="downloading">Stahování…</string>
@@ -173,9 +167,7 @@
     <string name="no_video">Žádné video</string>
     <string name="video">Video</string>
     <string name="watch_history_summary">Ukládat historii sledování</string>
-    <string name="history_summary">Historie sledování a hledání</string>
     <string name="watch_positions_title">Zapamatované pozice přehrávání</string>
-    <string name="reset_watch_positions">Obnovit</string>
     <string name="general">Obecné</string>
     <string name="never">Nikdy</string>
     <string name="autoRotatePlayer">Automaticky na celou obrazovku</string>
@@ -271,7 +263,6 @@
     <string name="trending">Co je právě v trendech</string>
     <string name="bookmarks">Záložky</string>
     <string name="bookmark">Uložit</string>
-    <string name="clear_bookmarks">Vymazat záložky</string>
     <string name="local_playlists">Místní playlisty</string>
     <string name="brightness">Jas</string>
     <string name="auto">Auto</string>
@@ -346,12 +337,10 @@
         <item quantity="few">%d nová videa</item>
         <item quantity="other">%d nových videí</item>
     </plurals>
-    <string name="unlimited_search_history">Neomezená historie vyhledávání</string>
     <string name="duration_reversed">Délka (obráceně)</string>
     <string name="duration">Délka</string>
     <string name="shorts_notifications">Oznámení pro Shorts</string>
     <string name="creation_date">Datum vytvoření</string>
-    <string name="creation_date_reversed">Datum vytvoření (obráceně)</string>
     <string name="alphabetic">Abecedně</string>
     <string name="alphabetic_reversed">Abecedně (obráceně)</string>
     <string name="import_subscriptions_from">Importovat odběry z</string>
@@ -475,8 +464,6 @@
     <string name="external_download_provider_summary">Zadejte název balíčku aplikace, kterou chcete použít pro stahování videí. Ponechte prázdné pro použití vestavěné služby stahování LibreTube.</string>
     <string name="screenshot">Snímek obrazovky</string>
     <string name="pip">PiP</string>
-    <string name="local_stream_extraction">Lokální extrakce streamu</string>
-    <string name="local_stream_extraction_summary">Přímo načítá informace o přehrávání videa z YouTube bez použití služby Piped.</string>
     <string name="local_ryd">Lokální extraktor Return YouTube Dislike</string>
     <string name="local_ryd_summary">Přímo načítat informace o palcích dolů z https://returnyoutubedislikeapi.com</string>
     <string name="import_watch_history">Importovat historii sledování</string>
@@ -489,16 +476,10 @@
     <string name="crashlog">Protokol pádů</string>
     <string name="import_format_list_of_urls">Seznam adres nebo ID videí</string>
     <string name="export_playlist">Exportovat playlist</string>
-    <string name="local_feed_extraction">Lokální extrakce zdroje</string>
-    <string name="local_feed_extraction_summary">Načítat zdroj přímo z YouTube. Může být znatelně pomalejší.</string>
     <string name="update_information">Informace o aktualizaci</string>
     <string name="never_show_again">Již nezobrazovat</string>
     <string name="show_upcoming_videos">Zobrazit nadcházející videa</string>
     <string name="updating_feed">Aktualizace videí…</string>
-    <string name="full_local_mode_desc">Načítat obsah přímo z YouTube, bez použití Piped.</string>
-    <string name="authentication">Autentifikace</string>
-    <string name="full_local_mode">Plně lokální režim</string>
-    <string name="mode_of_operation">Režim operace</string>
     <string name="playback_pitch_semitone_error_input">Hodnota musí být mezi -%1$.1f (minimum) a %1$.1f (maximum)</string>
     <string name="gaming">Hry</string>
     <string name="podcasts">Podcasty</string>
@@ -546,10 +527,6 @@
     <string name="comment_pinned">Připnutý</string>
     <string name="courses">Kurzy</string>
     <string name="welcome">Vítejte v LibreTube! Začněte výběrem synchronizačního režimu níže a rozhodněte se, zda chcete synchronizovat vaše uživatelská data napříč zařízeními.</string>
-    <string name="choose_instance">Nejprve si prosím zvolte instanci!</string>
-    <string name="load_data_from">Načíst data YouTube z</string>
-    <string name="load_data_from_local">Přímo z YouTube</string>
-    <string name="load_data_from_piped">přes Piped (zastaralé)</string>
     <string name="libretube_sync_server">Synchronizační server LibreTube</string>
     <string name="data_synchronization">Synchronizace dat</string>
     <string name="sync_server_type">Synchronizovat uživatelská data (odběry, playlisty) přes</string>
@@ -564,7 +541,6 @@
     <string name="switch_sync_type_warning">Pokud jste dříve použili jiný typ synchronizace, udělejte si prosím nejprve zálohu svých odběrů a playlistů. Poté můžete přepnout typ synchronizace v nastavení instance a znovu importovat vaše data ze zálohy.</string>
     <string name="oidc_login">Pokračovat pomocí OIDC</string>
     <string name="already_downloaded">Toto video již máte stažené!</string>
-    <string name="choose_instance_long">Vyberte si prosím instanci Piped níže. Tato instance bude fungovat jako prostředník mezi vámi a YouTube. Tyto instnace se nacházejí na různých fyzických umístěních, označených vlaječkou. Instance fyzicky blíže k vám budou obvykle rychlejší. Používanou instanci můžete kdykoli změnit.</string>
     <string name="channel_sort_latest">Nejnovější</string>
     <string name="channel_sort_popular">Oblíbené</string>
     <string name="channel_sort_oldest">Nejstarší</string>

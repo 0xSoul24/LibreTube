@@ -6,7 +6,6 @@
     <string name="download">Lataa</string>
     <string name="loggedout">Kirjautunut ulos.</string>
     <string name="loggedIn">Kirjautunut sisään.</string>
-    <string name="instances">Valitse…</string>
     <string name="region">Alue</string>
     <string name="subscribe">Tilaa</string>
     <string name="save">Tallenna</string>
@@ -22,7 +21,6 @@
     <string name="importsuccess">Tilattu</string>
     <string name="server_error">Valitussa palvelimessa näyttää olevan ongelma. Kokeile toista instanssia.</string>
     <string name="empty">Käyttäjätunnus ja salasana eivät voi olla tyhjiä.</string>
-    <string name="notgmail">Tämä on sinun Piped-tilillesi</string>
     <string name="defres">Videon resoluutio</string>
     <string name="grid">Ruudukon sarakkeet (pysty)</string>
     <string name="app_theme">Sovelluksen teema</string>
@@ -60,7 +58,6 @@
     <string name="location">Sijainti</string>
     <string name="customization">Mukauttaminen</string>
     <string name="settings">Asetukset</string>
-    <string name="instance">Instanssi</string>
     <string name="website">Verkkosivusto</string>
     <string name="app_icon">Kuvake</string>
     <string name="enabled">Päällä</string>
@@ -93,7 +90,6 @@
     <string name="category_selfpromo_summary">Samankaltainen kuin \"sponsori\" lukuunottamatta ei maksettua tai itsensä mainostamista. Tämä sisältää osiot, jotka sisältävät kauppatavaraa, lahjoituksia tai tietoa keiden kanssa he tekivät yhteistyötä</string>
     <string name="category_interaction">Vuorovaikutusmuistutus</string>
     <string name="reset_message">Nollataanko kaikki asetukset ja kirjaudutaan ulos\?</string>
-    <string name="deleteAccount_summary">Poista sinun Piped-tili</string>
     <string name="restore">Palauta</string>
     <string name="reset">Palauta oletukset</string>
     <string name="deleteAccount">Poista tili</string>
@@ -129,7 +125,6 @@
     <string name="shapedIcon">Hölmösti muotoiltu</string>
     <string name="flameIcon">Lentävä liekki</string>
     <string name="instance_summary">Piped, kirjautuminen ja tili</string>
-    <string name="customInstance_summary">Lisää…</string>
     <string name="instance_name">Instanssin nimi</string>
     <string name="addInstance">Lisää instanssi</string>
     <string name="version">Versio %1$s</string>
@@ -204,7 +199,6 @@
     <string name="open">Avaa…</string>
     <string name="require_restart_message">Käynnistä sovellus uudelleen käyttääksesi uusia muutoksia.</string>
     <string name="always">Aina</string>
-    <string name="reset_watch_positions">Nollaa</string>
     <string name="general">Yleinen</string>
     <string name="irreversible">Oletko varma\? Tätä ei voi kumota!</string>
     <string name="least_views">Vähiten katselukertoja</string>
@@ -239,7 +233,6 @@
     <string name="unknown">Tuntematon</string>
     <string name="resume">Jatka</string>
     <string name="watch_positions">Muista paikkasi</string>
-    <string name="auth_instance_summary">Käytä eri instanssia todentamiskutsuille</string>
     <string name="auth_instance">Todentamisinstanssi</string>
     <string name="auth_instances">Valitse todentamisinstanssi</string>
     <string name="github">GitHub</string>
@@ -252,7 +245,6 @@
     <string name="data_saver_mode">Tiedonsäästötila</string>
     <string name="data_saver_mode_summary">Sivuuta pikkukuvat ja muut kuvat</string>
     <string name="watch_history_summary">Pidä kirjaa katsotuista videoista paikallisesti</string>
-    <string name="history_summary">Katselu- ja hakuhistoria</string>
     <string name="watch_positions_title">Muistetut toistopaikat</string>
     <string name="system_caption_style">Laitteen tekstitystyyli</string>
     <string name="none">Ei mitään</string>
@@ -329,7 +321,6 @@
     <string name="livestreams">Suorat lähetykset</string>
     <string name="defaultIconLight">Oletus vaalea</string>
     <string name="category">Kategoria</string>
-    <string name="clear_bookmarks">Tyhjennä kirjanmerkit</string>
     <string name="new_group">Uusi</string>
     <string name="duration">Kesto</string>
     <string name="alphabetic">Aakkosellinen</string>
@@ -369,7 +360,6 @@
     <string name="screenshot">Kuvakaappaus</string>
     <string name="upcoming">Tulossa</string>
     <string name="crashlog">Kaatumisloki</string>
-    <string name="authentication">Todennus</string>
     <string name="gaming">Pelaaminen</string>
     <string name="podcasts">Podcastit</string>
     <string name="trailers">Trailerit</string>
@@ -429,9 +419,7 @@
     <string name="sort_channel">Kanavan nimi</string>
     <string name="fullscreen_gestures">Siirry/poistu kokoruudun eleet</string>
     <string name="go_to_video">Siirry videoon</string>
-    <string name="unlimited_search_history">Rajoittamaton hakuhistoria</string>
     <string name="shorts_notifications">Ilmoitukset Shorts-videoista</string>
-    <string name="creation_date_reversed">Luomispäivämäärä (käännetty)</string>
     <string name="import_subscriptions_from">Tuo tilaukset kohteesta</string>
     <string name="export_subscriptions_to">Vie tilaukset kohteeseen</string>
     <string name="import_playlists_from">Tuo soittolistat kohteesta</string>
@@ -460,13 +448,9 @@
     <string name="import_temp_playlist">Tuodaanko väliaikainen soittolista?</string>
     <string name="contribute_to_dearrow">Tue DeArrow\'a</string>
     <string name="external_download_provider">Ulkoinen tallennuspalvelu</string>
-    <string name="local_stream_extraction">Paikallinen suoratoiston purku</string>
     <string name="import_watch_history">Tuo katseluhistoria</string>
-    <string name="local_feed_extraction">Paikallinen syötteen purku</string>
     <string name="show_upcoming_videos">Näytä tulevat videot</string>
     <string name="updating_feed">Päivitetään syötettä …</string>
-    <string name="mode_of_operation">Toimintatila</string>
-    <string name="full_local_mode">Täysi paikallinen tila</string>
     <string name="createNewPlaylist">Luo uusi soittolista</string>
     <string name="did_you_mean">Tarkoititko:</string>
     <string name="showing_results_for">Näytetään tulokset:</string>
@@ -506,14 +490,11 @@
     <string name="delete_playlist_include_vidoes">Poistetaanko myös kaikki videot soittolistasta?</string>
     <string name="no_segments_found">Tälle videolle ei ole vielä osioita.</string>
     <string name="dialog_play_offline_title">Tälle videolle on saatavilla paikallinen versio.</string>
-    <string name="full_local_mode_desc">Nouda kaikki suoraan YouTubesta ilman, että käytetään Piped-sovellusta.</string>
     <string name="suggest_change_instance">Lataaminen kestää tavallista kauemmin. Harkitse instanssin vaihtamista</string>
     <string name="playback_pitch_semitone_error_input">Arvon tulee olla välillä -%1$.1f (pienin) ja %1$.1f (suurin)</string>
     <string name="rich_caption_rendering_summary">Renderöi web-kaappaukset upeammaksi kokemukseksi</string>
-    <string name="local_stream_extraction_summary">Nouda suoraan videon toiston tiedot YouTubesta ilman, että käytetään Piped-sovellusta.</string>
     <string name="show_updates_summary">Tarkista päivitykset automaattisesti joka kerta, kun sovellus käynnistetään.</string>
     <string name="dialog_play_offline_body">Haluaisitko toistaa videon tallennuskansiosta?</string>
-    <string name="local_feed_extraction_summary">Noudetaan syöte suoraan YouTubesta. Tämä voi olla merkittävästi hitaampaa.</string>
     <string name="dearrow_summary">Näytä enemmän tarkempia sekä vähemmän sensaatiomaisia otsikoita ja pienoiskuvakkeita. Tämä pidentää latausaikoja</string>
     <string name="enqueue_playlist_description">Näytä ilmoitus, kun lisätään videoita soittolistaan jonoon ladattavaksi.</string>
     <string name="download_playlist_note">Valitse korkein äänen/videon laatu tallennuksille. Tekstitykset tallennetaan vain jos mahdollista.</string>

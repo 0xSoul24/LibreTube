@@ -21,7 +21,6 @@
     <string name="loggedout">已登出。</string>
     <string name="registered">註冊完成。現在你可以開始訂閱頻道了。</string>
     <string name="already_logged_in">已登入。請登出現有的帳號。</string>
-    <string name="instances">選擇執行個體…</string>
     <string name="customInstance">自訂執行個體</string>
     <string name="region">地區</string>
     <string name="login_register">登入/註冊</string>
@@ -30,7 +29,6 @@
     <string name="import_from_yt_summary">從Youtube或NewPipe</string>
     <string name="app_theme">主題</string>
     <string name="empty">必須輸入使用者名稱和密碼。</string>
-    <string name="notgmail">此為Piped帳號</string>
     <string name="defres">影片解析度</string>
     <string name="grid">格線佈局（縱向）</string>
     <string name="emptyList">空空如也。</string>
@@ -46,7 +44,6 @@
     <string name="darkTheme">深色主題</string>
     <string name="subscribers">%1$s個訂閱者</string>
     <string name="settings">設定</string>
-    <string name="instance">執行個體</string>
     <string name="customization">自訂</string>
     <string name="website">網站</string>
     <string name="videoCount">%1$d 個影片</string>
@@ -105,7 +102,6 @@
     <string name="flameIcon">飛馳烈焰</string>
     <string name="birdIcon">加速鳥兒</string>
     <string name="instance_summary">同步資料、帳號和歷史記錄</string>
-    <string name="customInstance_summary">新增…</string>
     <string name="instance_name">執行個體名稱</string>
     <string name="instance_api_url">執行個體API網址</string>
     <string name="addInstance">新增執行個體</string>
@@ -139,7 +135,6 @@
     <string name="player">播放器</string>
     <string name="reset_message">是否重設所有設定並從執行個體登出？</string>
     <string name="deleteAccount">刪除帳號</string>
-    <string name="deleteAccount_summary">刪除您於piped執行個體中的帳號</string>
     <string name="audio">音訊</string>
     <string name="video">視訊</string>
     <string name="downloading">下載中…</string>
@@ -201,7 +196,6 @@
     <string name="download_completed">下載完成</string>
     <string name="play_next">播放下一部</string>
     <string name="require_restart">需要重新啟動APP</string>
-    <string name="auth_instance_summary">授權呼叫時使用不同的執行個體</string>
     <string name="concurrent_downloads_limit_reached">已達到最大並行下載數。</string>
     <string name="unknown">未知</string>
     <string name="resume">繼續</string>
@@ -217,7 +211,6 @@
     <string name="data_saver_mode">數據節省模式</string>
     <string name="search_history_summary">記住搜尋</string>
     <string name="watch_history_summary">儲存影片觀看歷史</string>
-    <string name="history_summary">觀看和搜尋歷史</string>
     <string name="playerAudioQuality">音訊品質</string>
     <string name="captions_size">字幕大小</string>
     <string name="take_a_break">是時候休息一下了</string>
@@ -238,7 +231,6 @@
     <string name="playback_pitch">音高</string>
     <string name="pure_theme_summary">純粹白/黑主題</string>
     <string name="watch_positions_title">記住播放位置</string>
-    <string name="reset_watch_positions">重設</string>
     <string name="none">無</string>
     <string name="system_caption_style">系統說明文字樣式</string>
     <string name="translate">翻譯</string>
@@ -307,7 +299,6 @@
     <string name="theme_monochrome">極簡單色</string>
     <string name="bookmarks">書籤</string>
     <string name="bookmark">加入書籤</string>
-    <string name="clear_bookmarks">清除書籤</string>
     <string name="shuffle">隨機</string>
     <string name="add_to_bookmarks">新增至書籤</string>
     <string name="remove_bookmark">移除書籤</string>
@@ -333,7 +324,6 @@
     <string name="replies">回覆</string>
     <string name="duration">持續時間</string>
     <string name="duration_reversed">持續時間（反轉）</string>
-    <string name="unlimited_search_history">無限制搜尋歷史紀錄</string>
     <string name="fullscreen_gestures">進入/退出全螢幕手勢</string>
     <string name="stats_for_nerds">詳細統計資料</string>
     <string name="auto_fullscreen_shorts">短片自動全螢幕</string>
@@ -349,7 +339,6 @@
     <string name="play_automatically">自動播放</string>
     <string name="play_automatically_summary">選取時自動開始播放影片</string>
     <string name="creation_date">建立日期</string>
-    <string name="creation_date_reversed">建立日期（反轉）</string>
     <string name="alphabetic">字母</string>
     <string name="alphabetic_reversed">字母（反轉）</string>
     <string name="import_subscriptions_from">匯入訂閱從</string>
@@ -473,8 +462,6 @@
     <string name="external_download_provider_summary">輸入您要用於下載影片的應用程式軟體包名稱。留空以使用 LibreTube 的內建下載程式。</string>
     <string name="screenshot">螢幕截圖</string>
     <string name="pip">畫中畫</string>
-    <string name="local_stream_extraction">本機串流擷取</string>
-    <string name="local_stream_extraction_summary">直接從 YouTube 擷取視訊播放資訊，不使用 Piped。</string>
     <string name="local_ryd">本機回傳 YouTube 不喜歡擷取程式</string>
     <string name="local_ryd_summary">直接從 https://returnyoutubedislikeapi.com 取得不喜歡資訊</string>
     <string name="import_watch_history">匯入觀看歷史紀錄</string>
@@ -487,16 +474,10 @@
     <string name="crashlog">當機紀錄</string>
     <string name="import_format_list_of_urls">URL 或影片 ID 的清單</string>
     <string name="export_playlist">匯出播放清單</string>
-    <string name="local_feed_extraction">本機 feed 擷取</string>
-    <string name="local_feed_extraction_summary">直接從 YouTube 擷取 feed。這可能會顯著變慢。</string>
     <string name="never_show_again">永遠不要再顯示這個</string>
     <string name="update_information">更新資訊</string>
     <string name="show_upcoming_videos">顯示即將推出的影片</string>
     <string name="updating_feed">正在更新 feed……</string>
-    <string name="full_local_mode_desc">直接從 YouTube 擷取所有內容而不使用 Piped。</string>
-    <string name="mode_of_operation">操作模式</string>
-    <string name="full_local_mode">完全本機模式</string>
-    <string name="authentication">驗證</string>
     <string name="playback_pitch_semitone_error_input">值必須在 -%1$.1f（最小值）到 %1$.1f（最大值）間</string>
     <string name="gaming">遊戲</string>
     <string name="podcasts">Podcast</string>
@@ -538,11 +519,6 @@
     <string name="comment_pinned">已釘選</string>
     <string name="courses">課程</string>
     <string name="welcome">歡迎來到 LibreTube！開始使用前，請從下方選擇一種同步模式，以決定是否要在各裝置間同步您的使用者資料。</string>
-    <string name="choose_instance">請先選擇站台！</string>
-    <string name="choose_instance_long">請從下方選擇一個 Piped 站台來使用。該 Piped 站台將作為您與 YouTube 之間的中介。這些站台位於不同的實體位置，由其國旗標示。物理位置離您越近的站台，速度通常會比距離較遠的站台更快。您隨時可以在設定中變更所使用的站台。</string>
-    <string name="load_data_from">載入 YouTube 資料從</string>
-    <string name="load_data_from_local">直接從 YouTube</string>
-    <string name="load_data_from_piped">透過 Piped（已棄用）</string>
     <string name="libretube_sync_server">LibreTube 同步伺服器</string>
     <string name="data_synchronization">資料同步</string>
     <string name="sync_server_type">同步使用者資料（訂閱、播放清單）透過</string>

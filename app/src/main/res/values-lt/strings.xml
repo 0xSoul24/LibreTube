@@ -16,12 +16,10 @@
     <string name="loggedIn">Prisijungta.</string>
     <string name="registered">Užsiregistruota. Dabar galite prenumeruoti kanalus.</string>
     <string name="already_logged_in">Jau prisijungta. Galite atsijungti nuo savo paskyros.</string>
-    <string name="instances">Pasirinkti…</string>
     <string name="customInstance">Pasirinktinis</string>
     <string name="region">Regionas</string>
     <string name="login_register">Prisijungti / registruotis</string>
     <string name="error">Kažkas nutiko ne taip.</string>
-    <string name="notgmail">Tai skirta Piped paskyrai</string>
     <string name="defres">Vaizdo įrašų raiška</string>
     <string name="grid">Tinklelio stulpeliai</string>
     <string name="emptyList">Čia nieko nėra.</string>
@@ -37,7 +35,6 @@
     <string name="darkTheme">Tamsi</string>
     <string name="settings">Nustatymai</string>
     <string name="location">Vietovė</string>
-    <string name="instance">Perdavimo šaltinis</string>
     <string name="website">Interneto svetainė</string>
     <string name="noInternet">Pirmiausia prisijunkite prie interneto.</string>
     <string name="channels">Kanalai</string>
@@ -67,7 +64,6 @@
     <string name="live">Tiesiogiai</string>
     <string name="defaultIcon">Numatyta</string>
     <string name="instance_summary">Piped, prisijungimas ir prenumeratos</string>
-    <string name="customInstance_summary">Pridėti…</string>
     <string name="instance_name">Perdavimo šaltinio pavadinimas</string>
     <string name="instance_api_url">URL į perdavimo šaltinio API</string>
     <string name="empty_instance">Įveskite pavadinimą ir API URL.</string>
@@ -101,8 +97,6 @@
     <string name="data_saver_mode_summary">Praleisti miniatiūras ir kitus vaizdus</string>
     <string name="search_history_summary">Atsiminti paieškas</string>
     <string name="watch_history_summary">Kaupti peržiūrėtų video istorija vietoje</string>
-    <string name="history_summary">Žiūrėjimo ir paieškos istorija</string>
-    <string name="reset_watch_positions">Atstatyti</string>
     <string name="system_caption_style">Sistemos subtitrų stilius</string>
     <string name="captions">Subtitrai</string>
     <string name="playerAudioQuality">Garso kokybė</string>
@@ -188,9 +182,7 @@
     <string name="clonePlaylist">Klonuoti grojaraštį</string>
     <string name="auto_rotation">Automatinis pasukimas</string>
     <string name="reset_message">Iš naujo nustatyti visus nustatymus ir atsijungti\?</string>
-    <string name="deleteAccount_summary">Ištrinkite savo Piped paskyrą</string>
     <string name="restore">Atkurti</string>
-    <string name="auth_instance_summary">Naudokite kitą perdavimo šaltinį autentifikavimo užklausoms</string>
     <string name="auth_instances">Pasirinkite autentifikavimo perdavimo šaltinį</string>
     <string name="autoRotatePlayer_summary">Atkūrti per visą ekraną, kai įrenginys pasukamas</string>
     <string name="landscape">Gulsčias</string>
@@ -271,7 +263,6 @@
     <string name="trending">Dabartinės tendencijos</string>
     <string name="bookmarks">Žymos</string>
     <string name="bookmark">Pridėti prie žymų</string>
-    <string name="clear_bookmarks">Išvalyti žymes</string>
     <string name="local_playlists">Vietiniai grojaraščiai</string>
     <string name="auto">Automatinis</string>
     <string name="swipe_controls">Perbraukimo valdikliai</string>
@@ -391,7 +382,6 @@
     <string name="duration_reversed">Trukmė (atvirkštinė)</string>
     <string name="shorts_notifications">Pranešimai apie trumpus vaizdo įrašus</string>
     <string name="creation_date">Sukūrimo data</string>
-    <string name="creation_date_reversed">Sukūrimo data(atvirkštinė)</string>
     <string name="alphabetic">Abėcėlės tvarka</string>
     <string name="alphabetic_reversed">Abėcėlės tvarka (atvirkštinė)</string>
     <string name="mark_as_unwatched">Pažymėti kaip neperžiūrėtą</string>
@@ -434,7 +424,6 @@
     <string name="crashlog">Klaidų žurnalas</string>
     <string name="never_show_again">Daugiau nerodyti</string>
     <string name="update_information">Atnaujinimo informacija</string>
-    <string name="mode_of_operation">Veikimo režimas</string>
     <string name="delete_playlist_include_vidoes">Ištrinti grojaraštį ir atsisiųstus jo vaizdo įrašus</string>
     <string name="import_subscriptions_from">Importuoti prenumeratas iš</string>
     <string name="export_subscriptions_to">Eksportuoti prenumeratas į</string>
@@ -485,21 +474,14 @@
     <string name="gestures">Gestai</string>
     <string name="external_download_provider">Išorinis atsisiuntimų teikėjas</string>
     <string name="external_download_provider_summary">Naudoti išorinę programėlę (pvz., „Seal“, „YTDLnis“) atsisiuntimams</string>
-    <string name="local_stream_extraction">Vietinis srauto išgavimas</string>
-    <string name="local_stream_extraction_summary">Išgauti vaizdo įrašų srautus vietoje, aplenkiant „Piped“ serverį</string>
     <string name="local_ryd">Vietinis „Return YouTube Dislike“</string>
     <string name="local_ryd_summary">Gauti nepatiktukų skaičių vietoje, tiesiogiai per RYD API</string>
     <string name="dialog_play_offline_title">Žiūrėti neprisijungus</string>
     <string name="dialog_play_offline_body">Ar norite paleisti atsisiųstą šio vaizdo įrašo versiją?</string>
     <string name="view_count">Peržiūros: %1$s</string>
     <string name="delete_only_watched_videos">Ištrinti tik peržiūrėtus vaizdo įrašus</string>
-    <string name="local_feed_extraction">Vietinis srauto išgavimas</string>
-    <string name="local_feed_extraction_summary">Gauti prenumeratas vietoje tiesiai iš „YouTube“</string>
     <string name="show_upcoming_videos">Rodyti artėjančius vaizdo įrašus</string>
     <string name="updating_feed">Atnaujinamas srautas…</string>
-    <string name="full_local_mode">Visiškai vietinis režimas</string>
-    <string name="full_local_mode_desc">Naudoti vietinį išgavimą viskam. Nereikalauja „Piped“ serverio ryšio.</string>
-    <string name="authentication">Autentifikavimas</string>
     <string name="gaming">Žaidimai</string>
     <string name="podcasts">Tinklalaidės</string>
     <string name="trailers">Anonsai</string>
@@ -507,7 +489,6 @@
     <string name="include_timestamp_in_filename">Įtraukti laiko žymą į failo pavadinimą</string>
     <string name="did_you_mean">Galbūt turėjote omenyje?</string>
     <string name="showing_results_for">Rodomi rezultatai:</string>
-    <string name="unlimited_search_history">Neribota paieškos istorija</string>
     <string name="chapters_videoHighlight">Svarbiausias momentas</string>
     <string name="player_channel_name">Grotuvo kanalo pavadinimas</string>
     <string name="player_channel_description">Kanalas, naudojamas grotuvo pranešimams</string>

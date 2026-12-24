@@ -10,7 +10,6 @@
     <string name="logout">Դուրս գալ</string>
     <string name="cancel">Չեղարկել</string>
     <string name="loggedout">Դուրս եկած։</string>
-    <string name="instances">Ընտրել․․․</string>
     <string name="app_theme">Թեմա</string>
     <string name="import_from_yt">Ներմուծել բաժանորդագրություններ</string>
     <string name="import_from_yt_summary">YouTube-ից կամ NewPipe-ից</string>
@@ -29,7 +28,6 @@
     <string name="subscribers">%1$s հետևորդ</string>
     <string name="settings">Կարգվորումներ</string>
     <string name="location">Գտնվելու վայրը</string>
-    <string name="instance">Նմուշ</string>
     <string name="website">Կայք</string>
     <string name="videoCount">%1$d տեսանյութ</string>
     <string name="noInternet">Սկզբից միացեք համացանցին:</string>
@@ -43,5 +41,4 @@
     <string name="username">Օգտանուն</string>
     <string name="password">Գաղտնաբառ</string>
     <string name="error">Ինչ-որ բան սխալ է:</string>
-    <string name="notgmail">Սա Piped հաշվի համար է</string>
 </resources>

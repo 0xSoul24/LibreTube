@@ -22,7 +22,6 @@
     <string name="password">Parol</string>
     <string name="registered">Ro‘yxatdan o‘tildi. Endi kanallarga obuna bo‘lishingiz mumkin.</string>
     <string name="already_logged_in">Siz allaqachon tizimga kirgansiz. Hisobingizdan chiqishingiz mumkin.</string>
-    <string name="instances">Tanlash…</string>
     <string name="customInstance">Maxsus</string>
     <string name="region">Hudud</string>
     <string name="login_register">Kirish/ro‘yxatdan o‘tish</string>
@@ -34,7 +33,6 @@
     <string name="unknown_error">Tarmoq xatosi.</string>
     <string name="error">Nimadir noto‘g‘ri ketdi.</string>
     <string name="empty">Foydalanuvchi nomi va parolni kiritishingiz kerak.</string>
-    <string name="notgmail">Bu Piped hisobi uchun</string>
     <string name="defres">Video aniqligi</string>
     <string name="grid">Panjara ustunlari (portret)</string>
     <string name="grid_landscape">Panjara ustunlari (landshaft)</string>
@@ -57,7 +55,6 @@
     <string name="subscribers">%1$s obunachi</string>
     <string name="settings">Sozlamalar</string>
     <string name="location">Joylashuv</string>
-    <string name="instance">Instansiya</string>
     <string name="customization">Sozlashlar</string>
     <string name="website">Veb-sayt</string>
     <string name="donate">Xayriya qilish</string>
@@ -181,7 +178,6 @@
     <string name="flameIcon">Uchayotgan alanga</string>
     <string name="birdIcon">Kuchaytirilgan qush</string>
     <string name="instance_summary">Piped, kirish va hisob</string>
-    <string name="customInstance_summary">Qo‘shish…</string>
     <string name="instance_name">Instansiya nomi</string>
     <string name="instance_api_url">Instansiya API uchun URL</string>
     <string name="addInstance">Instansiya Qo‘shish</string>
@@ -218,12 +214,10 @@
     <string name="reset">Standart sozlamalarni tiklash</string>
     <string name="reset_message">Barcha sozlamalarni asl holatiga qaytarib, tizimdan chiqilsinmi?</string>
     <string name="deleteAccount">Hisobni o‘chirish</string>
-    <string name="deleteAccount_summary">Piped hisobingizni o‘chirish</string>
     <string name="restore">Tiklash</string>
     <string name="watch_history">Ko‘rishlar tarixi</string>
     <string name="watch_positions">Ko‘rish joyini eslab qolish</string>
     <string name="auth_instance">Autentifikatsiya instansiyasi</string>
-    <string name="auth_instance_summary">Autentifikatsiya talab qilinadigan chaqiruvlar uchun boshqa instansiyadan foydalanish</string>
     <string name="auth_instances">Autentifikatsiya instansiyasini tanlash</string>
     <string name="github">GitHub</string>
     <string name="audio_video">Audio va video</string>
@@ -247,9 +241,7 @@
     <string name="data_saver_mode_summary">Muqovalar va boshqa rasmlarni o‘tkazib yuborish</string>
     <string name="search_history_summary">Qidiruvlarni eslab qolish</string>
     <string name="watch_history_summary">Tomosha qilingan videolarni qurilmada saqlab borish</string>
-    <string name="history_summary">Tomosha va qidiruv tarixi</string>
     <string name="watch_positions_title">Eslab qolingan ijro joylari</string>
-    <string name="reset_watch_positions">Tiklash</string>
     <string name="system_caption_style">Tizim subtitr uslubi</string>
     <string name="background_mode">Fon rejimi</string>
     <string name="add_to_queue">Navbatga qo‘shish</string>
@@ -314,7 +306,6 @@
     <string name="trending">Hozir nima trendda</string>
     <string name="bookmarks">Belgilanganlar</string>
     <string name="bookmark">Belgilash</string>
-    <string name="clear_bookmarks">Belgilanganlarni o\'chirish</string>
     <string name="local_playlists">Local pleylistlar</string>
     <string name="brightness">Yorqinlik</string>
     <string name="volume">Ovoz balandligi</string>
@@ -381,7 +372,6 @@
     <string name="duration_reversed">Davomiylik (teskari)</string>
     <string name="shorts_notifications">Shorts uchun bildirishnomalar</string>
     <string name="creation_date">Yaratilgan sana</string>
-    <string name="creation_date_reversed">Yaratilgan sana (teskari)</string>
     <string name="alphabetic">Alfavit tartibida</string>
     <string name="alphabetic_reversed">Alfavit tartibida (teskari)</string>
     <string name="mark_as_unwatched">Ko‘rilmagan deb belgilash</string>
@@ -427,7 +417,6 @@
     <string name="backup_creation_failed">Zaxira nusxasini yaratib bo‘lmadi</string>
     <string name="unsubscribe_snackbar_message">%1$s obunasidan muvaffaqiyatli chiqildi</string>
     <string name="screenshot_saved">Ekran nusxasi saqlandi</string>
-    <string name="mode_of_operation">Ishlash usuli</string>
     <string name="delete_playlist_include_vidoes">Pleylistdagi barcha videolarni ham o‘chirishni xohlaysizmi?</string>
     <string name="import_subscriptions_from">Obunalarni import qilish manbai</string>
     <string name="export_subscriptions_to">Obunalarni eksport qilish manzili</string>
@@ -470,21 +459,14 @@
     <string name="gestures">Imo-ishoralar</string>
     <string name="external_download_provider">Tashqi yuklab olish provayderi</string>
     <string name="external_download_provider_summary">Video yuklab olish uchun foydalanmoqchi bo‘lgan ilovaning paket nomini kiriting. LibreTube’ning ichki yuklab oluvchisidan foydalanish uchun bo‘sh qoldiring.</string>
-    <string name="local_stream_extraction">Mahalliy strimni ajratib olish</string>
-    <string name="local_stream_extraction_summary">Piped’dan foydalanmasdan, video ijrosi haqidagi ma’lumotlarni to‘g‘ridan-to‘g‘ri YouTube’dan olish.</string>
     <string name="local_ryd">Mahalliy Return YouTube Dislike ajratib oluvchisi</string>
     <string name="local_ryd_summary">Dislayk ma’lumotlarini to‘g‘ridan-to‘g‘ri https://returnyoutubedislikeapi.com saytidan olish</string>
     <string name="dialog_play_offline_title">Ushbu videoning mahalliy versiyasi mavjud.</string>
     <string name="dialog_play_offline_body">Videoni yuklab olingan papkadan ijro etishni xohlaysizmi?</string>
     <string name="view_count">%1$s marta ko‘rilgan</string>
     <string name="delete_only_watched_videos">Faqat allaqachon ko‘rilgan videolarni o‘chirish</string>
-    <string name="local_feed_extraction">Mahalliy lentani ajratib olish</string>
-    <string name="local_feed_extraction_summary">Lentani to‘g‘ridan-to‘g‘ri YouTube’dan olish. Bu sezilarli darajada sekinroq bo‘lishi mumkin.</string>
     <string name="show_upcoming_videos">Kutilayotgan videolarni ko‘rsatish</string>
     <string name="updating_feed">Lenta yangilanmoqda …</string>
-    <string name="full_local_mode">To‘liq mahalliy rejim</string>
-    <string name="full_local_mode_desc">Piped’dan foydalanmasdan, hamma narsani to‘g‘ridan-to‘g‘ri YouTube’dan olish.</string>
-    <string name="authentication">Autentifikatsiya</string>
     <string name="gaming">O‘yinlar</string>
     <string name="podcasts">Podkastlar</string>
     <string name="trailers">Treylerlar</string>
@@ -496,7 +478,6 @@
     <string name="download_channel_description">Media yuklab olinayotganda bildirishnoma ko‘rsatadi.</string>
     <string name="push_channel_name">Bildirishnoma xizmati</string>
     <string name="push_channel_description">Yangi jonli efirlar mavjud bo‘lganda bildirishnoma ko‘rsatadi.</string>
-    <string name="unlimited_search_history">Cheksiz qidiruv tarixi</string>
     <string name="chapters_videoHighlight">Videoni ajratib ko‘rsatish</string>
     <string name="player_channel_name">Pleyer Xizmati</string>
     <string name="player_channel_description">Ijro vaqtida bildirishnoma ko‘rsatadi</string>

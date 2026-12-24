@@ -15,7 +15,6 @@
     <string name="loggedout">Deconectat.</string>
     <string name="registered">Înregistrat. Acum te poți abona la canale.</string>
     <string name="already_logged_in">Ești deja conectat. Te poți deconecta de la contul tău.</string>
-    <string name="instances">Alege…</string>
     <string name="customInstance">Personalizat</string>
     <string name="region">Regiune</string>
     <string name="login_register">Autentificare/înregistrare</string>
@@ -27,7 +26,6 @@
     <string name="unknown_error">Eroare de rețea.</string>
     <string name="error">Ceva nu a mers bine.</string>
     <string name="empty">Trebuie să introduci un nume de utilizator și o parolă.</string>
-    <string name="notgmail">Acesta este pentru un cont Piped</string>
     <string name="defres">Rezoluție video</string>
     <string name="grid">Coloane grilă (portret)</string>
     <string name="deletePlaylist">Șterge lista de redare</string>
@@ -43,7 +41,6 @@
     <string name="subscribers">%1$s abonați</string>
     <string name="settings">Setări</string>
     <string name="location">Locație</string>
-    <string name="instance">Instanță</string>
     <string name="customization">Ajustări</string>
     <string name="website">Pagină web</string>
     <string name="videoCount">%1$d videoclipuri</string>
@@ -113,7 +110,6 @@
     <string name="fireIcon">Foc la modă</string>
     <string name="torchIcon">Torță la modă</string>
     <string name="birdIcon">Pasăre stimulată</string>
-    <string name="customInstance_summary">Adaugă…</string>
     <string name="instance_name">Numele instanței</string>
     <string name="instance_api_url">URL către instanța API</string>
     <string name="addInstance">Adăugare instanță</string>
@@ -134,7 +130,6 @@
     <string name="system_caption_style">Stilul subtitrării sistemului</string>
     <string name="search_history_summary">Reține căutările</string>
     <string name="watch_history_summary">Ține evidența videoclipurilor vizionate</string>
-    <string name="history_summary">Istoricul vizionărilor și căutărilor</string>
     <string name="watch_positions_title">Pozițiile de redare memorate</string>
     <string name="captions">Subtitrări</string>
     <string name="none">Niciuna</string>
@@ -190,7 +185,6 @@
     <string name="reset">Restaurare valori implicite</string>
     <string name="reset_message">Resetezi toate setările și te deconectezi?</string>
     <string name="deleteAccount">Șterge contul</string>
-    <string name="deleteAccount_summary">Șterge-ți contul Piped</string>
     <string name="restore">Restaurare</string>
     <string name="watch_positions">Reține poziția</string>
     <string name="auth_instance">Instanță de autentificare</string>
@@ -203,7 +197,6 @@
     <string name="turnInternetOn">Te rog să activezi Wi-Fi-ul sau datele mobile pentru a te conecta la internet.</string>
     <string name="pure_theme">Tema pură</string>
     <string name="pure_theme_summary">Temă albă/neagră pură</string>
-    <string name="reset_watch_positions">Resetare</string>
     <string name="preferences">Preferințe</string>
     <string name="worst_quality">Cea mai slabă</string>
     <string name="default_subtitle_language">Limba subtitrărilor</string>
@@ -235,7 +228,6 @@
     <string name="video">Video</string>
     <string name="unknown">Necunoscut</string>
     <string name="autoRotatePlayer_summary">Redare pe ecran complet atunci când dispozitivul este rotit</string>
-    <string name="auth_instance_summary">Utilizează o instanță diferită pentru apelurile autentificate</string>
     <string name="autoRotatePlayer">Ecran complet automat</string>
     <string name="aspect_ratio">Raportul de aspect video</string>
     <string name="open">Deschide…</string>
@@ -266,7 +258,6 @@
     <string name="swipe_controls">Comenzi prin glisare</string>
     <string name="queue">Coadă</string>
     <string name="trending">În tendințe acum</string>
-    <string name="clear_bookmarks">Șterge marcajele</string>
     <string name="volume">Volum</string>
     <string name="swipe_controls_summary">Glisează pentru a regla luminozitatea și volumul în modul ecran complet</string>
     <string name="rewind">Înapoi</string>
@@ -346,13 +337,11 @@
         <item quantity="few">%d videoclipuri noi</item>
         <item quantity="other">%d de videoclipuri noi</item>
     </plurals>
-    <string name="unlimited_search_history">Istoric de căutare nelimitat</string>
     <string name="duration">Durată</string>
     <string name="duration_reversed">Durată (inversată)</string>
     <string name="shorts_notifications">Notificări pentru videoclipuri scurte</string>
     <string name="creation_date">Data creării</string>
     <string name="alphabetic">Alfabetic</string>
-    <string name="creation_date_reversed">Data creării (inversată)</string>
     <string name="alphabetic_reversed">Alfabetic (inversat)</string>
     <string name="import_subscriptions_from">Importă abonamente din</string>
     <string name="export_subscriptions_to">Exportă abonamente în</string>
@@ -493,7 +482,6 @@
     <string name="screenshot_saved">Captură de ecran salvată</string>
     <string name="crashlog">Jurnal de erori</string>
     <string name="never_show_again">Nu mai afișa din nou</string>
-    <string name="mode_of_operation">Mod de operare</string>
     <string name="delete_playlist_include_vidoes">Ștergi, de asemenea, toate videoclipurile din lista de redare?</string>
     <string name="import_format_list_of_urls">Listă de URL-uri sau ID-uri pentru videoclipuri</string>
     <plurals name="minutes_left">
@@ -502,8 +490,6 @@
         <item quantity="other">%d de minute rămase</item>
     </plurals>
     <string name="external_download_provider">Furnizor de descărcare extern</string>
-    <string name="local_stream_extraction">Extragerea locală a videoclipului</string>
-    <string name="local_stream_extraction_summary">Preia direct informații pentru redarea videoclipurilor de pe YouTube fără a folosi Piped.</string>
     <string name="local_ryd">Extractor local pentru Return YouTube Dislike</string>
     <string name="category_hook">Captivare/Salutări</string>
     <string name="category_hook_summary">Pentru elemente narative care captează atenția spectatorului (adesea în prima scenă) prin dezvăluirea unor indicii sau descrierea unor evenimente care vor avea loc mai târziu în același videoclip sau în episoadele viitoare ale unei serii</string>
@@ -513,13 +499,8 @@
     <string name="dialog_play_offline_body">Ai vrea să redai videoclipul din folderul de descărcări?</string>
     <string name="view_count">%1$s vizualizări</string>
     <string name="delete_only_watched_videos">Șterge doar videoclipurile deja vizionate</string>
-    <string name="local_feed_extraction">Extracția locală a fluxului</string>
-    <string name="local_feed_extraction_summary">Preia direct fluxul de pe YouTube. Acest proces poate fi mult mai lent.</string>
     <string name="show_upcoming_videos">Afișează videoclipurile viitoare</string>
     <string name="updating_feed">Se actualizează fluxul…</string>
-    <string name="full_local_mode">Mod local complet</string>
-    <string name="full_local_mode_desc">Preia totul direct de pe YouTube, fără a folosi Piped.</string>
-    <string name="authentication">Autentificare</string>
     <string name="gaming">Jocuri</string>
     <string name="podcasts">Podcasturi</string>
     <string name="trailers">Trailere</string>
@@ -544,11 +525,6 @@
     <string name="comment_verified">Verificat</string>
     <string name="comment_pinned">Fixat</string>
     <string name="welcome">Bine ai venit pe LibreTube! Pentru a începe, te rog să selectezi unul dintre modurile de sincronizare de mai jos, pentru a decide dacă dorești să sincronizezi datele tale de utilizator pe mai multe dispozitive.</string>
-    <string name="choose_instance">Te rog să alegi mai întâi o instanță!</string>
-    <string name="choose_instance_long">Te rog să alegi de mai jos o instanță Piped pe care dorești să o utilizezi. Instanța Piped va acționa ca intermediar între tine și YouTube. Aceste instanțe se află în diverse locații fizice – indicate prin steagul (steagurile) țării respective. Instanțele situate fizic mai aproape de tine sunt, probabil, mai rapide decât cele care se află la o distanță mai mare. Poți schimba oricând instanța pe care o utilizezi din setări.</string>
-    <string name="load_data_from">Încarcă datele de pe YouTube</string>
-    <string name="load_data_from_local">Direct de pe YouTube</string>
-    <string name="load_data_from_piped">prin Piped (învechit)</string>
     <string name="libretube_sync_server">Server de sincronizare LibreTube</string>
     <string name="data_synchronization">Sincronizarea datelor</string>
     <string name="sync_server_type">Sincronizează datele de utilizator (abonamente, liste de redare) prin</string>

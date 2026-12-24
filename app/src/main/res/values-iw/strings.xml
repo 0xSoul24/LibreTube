@@ -10,7 +10,6 @@
     <string name="cancel">ביטול</string>
     <string name="loggedIn">נכנסת.</string>
     <string name="loggedout">יצאת.</string>
-    <string name="instances">בחירה…</string>
     <string name="customInstance">אחר</string>
     <string name="login_register">כניסה/הרשמה</string>
     <string name="import_from_yt_summary">מ־YouTube או NewPipe</string>
@@ -18,7 +17,6 @@
     <string name="server_error">נראה שיש תקלה עם השרת הנבחר. נא לנסות אחד אחר.</string>
     <string name="error">משהו השתבש.</string>
     <string name="empty">עליך למלא שם משתמש וסיסמה.</string>
-    <string name="notgmail">זה לחשבון Piped</string>
     <string name="grid">עמודות רשת (לאורך)</string>
     <string name="createPlaylist">יצירת רשימת נגינה</string>
     <string name="playlistName">שם הפלייליסט</string>
@@ -88,7 +86,6 @@
     <string name="playlistCreated">נוצר פלייליסט.</string>
     <string name="changeLanguage">שפה</string>
     <string name="darkTheme">כהה</string>
-    <string name="instance">עותק</string>
     <string name="videoCount">%1$d סרטונים</string>
     <string name="category_interaction_summary">כשיש תזכורת קצרה לעשות לייק, להירשם למינוי או לעקוב באמצע התוכן. אם זה ארוך או על משהו מסוים, זה אמור להיות קידום עצמי במקום</string>
     <string name="website">אתר</string>
@@ -119,7 +116,6 @@
     <string name="birdIcon">ציפור מוגברת</string>
     <string name="torchIcon">לפיד בוער</string>
     <string name="instance_summary">סנכרון נתונים, חשבון והיסטוריה</string>
-    <string name="customInstance_summary">הוספה…</string>
     <string name="instance_name">שם העותק</string>
     <string name="empty_instance">יש למלא את השם ואת כתובת ה־API.</string>
     <string name="invalid_url">נא למלא כתובת שעובדת</string>
@@ -155,11 +151,9 @@
     <string name="reset_message">לאפס את כל ההגדרות ולצאת\?</string>
     <string name="restore">שחזור</string>
     <string name="deleteAccount">מחיקת חשבון</string>
-    <string name="deleteAccount_summary">מחיקת חשבון ה־Piped</string>
     <string name="watch_history">היסטוריית צפייה</string>
     <string name="watch_positions">שמירת המיקום</string>
     <string name="auth_instance">עותק אימות</string>
-    <string name="auth_instance_summary">להשתמש בעותק אחר לשיחות מאומתות</string>
     <string name="auth_instances">בחירת עותק אימות</string>
     <string name="github">GitHub</string>
     <string name="audio_video">שמע ווידאו</string>
@@ -182,9 +176,7 @@
     <string name="data_saver_mode">מצב חיסכון בתעבורה</string>
     <string name="search_history_summary">שמירת החיפושים</string>
     <string name="watch_history_summary">לעקוב אחר סרטונים בהם צפית</string>
-    <string name="history_summary">לעקוב ולחפש בהיסטוריה</string>
     <string name="watch_positions_title">מיקומי נגינה שנשמרו</string>
-    <string name="reset_watch_positions">איפוס</string>
     <string name="system_caption_style">סגנון כתוביות מערכת</string>
     <string name="captions">כתוביות</string>
     <string name="none">ללא</string>
@@ -271,7 +263,6 @@
     <string name="trending">מה מוביל כרגע</string>
     <string name="bookmarks">סימניות</string>
     <string name="bookmark">סימנייה</string>
-    <string name="clear_bookmarks">פינוי סימניות</string>
     <string name="local_playlists">רשימות נגינה מקומיות</string>
     <string name="brightness">בהירות</string>
     <string name="volume">עצמת שמע</string>
@@ -346,12 +337,10 @@
         <item quantity="two">%d שידורים חדשים</item>
         <item quantity="other">%d שידורים חדשים</item>
     </plurals>
-    <string name="unlimited_search_history">היסטוריית חיפושים בלתי מוגבלת</string>
     <string name="duration">משך</string>
     <string name="duration_reversed">משך (הפוך)</string>
     <string name="shorts_notifications">התראות על קצרצרים</string>
     <string name="creation_date">מועד יצירה</string>
-    <string name="creation_date_reversed">מועד יצירה (הפוך)</string>
     <string name="alphabetic">אלפביתי</string>
     <string name="alphabetic_reversed">אלפביתי (הפוך)</string>
     <string name="import_subscriptions_from">ייבוא מינויים מתוך</string>
@@ -466,7 +455,6 @@
     <string name="best_quality">הטובה ביותר</string>
     <string name="pip">PiP</string>
     <string name="external_download_provider">ספק הורדות חיצוני</string>
-    <string name="local_stream_extraction_summary">למשוך פרטי נגינת סרטון אוטומטית מ־YouTube מבלי להשתמש ב־Piped.</string>
     <string name="rich_caption_rendering_summary">לעבד כתוביות אינטרנטיות לחוויה עשירה ואישית יותר</string>
     <string name="albums">אלבומים</string>
     <string name="contribute_to_dearrow">תרומה ל־DeArrow</string>
@@ -476,11 +464,8 @@
     <string name="import_temp_playlist_summary">ליצור רשימת נגינה חדשה בשם ‚%1$s’? רשימת הנגינה תכיל %2$d סרטונים.</string>
     <string name="screenshot">צילום מסך</string>
     <string name="external_download_provider_summary">נא למלא את שם חבילת היישום לשימוש להורדת סרטונים. יש להשאיר ריק כדי להשתמש במוריד המובנה של LibreTube.</string>
-    <string name="local_stream_extraction">חילוץ תזרים מקומי</string>
     <string name="import_watch_history">ייבוא היסטוריית צפייה</string>
     <string name="dialog_play_offline_body">לנגן את הסרטון מתיקיית ההורדה?</string>
-    <string name="local_feed_extraction">חילוץ ערוץ מקומי</string>
-    <string name="local_feed_extraction_summary">משיכת הערוץ ישירות מ־YouTube. זה עלול להיות משמעותית איטי יותר.</string>
     <string name="dialog_play_offline_title">יש גרסה מקומית של הסרטון הזה.</string>
     <string name="view_count">%1$s צפיות</string>
     <string name="import_format_list_of_urls">רשימת כתובות או מזהי סרטונים</string>
@@ -495,10 +480,6 @@
     <string name="local_ryd_summary">למשוך פרטי אכזבות ישירות מתוך https://returnyoutubedislikeapi.com</string>
     <string name="show_upcoming_videos">הצגת סרטונים קרובים</string>
     <string name="updating_feed">הערוץ מתעדכן…</string>
-    <string name="full_local_mode_desc">למשוך הכול ישירות מ־YouTube, בלי להשתמש ב־Piped.</string>
-    <string name="authentication">אימות</string>
-    <string name="full_local_mode">מצב מקומי מלא</string>
-    <string name="mode_of_operation">מצב פעולה</string>
     <string name="createNewPlaylist">יצירת פלייליסט חדש</string>
     <string name="playback_pitch_semitone_error_input">הערך חייב להיות בין ‎-%1$.1f (לכל הפחות) לבין %1$.1f (לכל היותר)</string>
     <string name="gaming">משחקים</string>
@@ -538,10 +519,6 @@
     <string name="courses">קורסים</string>
     <string name="ungrouped_channels">לא מקובצים</string>
     <string name="ungrouped_channels_with_count">לא מקובצים (%1$d)</string>
-    <string name="choose_instance">נא לבחור עותק קודם!</string>
-    <string name="load_data_from">טעינת נתוני YouTube מתוך</string>
-    <string name="load_data_from_local">ישירות מ־YouTube</string>
-    <string name="load_data_from_piped">דרך Piped (נזנח)</string>
     <string name="libretube_sync_server">שרת סנכרון LibreTube</string>
     <string name="data_synchronization">סנכרון נתונים</string>
     <string name="sync_server_type">סנכרון נתוני משתמש (מינויים, רשימות נגינה) דרך</string>

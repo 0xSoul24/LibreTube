@@ -5,7 +5,6 @@
     <string name="password">Κωδικός πρόσβασης</string>
     <string name="login">Είσοδος</string>
     <string name="already_logged_in">Έχετε ήδη συνδεθεί. Μπορείτε να αποσυνδεθείτε από το λογαριασμό σας.</string>
-    <string name="instances">Επιλογή…</string>
     <string name="customInstance">Προσαρμομένος</string>
     <string name="region">Περιοχή</string>
     <string name="login_register">Είσοδος/εγγραφή</string>
@@ -40,7 +39,6 @@
     <string name="loggedIn">Συνδεθήκατε.</string>
     <string name="importsuccess">Εγγεγραμμένος</string>
     <string name="grid">Στήλες πλέγματος</string>
-    <string name="notgmail">Αυτό είναι για λογαριασμό Piped</string>
     <string name="defres">Aνάλυση βίντεο</string>
     <string name="emptyList">Τίποτα εδώ.</string>
     <string name="startpage">Αρχική σελίδα</string>
@@ -60,7 +58,6 @@
     <string name="location">Τοποθεσία</string>
     <string name="noInternet">Συνδεθείτε πρώτα στο Διαδίκτυο.</string>
     <string name="retry">Προσπαθήστε ξανά</string>
-    <string name="instance">Διακομιστής</string>
     <string name="videoCount">%1$d βίντεο</string>
     <string name="channels">Κανάλια</string>
     <string name="all">Όλα</string>
@@ -119,7 +116,6 @@
     <string name="defaultIcon">Προεπιλεγμένο</string>
     <string name="flameIcon">Ιπτάμενη φλόγα</string>
     <string name="birdIcon">Ενισχυμένο πουλί</string>
-    <string name="customInstance_summary">Πρόσθεση…</string>
     <string name="instance_name">Όνομα διακομιστή</string>
     <string name="instance_summary">Piped, σύνδεση και λογαριασμός</string>
     <string name="invalid_url">Παρακαλούμε εισάγετε μια διεύθυνση URL που λειτουργεί</string>
@@ -154,12 +150,10 @@
     <string name="pauseOnScreenOff_summary">Παύση της αναπαραγωγής όταν η οθόνη είναι απενεργοποιημένη</string>
     <string name="clonePlaylist">Κλωνοποίηση λίστας αναπαραγωγής</string>
     <string name="deleteAccount">Διαγραφή λογαριασμού</string>
-    <string name="deleteAccount_summary">Διαγράψτε τον Piped λογαριασμό σας</string>
     <string name="restore">Επαναφορά</string>
     <string name="watch_history">Ιστορικό παρακολούθησης</string>
     <string name="watch_positions">Αποθήκευση θέσης</string>
     <string name="auth_instance">Διακομιστής αυθεντικοποίησης</string>
-    <string name="auth_instance_summary">Χρησιμοποιήστε ένα διαφορετικό διακομιστή για αυθεντικοποιημένες κλήσεις</string>
     <string name="auth_instances">Επιλέξτε ενα διακομιστή αυθεντικοποίησης</string>
     <string name="github">GitHub</string>
     <string name="audio_video">Ήχος και βίντεο</string>
@@ -176,7 +170,6 @@
     <string name="repeat_mode_current">Τρέχον</string>
     <string name="pure_theme_summary">Καθαρό λευκό/μαύρο θέμα</string>
     <string name="data_saver_mode_summary">Παράλειψη μικρογραφιών και άλλων εικόνων</string>
-    <string name="reset_watch_positions">Επαναφορά</string>
     <string name="captions">Λεζάντες</string>
     <string name="none">Κανένα</string>
     <string name="watch_positions_title">Αποθηκευμένες θέσεις παρακολούθησης</string>
@@ -227,7 +220,6 @@
     <string name="autoRotatePlayer_summary">Αναπαραγωγή πλήρους οθόνης όταν η συσκευή γυρίζει</string>
     <string name="search_history_summary">Αποθήκευση αναζητήσεων</string>
     <string name="watch_history_summary">Αποθήκευση των βίντεο που παρακολουθήσατε τοπικά</string>
-    <string name="history_summary">Ιστορικό παρακολούθησης και αναζήτησης</string>
     <string name="pure_theme">Καθαρό θέμα</string>
     <string name="general">Γενικά</string>
     <string name="playerAudioQuality">Ποιότητα ήχου</string>
@@ -317,7 +309,6 @@
     <string name="renamePlaylist">Μετονομασία λίστας αναπαραγωγής</string>
     <string name="bookmarks">Σελιδοδείκτες</string>
     <string name="bookmark">Σελιδοδείκτης</string>
-    <string name="clear_bookmarks">Εκκαθάριση σελιδοδεικτών</string>
     <string name="download_completed">Το κατέβασμα ολοκληρώθηκε</string>
     <string name="pinch_control">Έλεγχος τσιμπήματος αφής</string>
     <string name="play_automatically_summary">Ξεκινήστε την αναπαραγωγή βίντεο αυτόματα όταν επιλέγετε</string>
@@ -327,7 +318,6 @@
     <string name="uploaderAndVideoCount">%1$s• %2$d βίντεο</string>
     <string name="mark_as_unwatched">Σημειώστε ως μη παρακολουθούμενη</string>
     <string name="home_tab_content">Περιεχόμενο καρτέλας Home</string>
-    <string name="unlimited_search_history">Απεριόριστο ιστορικό αναζήτησης</string>
     <string name="channel_groups">Ομάδες καναλιών</string>
     <string name="fullscreen_gestures">Χειρονομίες εισόδου/εξόδου πλήρους οθόνη</string>
     <string name="group_name">Όνομα ομάδας</string>
@@ -354,7 +344,6 @@
     <string name="duration_reversed">Διάρκεια (αντίστροφη)</string>
     <string name="shorts_notifications">Ειδοποιήσεις για shorts</string>
     <string name="creation_date">Ημερομηνία δημιουργίας</string>
-    <string name="creation_date_reversed">Ημερομηνία δημιουργίας (αντίστροφα)</string>
     <string name="alphabetic">Αλφαβητικό</string>
     <string name="alphabetic_reversed">Αλφαβητικά (αντίστροφα)</string>
     <string name="export_subscriptions_to">Εξαγωγή subscriptions σε</string>

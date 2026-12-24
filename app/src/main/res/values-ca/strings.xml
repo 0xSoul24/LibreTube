@@ -15,7 +15,6 @@
     <string name="download">Descarrega</string>
     <string name="fail">Ha fallat :(</string>
     <string name="systemDefault">Sistema</string>
-    <string name="instance">Instància</string>
     <string name="lightTheme">Clar</string>
     <string name="location">Localització</string>
     <string name="website">Lloc web</string>
@@ -46,14 +45,12 @@
     <string name="no_video">Cap vídeo</string>
     <string name="instance_frontend_url">URL a la interfície de la instància (opcional)</string>
     <string name="audio">Àudio</string>
-    <string name="customInstance_summary">Afegeix…</string>
     <string name="related_streams_summary">Mostra reproduccions similars al costat del que mires</string>
     <string name="downloading">S\'està baixant…</string>
     <string name="cancel">Cancel·la</string>
     <string name="loggedIn">Connectat.</string>
     <string name="loggedout">Sessió tancada.</string>
     <string name="registered">Us heu registrat. Ara us podeu subscriure a canals.</string>
-    <string name="instances">Elegeix…</string>
     <string name="customInstance">Personalitzat</string>
     <string name="region">Regió</string>
     <string name="login_register">Entra/registra\'t</string>
@@ -64,7 +61,6 @@
     <string name="unknown_error">Error de la xarxa.</string>
     <string name="error">Alguna cosa ha anat malament.</string>
     <string name="empty">Heu d\'introduir un nom d\'usuari i una contrasenya.</string>
-    <string name="notgmail">Això és per a un compte Piped</string>
     <string name="defres">Resolució del vídeo</string>
     <string name="grid">Columnes de la quadrícula (vertical)</string>
     <string name="emptyList">Res per aquí.</string>
@@ -160,11 +156,9 @@
     <string name="network_metered">Mesurat</string>
     <string name="rich_caption_rendering">Renderitzat de subtítols enriquits</string>
     <string name="portrait">Vertical</string>
-    <string name="history_summary">Historial de cerques i visualitzacions</string>
     <string name="auto_rotation">Rotació automàtica</string>
     <string name="translate">Traducció</string>
     <string name="misc">Miscel·lània</string>
-    <string name="deleteAccount_summary">Suprimiu el compte de Piped</string>
     <string name="watch_history_summary">Feu un seguiment dels vídeos vists localment</string>
     <string name="unknown">Desconeguda</string>
     <string name="required_network">Connexió necessària</string>
@@ -199,7 +193,6 @@
     <string name="export_subscriptions">Exporta subscripcions</string>
     <string name="network_all">Totes</string>
     <string name="download_paused">Descàrrega en pausa</string>
-    <string name="reset_watch_positions">Restableix</string>
     <string name="add_to_queue">Afegir a la cua</string>
     <string name="captions">Subtítols</string>
     <string name="backup">Còpia de seguretat</string>
@@ -223,7 +216,6 @@
     <string name="general">General</string>
     <string name="repeat_mode_none">Cap</string>
     <string name="player_summary">Valors predeterminats i comportament</string>
-    <string name="auth_instance_summary">Utilitzeu una instància diferent per a les sol·licituds autenticades</string>
     <string name="require_restart">Cal reiniciar l\'aplicació</string>
     <string name="resize_mode_fill">Omplir</string>
     <string name="finished">Acabat</string>
@@ -281,10 +273,8 @@
     <string name="trending">El que és tendència ara</string>
     <string name="bookmarks">Marcadors</string>
     <string name="bookmark">Marcador</string>
-    <string name="clear_bookmarks">Neteja els marcadors</string>
     <string name="added_to_playlist">Afegit a la llista de reproducció %1$s</string>
     <string name="download_channel_description">Mostra una notificació quan es baixi fitxers multimèdia.</string>
-    <string name="unlimited_search_history">Historial de cerca il·limitat</string>
     <string name="tooltip_sort">Ordena</string>
     <string name="tooltip_watch_position">Posició de visualització</string>
     <string name="tooltip_fullscreen">Pantalla completa</string>
@@ -395,7 +385,6 @@
     <string name="fullscreen_gestures">Gests d\'entrar/sortir de pantalla completa</string>
     <string name="go_to_video">Ves al vídeo</string>
     <string name="shorts_notifications">Notificacions pels curts</string>
-    <string name="creation_date_reversed">Data de creació (invers)</string>
     <string name="alphabetic">Alfabètic</string>
     <string name="alphabetic_reversed">Alfabètic (invers)</string>
     <string name="change_playlist_description">Canvia la descripció de la llista de reproducció</string>
@@ -481,22 +470,15 @@
     <string name="import_watch_history">Importa l\'historial de visualitzacions</string>
     <string name="never_show_again">No mostrar mai més això</string>
     <string name="update_information">Actualitza la informació</string>
-    <string name="mode_of_operation">Mode de funcionament</string>
     <string name="import_format_list_of_urls">Llista d\'URL o IDs de vídeo</string>
-    <string name="local_stream_extraction">Extracció de retransmissió en local</string>
-    <string name="local_stream_extraction_summary">Obté la informació de reproducció del vídeo directament de YouTube sense utilitzar Piped.</string>
     <string name="local_ryd">Extractor Return YouTube Dislike local</string>
     <string name="local_ryd_summary">Obtén directament informació sobre «no m\'agrada» de https://returnyoutubedislikeapi.com</string>
     <string name="dialog_play_offline_title">Hi ha disponible una versió local d\'aquest vídeo.</string>
     <string name="dialog_play_offline_body">Voleu reproduir el vídeo des de la carpeta de descàrregues?</string>
     <string name="view_count">%1$s visualitzacions</string>
     <string name="delete_only_watched_videos">Només borra els vídeos ja vistos</string>
-    <string name="local_feed_extraction_summary">Obté el canal directament de YouTube. Això pot ser prou més lent.</string>
     <string name="show_upcoming_videos">Mostra els pròxims vídeos</string>
     <string name="updating_feed">S\'està actualitzant el canal…</string>
-    <string name="full_local_mode">Mode local complet</string>
-    <string name="full_local_mode_desc">Obté-ho tot directament de YouTube, sense utilitzar Piped.</string>
-    <string name="authentication">Autenticació</string>
     <string name="gaming">Jocs</string>
     <string name="podcasts">Pòdcasts</string>
     <string name="trailers">Tràilers</string>
@@ -505,7 +487,6 @@
     <string name="import_temp_playlist">Importar la llista de reproducció temporal?</string>
     <string name="pip">PiP</string>
     <string name="crashlog">Registre d\'errors</string>
-    <string name="local_feed_extraction">Extracció local del canal</string>
     <string name="show_updates_summary">Comprova si hi ha actualitzacions automàticament cada vegada que s\'inicia l\'aplicació.</string>
     <string name="checking_frequency_15_minutes">15 minuts</string>
     <string name="checking_frequency_30_minutes">30 minuts</string>
@@ -544,9 +525,6 @@
     <string name="long_press_fast_forward">Avança ràpidament en prémer llarg</string>
     <string name="long_press_fast_forward_summary">Reprodueix vídeo a doble velocitat mentre toqueu i manteniu premuda la pantalla.</string>
     <string name="welcome">Benvingut al LibreTube! Per començar, seleccioneu un mode de sincronització a continuació per a decidir si sincronitzar les dades de l\'usuari entre dispositius.</string>
-    <string name="load_data_from">Carrega les dades de YouTube de</string>
-    <string name="load_data_from_local">Directament des de YouTube</string>
-    <string name="load_data_from_piped">via Piped (obsolet)</string>
     <string name="libretube_sync_server">Servidor de sincronització del LibreTube</string>
     <string name="data_synchronization">Sincronització de dades</string>
     <string name="sync_server_type">Sincronitza les dades d\'usuari (subscripcions, llistes de reproducció) via</string>
@@ -564,6 +542,4 @@
     <string name="channel_sort_popular">Popular</string>
     <string name="channel_sort_oldest">El més antic</string>
     <string name="channel_sort_latest">El més nou</string>
-    <string name="choose_instance">Trieu abans una instància.</string>
-    <string name="choose_instance_long">Trieu una instància del Piped per a utilitzar a sota. La instància del Piped actuarà com a intermediària entre vós i YouTube. Aquestes instàncies s\'ubiquen en diferents llocs físics, indicats per la bandera del seu país. Les instàncies físicament properes a vós solen ser més ràpides que les instàncies que no ho són. Podeu canviar la instància que feu servir en qualsevol moment en la configuració.</string>
 </resources>

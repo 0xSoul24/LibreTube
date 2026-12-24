@@ -16,7 +16,6 @@
     <string name="import_from_yt">YouTube वरून सदस्यता आयात करा</string>
     <string name="app_theme">अ‍ॅप थीम</string>
     <string name="error">काहीतरी चूक झाली.</string>
-    <string name="notgmail">हे Piped खात्यासाठी आहे</string>
     <string name="defres">व्हिडिओ रेसोल्युशन</string>
     <string name="emptyList">येथे काहीही नाही.</string>
     <string name="deletePlaylist">प्लेलिस्ट हटवा</string>
@@ -31,7 +30,6 @@
     <string name="login">लॉगिन करा</string>
     <string name="loggedIn">यशस्वीरित्या लॉग इन केले.</string>
     <string name="registered">यशस्वीरित्या नोंदणी केली! तुम्ही आता तुम्हाला हव्या असलेल्या चॅनेलची सदस्यता घेऊ शकता.</string>
-    <string name="instances">निवड करा…</string>
     <string name="login_register">लॉगिन/नोंदणी करा</string>
     <string name="server_error">निवडलेल्या सर्व्हरमध्ये समस्या असल्याचे दिसते. दुसरा instance वापरून पहा.</string>
     <string name="unknown_error">नेटवर्क त्रुटी.</string>
@@ -81,7 +79,6 @@
     <string name="subscribers">%1$sसदस्य</string>
     <string name="settings">सेटिंग्ज</string>
     <string name="location">स्थान</string>
-    <string name="instance">उदाहरण</string>
     <string name="customization">समायोजन</string>
     <string name="website">संकेतस्थळ</string>
     <string name="videoCount">%1$d व्हिडिओस</string>
@@ -123,7 +120,6 @@
     <string name="player">प्लेअर</string>
     <string name="appearance_summary">आपल्या आवडीनुसार ॲप ॲडजेस्ट करा</string>
     <string name="instance_summary">Piped, लॉगिन, व अकाउंट</string>
-    <string name="customInstance_summary">ॲड…</string>
     <string name="instance_name">Instance चे नाव</string>
     <string name="torchIcon">ट्रेंडी टॉर्च</string>
     <string name="version">व्हर्जन %1$s</string>
@@ -133,12 +129,10 @@
     <string name="watch_positions">प्लेबॅक स्थिती लक्षात ठेवा</string>
     <string name="reset_message">सर्व सेटिंग्ज रीसेट करून लॉग आउट करायचे\?</string>
     <string name="deleteAccount">खाते हटवा</string>
-    <string name="deleteAccount_summary">तुमचे Piped खाते हटवा</string>
     <string name="watch_history">वॉच इतिहास पहा</string>
     <string name="open">उघडा…</string>
     <string name="pure_theme">शुद्ध थीम</string>
     <string name="autoRotatePlayer_summary">डिव्हाइस फिरवल्यास पूर्णस्क्रीन प्लेबॅक</string>
-    <string name="history_summary">पाहिलेल्या आणि शोध घेतलेल्या व्हिडिओजचा इतिहास</string>
     <string name="watch_positions_title">लक्षात ठेवलेल्या प्लेबॅक पोझिशन्स</string>
     <string name="defaultIcon">डीफॉल्ट</string>
     <string name="uploaderAndVideoCount">%1$s • %2$d व्हिडिओस</string>
@@ -192,11 +186,9 @@
     <string name="download_paused">डाउनलोड थांबवले</string>
     <string name="concurrent_downloads_limit_reached">कमाल समवर्ती डाउनलोड मर्यादा गाठली</string>
     <string name="pauseOnScreenOff_summary">स्क्रीन बंद केल्यावर प्लेबॅकला थांबवा.</string>
-    <string name="auth_instance_summary">प्रमाणीकृत कॉलसाठी भिन्न instance वापरा</string>
     <string name="flameIcon">उडणारी ज्योत</string>
     <string name="require_restart_message">नवीन बदल वापरण्यासाठी ॲप रीस्टार्ट करा.</string>
     <string name="watch_history_summary">स्थानिक पातळीवर पाहिलेल्या व्हिडिओंचा मागोवा ठेवा</string>
-    <string name="reset_watch_positions">रीसेट करा</string>
     <string name="notify_new_streams_summary">तुम्ही फॉलो करत असलेल्या निर्मात्यांकडून ताज्या कंटेंटबद्दल सूचना</string>
     <string name="no_subtitle">उपशीर्षक नाही</string>
     <string name="audio">ऑडिओ</string>
@@ -329,7 +321,6 @@
     <string name="category">प्रवर्ग</string>
     <string name="bookmarks">बुकमार्क</string>
     <string name="bookmark">बुकमार्क</string>
-    <string name="clear_bookmarks">बुकमार्क साफ करा</string>
     <string name="sleep_timer">स्लीप टाइमर</string>
     <string name="help">मदत</string>
     <string name="faq">वारंवार विचारले जाणारे प्रश्न</string>

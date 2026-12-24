@@ -21,7 +21,6 @@
     <string name="register">दर्ता गर्नुहोस्</string>
     <string name="registered">दर्ता। अब तपाईं च्यानल सदस्यता लिन सक्नुहुन्छ।</string>
     <string name="loggedIn">लग इन।</string>
-    <string name="instances">छान्नुहोस्…</string>
     <string name="customInstance">अनुकूलन</string>
     <string name="region">क्षेत्र</string>
     <string name="login_register">लग इन / दर्ता गर्नुहोस्</string>
@@ -31,7 +30,6 @@
     <string name="app_theme">विषयवस्तु</string>
     <string name="unknown_error">...नेटवर्क त्रुटि...</string>
     <string name="error">....केहि गलत भयो....</string>
-    <string name="notgmail">यो पाइप गरिएको खाताको लागि हो</string>
     <string name="defres">भिडियो संकल्प</string>
     <string name="grid">ग्रिड स्तम्भहरू</string>
     <string name="addToPlaylist">प्लेलिस्टमा थप्नुहोस्</string>
@@ -39,7 +37,6 @@
     <string name="systemDefault">प्रणाली</string>
     <string name="darkTheme">अँध्यारो</string>
     <string name="location">स्थान</string>
-    <string name="instance">उदाहरण</string>
     <string name="videoCount">%1$d भिडियोहरू</string>
     <string name="retry">पुन: प्रयास गर्नुहोस्</string>
     <string name="comments">टिप्पणीहरू</string>

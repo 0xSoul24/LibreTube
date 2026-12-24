@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="instances">إختر…</string>
     <string name="customInstance">مخصص</string>
     <string name="registered">سجَّلت. تستطيع الآن الاشتراك بالقنوات.</string>
     <string name="search_hint">بحث</string>
@@ -25,7 +24,6 @@
     <string name="import_from_yt">استيراد الاشتراكات</string>
     <string name="app_theme">سمة التطبيق</string>
     <string name="empty">لا يمكن أن يكون اسم المستخدم وكلمة المرور فارغين.</string>
-    <string name="notgmail">هذا لحساب Piped</string>
     <string name="defres">دقة الفيديو</string>
     <string name="grid">أعمدة الشبكة (عمودي)</string>
     <string name="emptyList">لا شيء هنا.</string>
@@ -60,7 +58,6 @@
     <string name="location">الموقع</string>
     <string name="website">موقع الإنترنت</string>
     <string name="videoCount">%1$d فيديوهات</string>
-    <string name="instance">خادم Piped</string>
     <string name="customization">تخصيصات</string>
     <string name="history">السجل</string>
     <string name="channels">القنوات</string>
@@ -136,7 +133,6 @@
     <string name="player">المشغل</string>
     <string name="playback_speed">سرعة التشغيل</string>
     <string name="appearance_summary">اضبط التطبيق حسب رغبتك</string>
-    <string name="customInstance_summary">أضف…</string>
     <string name="shareTo">شارك الرابط إلى</string>
     <string name="no_audio">لا صوت</string>
     <string name="no_video">لا فيديو</string>
@@ -155,11 +151,9 @@
     <string name="clonePlaylist">استنسخ قائمة التشغيل</string>
     <string name="deleteAccount">احذف الحساب</string>
     <string name="restore">استعادة</string>
-    <string name="deleteAccount_summary">احذف حساب Piped الخاص بك</string>
     <string name="watch_history">سجل المشاهدة</string>
     <string name="watch_positions">تذكر مكان التوقف</string>
     <string name="auth_instance">استيثاق الخادم</string>
-    <string name="auth_instance_summary">استخدم خادم مختلفة للمكالمات المُستوثق عليها</string>
     <string name="auth_instances">اختر خادم الاستيثاق</string>
     <string name="github">جيت هب</string>
     <string name="audio_video">الصوت والفيديو</string>
@@ -183,12 +177,10 @@
     <string name="search_history_summary">تذكر عمليات البحث</string>
     <string name="watch_history_summary">تتبع مقاطع الفيديو التي شاهدتها</string>
     <string name="watch_positions_title">تذكر مواضع التشغيل</string>
-    <string name="reset_watch_positions">اعادة تعيين</string>
     <string name="system_caption_style">عرض التسميات التوضيحية</string>
     <string name="captions">التسميات التوضيحية</string>
     <string name="none">لاشيء</string>
     <string name="data_saver_mode_summary">تخطي الصور المصغرة والصور الأخرى</string>
-    <string name="history_summary">سجل المشاهدة والبحث</string>
     <string name="general">عام</string>
     <string name="general_summary">التنزيلات و إعدادات متقدمة</string>
     <string name="caption_settings">التسميات التوضيحية</string>
@@ -271,7 +263,6 @@
     <string name="trending">ما هو الشائع الآن</string>
     <string name="bookmarks">الإشارات المرجعية</string>
     <string name="bookmark">الإشارة المرجعية</string>
-    <string name="clear_bookmarks">امحُ الإشارات المرجعية</string>
     <string name="local_playlists">قوائم التشغيل المحلية</string>
     <string name="brightness">السطوع</string>
     <string name="volume">مستوى الصوت</string>
@@ -349,13 +340,11 @@
         <item quantity="many">%d تدفقات جديدة</item>
         <item quantity="other">%d تدفقات جديدة</item>
     </plurals>
-    <string name="unlimited_search_history">سجل بحث غير محدود</string>
     <string name="duration">المدة</string>
     <string name="duration_reversed">المدة (معكوسة)</string>
     <string name="shorts_notifications">تنبيهات للفيديوهات القصيرة</string>
     <string name="alphabetic">أبجدي</string>
     <string name="creation_date">تاريخ الإنشاء</string>
-    <string name="creation_date_reversed">تاريخ الإنشاء (معكوس)</string>
     <string name="alphabetic_reversed">أبجدي (معكوس)</string>
     <string name="export_subscriptions_to">تصدير الاشتراكات إلى</string>
     <string name="import_subscriptions_from">استيراد الاشتراكات من</string>
@@ -478,8 +467,6 @@
     <string name="external_download_provider_summary">أدخل اسم حزمة التطبيق الذي تريد استخدامه لتنزيل مقاطع الفيديو. اتركه فارغًا لاستخدام أداة التنزيل المدمجة في LibreTube.</string>
     <string name="screenshot">لقطة شاشة</string>
     <string name="pip">فيديو عائم</string>
-    <string name="local_stream_extraction_summary">جلب معلومات تشغيل الفيديو مباشرة من YouTube دون استخدام Piped.</string>
-    <string name="local_stream_extraction">استخراج البث المحلي</string>
     <string name="local_ryd">مستخرج بيانات عدم الإعجاب</string>
     <string name="local_ryd_summary">جلب معلومات عدم الإعجاب مباشرة من https://returnyoutubedislikeapi.com</string>
     <string name="import_watch_history">استيراد سجل المشاهدة</string>
@@ -492,15 +479,9 @@
     <string name="crashlog">سجل التحطم</string>
     <string name="export_playlist">صدّر قائمة التشغيل</string>
     <string name="import_format_list_of_urls">قائمة عناوين URL أو معرّفات الفيديو</string>
-    <string name="local_feed_extraction">استخراج موجز المحلية</string>
-    <string name="local_feed_extraction_summary">اجلب الخلاصة مباشرةً من YouTube قد يكون هذا أبطأ بشكل ملحوظ.</string>
     <string name="update_information">تحديث المعلومات</string>
     <string name="never_show_again">لا تعرض هذا مجدداً</string>
     <string name="show_upcoming_videos">أظهِر الفيديوهات القادمة</string>
-    <string name="full_local_mode">وضع الإتصال المحلي</string>
-    <string name="authentication">الاستيثاق</string>
-    <string name="mode_of_operation">طريقة التشغيل</string>
-    <string name="full_local_mode_desc">جلب كل شيء مباشرة من YouTube دون استخدام Piped.</string>
     <string name="updating_feed">تحديث التغذية …</string>
     <string name="playback_pitch_semitone_error_input">يجب أن تتراوح القيمة بين -%1$.1f (الحد الأدنى) و%1$.1f (الحد الأقصى)</string>
     <string name="gaming">ألعاب فيديو</string>
@@ -553,11 +534,6 @@
     <string name="comment_pinned">مثبَّت</string>
     <string name="courses">دورات</string>
     <string name="welcome">مرحبًا بك في LibreTube! للبدء، يُرجى اختيار وضع المزامنة أدناه لتحديد ما إذا كنت تريد مزامنة بياناتك عبر الأجهزة.</string>
-    <string name="choose_instance">يرجى اختيار خادم أولاً!</string>
-    <string name="choose_instance_long">يُرجى اختيار خادم Piped لاستخدامه من الأسفل. سيعمل خادم Piped كوسيط بينك وبين YouTube. توجد هذه الخوادم في مواقع جغرافية مختلفة — يُشار إليها بعلم/أعلام بلدها. من المرجح أن تكون الخوادم الأقرب إليك جغرافيًا أسرع من الخوادم غير القريبة منك. يمكنك تغيير الخادم الذي تستخدمه من الإعدادات في أي وقت.</string>
-    <string name="load_data_from">تحميل بيانات YouTube من</string>
-    <string name="load_data_from_local">مباشرةً من YouTube</string>
-    <string name="load_data_from_piped">عبر Piped (متوقف عن التطوير مؤقتًا)</string>
     <string name="libretube_sync_server">خادم مزامنة Libre Tube</string>
     <string name="data_synchronization">مزامنة البيانات</string>
     <string name="sync_server_type">مزامنة بيانات المستخدم (الاشتراكات، قوائم التشغيل) عبر</string>

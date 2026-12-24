@@ -12,7 +12,6 @@
     <string name="login">Prijavi se</string>
     <string name="registered">Registrirani ste. Sada se možete pretplatiti na kanale.</string>
     <string name="already_logged_in">Već ste prijavljeni. Možete se odjaviti sa svog računa.</string>
-    <string name="instances">Odaberite…</string>
     <string name="region">Regija</string>
     <string name="importsuccess">Pretplaćen</string>
     <string name="server_error">Čini se da postoji problem s odabranim poslužiteljem. Pokušajte s drugom instancom.</string>
@@ -41,7 +40,6 @@
     <string name="import_from_yt">Uvezi pretplate</string>
     <string name="app_theme">Tema</string>
     <string name="error">Nešto je pošlo u krivu.</string>
-    <string name="notgmail">Ovo je za Piped račun</string>
     <string name="createPlaylist">Stvori play listu</string>
     <string name="createNewPlaylist">Stvori novu play listu</string>
     <string name="playlistCreated">Stvorena je play lista.</string>
@@ -86,7 +84,6 @@
     <string name="deletePlaylist">Izbriši play listu</string>
     <string name="areYouSure">Želiš li izbrisati play listu?</string>
     <string name="about">O</string>
-    <string name="instance">Slučaj</string>
     <string name="playlists">Play liste</string>
     <string name="music_videos">YT Music Videozapisi</string>
     <string name="music_artists">YT Music Izvođači</string>
@@ -130,7 +127,6 @@
     <string name="defaultIcon">Zadano</string>
     <string name="gradientIcon">Glib gradijent</string>
     <string name="instance_summary">Piped, prijava i račun</string>
-    <string name="customInstance_summary">Dodati…</string>
     <string name="empty_instance">Unesite naziv i API URL.</string>
     <string name="invalid_url">Molimo unesite valjanu URL adresu</string>
     <string name="version">Verzija %1$s</string>
@@ -160,7 +156,6 @@
     <string name="reset">Vrati na zadane postavke</string>
     <string name="reset_message">Želite li poništiti sve postavke i odjaviti se?</string>
     <string name="deleteAccount">Izbriši račun</string>
-    <string name="deleteAccount_summary">Izbrišite svoj Piped račun</string>
     <string name="restore">Vratiti</string>
     <string name="watch_history">Povijest gledanja</string>
     <string name="watch_positions">Zapamti položaj</string>
@@ -185,9 +180,7 @@
     <string name="data_saver_mode_summary">Preskoči sličice i druge slike</string>
     <string name="search_history_summary">Zapamti pretraživanja</string>
     <string name="watch_history_summary">Lokalno pratite pogledane videozapise</string>
-    <string name="history_summary">Povijest gledanja i pretraživanja</string>
     <string name="watch_positions_title">Zapamćene pozicije reprodukcije</string>
-    <string name="reset_watch_positions">Ponovno postavljanje</string>
     <string name="system_caption_style">Stil natpisa sustava</string>
     <string name="rich_caption_rendering">Bogato iscrtavanje natpisa</string>
     <string name="rich_caption_rendering_summary">Prikažite web-titlove za bogatije i prilagođeno iskustvo</string>

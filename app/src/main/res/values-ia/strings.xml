@@ -3,7 +3,6 @@
     <string name="library">Bibliotheca</string>
     <string name="yes">Si</string>
     <string name="logout">Clauder le session</string>
-    <string name="instances">Seliger…</string>
     <string name="startpage">Initio</string>
     <string name="subscriptions">Subscriptiones</string>
     <string name="download">Discargar</string>
@@ -44,19 +43,15 @@
     <string name="default_subtitle_language">Lingua del subtitulos</string>
     <string name="network_metered">Connexion de uso mesurate</string>
     <string name="instance_api_url">URL al API del instantia</string>
-    <string name="customInstance_summary">Adder…</string>
     <string name="music_playlists">Listas de reproduction de YT Music</string>
-    <string name="notgmail">Isto es pro un conto Piped</string>
     <string name="createPlaylist">Crear lista de reproduction</string>
     <string name="playOnBackground">Reproducer in secunde plano</string>
     <string name="music_albums">Albumes de YT Music</string>
     <string name="portrait">Vertical</string>
     <string name="website">Sito web</string>
-    <string name="history_summary">Chronologia de recerca e reproduction</string>
     <string name="downloading">Discargante…</string>
     <string name="category_filler">Contentos de replen/Burlas</string>
     <string name="translate">Traduction</string>
-    <string name="deleteAccount_summary">Deler tu conto de Piped</string>
     <string name="color_green">Verde genial</string>
     <string name="playlists">Listas de reproduction</string>
     <string name="all">Toto</string>
@@ -119,12 +114,10 @@
     <string name="most_recent">Plus nove</string>
     <string name="notifications">Notificationes</string>
     <string name="customization">Personalisation</string>
-    <string name="instance">Instantia</string>
     <string name="areYouSure">Deler le lista de reproduction\?</string>
     <string name="network_all">Tote</string>
     <string name="download_paused">Discargamento in pausa</string>
     <string name="location">Localisation</string>
-    <string name="reset_watch_positions">Reinitialisar</string>
     <string name="emptyPlaylistName">Le nomine del lista de reproduction non pote esser vacue</string>
     <string name="color_yellow">Jalne intense</string>
     <string name="captions">Subtitulos</string>
@@ -289,7 +282,6 @@
     <string name="no_fullscreen_resolution">Resolution sin schermo plen</string>
     <string name="home_tab_content">Contento del scheda de Initio</string>
     <string name="uploader_name">Nomine del creator</string>
-    <string name="clear_bookmarks">Rader le marcapaginas</string>
     <string name="off">Disactivate</string>
     <string name="tooltip_unlocked">Disblocar reproductor</string>
     <string name="help">Adjuta</string>
@@ -311,7 +303,6 @@
     <string name="sort_by">Ordinar per</string>
     <string name="queue">Cauda</string>
     <string name="sponsorblock_user_id">ID de usator SponsorBlock</string>
-    <string name="unlimited_search_history">Chronologia de recerca ilimitate</string>
     <string name="captions_size">Dimension del subtitulos</string>
     <string name="dearrow">Activar DeArrow</string>
     <string name="segment_type">Typo de segmento</string>
@@ -416,11 +407,9 @@
     <string name="grid_landscape">Columnas del grillia (horizontal)</string>
     <string name="tooltip_reverse">Inverter</string>
     <string name="fullscreen_gestures">Gestos de entrata/exito in schermo plen</string>
-    <string name="auth_instance_summary">Usar un instantia differente pro appellos authenticate</string>
     <string name="finished">Finite</string>
     <string name="autoplay_countdown">Computo a retro del reproduction automatic</string>
     <string name="username_email">Usar un adresse de e-mail como nomine de usator non es recommendate. Continuar in omne caso?</string>
-    <string name="creation_date_reversed">Data de creation (invertite)</string>
     <string name="alphabetic_reversed">Alphabetic (invertite)</string>
     <string name="downvote">Non me place</string>
     <string name="duration_reversed">Duration (invertite)</string>
@@ -473,9 +462,7 @@
     <string name="external_download_provider">Fornitor de discarganentos externe</string>
     <string name="external_download_provider_summary">Insere le nomine de pacchettos del app que tu vole usar pro discargar le videos. Lassa in blanc pro usar le discargator de LibreTube.</string>
     <string name="screenshot">Captura de schermo</string>
-    <string name="local_stream_extraction_summary">Obtene directemente le information de reproduction de video ab YouTube sin usar Piped.</string>
     <string name="pip">PiP</string>
-    <string name="local_stream_extraction">Extraction de fluxo local</string>
     <string name="local_ryd_summary">Obtener directemente le informationes del \"non me place\" ab https://returnyoutubedislikeapi.com</string>
     <string name="import_watch_history">Importar le chronologia de videos reguardate</string>
 </resources>

@@ -21,7 +21,6 @@
     <string name="loggedout">Elsalutinte.</string>
     <string name="registered">Vi estas reĝistriĝinta. Nun vi povas aboni kanalojn.</string>
     <string name="already_logged_in">Vi jam estas ensalutinta. Vi povas elsaluti de via konto.</string>
-    <string name="instances">Elektu…</string>
     <string name="customInstance">Propra</string>
     <string name="login_register">Ensaluti/registriĝi</string>
     <string name="importsuccess">Abonita</string>
@@ -31,7 +30,6 @@
     <string name="unknown_error">Eraro de reto.</string>
     <string name="error">Io misiris.</string>
     <string name="empty">Vi devas enigi uzantnomon kaj pasvorton.</string>
-    <string name="notgmail">Ĉi tio estas por Piped-konto</string>
     <string name="defres">Video-rezolucio</string>
     <string name="grid">Krad-vertikalojn</string>
     <string name="emptyList">Estas nenio ĉi tie.</string>
@@ -53,7 +51,6 @@
     <string name="subscribers">%1$s abonantoj</string>
     <string name="settings">Agordoj</string>
     <string name="location">Loko</string>
-    <string name="instance">Izolaĵo</string>
     <string name="customization">Alĝustigoj</string>
     <string name="website">Retejo</string>
     <string name="videoCount">%1$d filmetoj</string>
@@ -137,7 +134,6 @@
     <string name="defaultIcon">Normala</string>
     <string name="legacyIcon">Perdita heredaĵo</string>
     <string name="instance_summary">Sinkronigo de datumoj, konto kaj historio</string>
-    <string name="customInstance_summary">Aldoni…</string>
     <string name="instance_name">Nomo de la instanco</string>
     <string name="import_temp_playlist">Ĉu importi provizoran ludliston?</string>
 </resources>

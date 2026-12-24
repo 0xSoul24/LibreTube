@@ -15,7 +15,6 @@
     <string name="loggedout">Одјављени сте.</string>
     <string name="registered">Регистровани сте. Сада можете пратити канале.</string>
     <string name="already_logged_in">Већ сте пријављени. Можете се одјавити са свог налога.</string>
-    <string name="instances">Избор…</string>
     <string name="customInstance">Прилагођено</string>
     <string name="region">Регион</string>
     <string name="login_register">Пријава/регистрација</string>
@@ -41,7 +40,6 @@
     <string name="subscribers">%1$s пратилаца</string>
     <string name="settings">Подешавања</string>
     <string name="location">Локација</string>
-    <string name="instance">Инстанце</string>
     <string name="customization">Прилагођавања</string>
     <string name="website">Веб-сајт</string>
     <string name="videoCount">%1$d видео снимака</string>
@@ -94,7 +92,6 @@
     <string name="flameIcon">Летећи пламен</string>
     <string name="birdIcon">Појачана птица</string>
     <string name="instance_summary">Piped, пријава и налог</string>
-    <string name="customInstance_summary">Додајте…</string>
     <string name="instance_name">Назив инстанце</string>
     <string name="instance_api_url">URL адреса до API-ја инстанце</string>
     <string name="addInstance">Додај инстанцу</string>
@@ -123,7 +120,6 @@
     <string name="watch_history">Историја гледања</string>
     <string name="watch_positions">Запамти позицију</string>
     <string name="auth_instance">Инстанца аутентификације</string>
-    <string name="auth_instance_summary">Користите другу инстанцу за аутентификоване позиве</string>
     <string name="auth_instances">Избор инстанце аутентификације</string>
     <string name="github">GitHub</string>
     <string name="fullscreen_orientation">Оријентација преко целог екрана</string>
@@ -146,7 +142,6 @@
     <string name="search_history_summary">Памћење претраге</string>
     <string name="watch_history_summary">Локално чувајте одгледане видео снимке</string>
     <string name="watch_positions_title">Запамћене позиције репродукције</string>
-    <string name="reset_watch_positions">Ресетуј</string>
     <string name="captions">Титлови</string>
     <string name="none">Ниједан</string>
     <string name="subscriptions">Праћења</string>
@@ -154,7 +149,6 @@
     <string name="unsubscribe">Прекини праћење</string>
     <string name="download">Преузми</string>
     <string name="save">Сачувај</string>
-    <string name="notgmail">Ово је за Piped налог</string>
     <string name="emptyPlaylistName">Назив плејлисте не може бити празан</string>
     <string name="playlistCreated">Плејлиста је направљена.</string>
     <string name="deletePlaylist">Избриши плејлисту</string>
@@ -181,13 +175,11 @@
     <string name="legacyIcon">Изгубљено застарело</string>
     <string name="defaultIcon">Подразумевано</string>
     <string name="torchIcon">Бакља у тренду</string>
-    <string name="deleteAccount_summary">Избришите свој Piped налог</string>
     <string name="downloading">Преузимање…</string>
     <string name="player_autoplay">Аутоплеј</string>
     <string name="reset_message">Ресетовати сва подешавања и одјавити се\?</string>
     <string name="audio_video">Аудио и видео снимци</string>
     <string name="data_saver_mode_summary">Прескакање сличица и других слика</string>
-    <string name="history_summary">Историја гледања и претраге</string>
     <string name="system_caption_style">Системски стил титлова</string>
     <string name="general">Опште</string>
     <string name="general_summary">Језик и регион</string>
@@ -313,7 +305,6 @@
     <string name="unknown">Непознато</string>
     <string name="resume">Настави</string>
     <string name="comments_disabled">Аутор је онемогућио коментаре.</string>
-    <string name="clear_bookmarks">Очисти обележиваче</string>
     <string name="shuffle">Мешање</string>
     <string name="remove_bookmark">Уклони обележивач</string>
     <string name="add_to_bookmarks">Додај у обележиваче</string>
@@ -388,7 +379,6 @@
     <string name="player_channel_description">Приказује обавештење током пуштања</string>
     <string name="tooltip_scroll_to_top">Иди на врх</string>
     <string name="sponsorblock_user_id">SponsorBlock UserID</string>
-    <string name="unlimited_search_history">Неограничена историја претраге</string>
     <string name="dearrow">Омогући DeArrow</string>
     <string name="segment_type">Врста сегмента</string>
     <string name="visibility_public">Јавно</string>
@@ -413,7 +403,6 @@
     <string name="group_name_error_empty">Унесите назив</string>
     <string name="tooltip_edit_groups">Измени групе</string>
     <string name="chapters_videoHighlight">Истакнути део видео снимка</string>
-    <string name="creation_date_reversed">Датум прављења (обрнуто)</string>
     <string name="shorts_notifications">Обавештења за Shorts</string>
     <string name="screen_orientation">Оријентација екрана</string>
     <string name="export_playlists_to">Извоз плејлиста у</string>
@@ -475,8 +464,6 @@
     <string name="external_download_provider_summary">Унесите назив пакета апликације коју желите да користите за преузимање видео записа. Оставите празно да бисте користили уграђени програм за преузимање LibreTube-а.</string>
     <string name="screenshot">Снимак екрана</string>
     <string name="pip">PiP</string>
-    <string name="local_stream_extraction_summary">Директно прикупљање информација о репродукцији видео снимака са YouTube-а без коришћења Piped-а.</string>
-    <string name="local_stream_extraction">Прикупљање локалног стрима</string>
     <string name="local_ryd">Локални издвајач Return YouTube Dislike</string>
     <string name="local_ryd_summary">Директно прикупљање информација о несвиђањима с https://returnyoutubedislikeapi.com</string>
     <string name="import_watch_history">Увоз историје гледања</string>
@@ -489,16 +476,10 @@
     <string name="crashlog">Евиденција отказивања</string>
     <string name="import_format_list_of_urls">Листа URL адреса или ID-јева видео снимака</string>
     <string name="export_playlist">Извоз плејлисте</string>
-    <string name="local_feed_extraction">Прикупљање локалног фида</string>
-    <string name="local_feed_extraction_summary">Директно прикупљање фида из YouTube-а. Ово може бити знатно спорије.</string>
     <string name="never_show_again">Никад више не приказуј ово</string>
     <string name="update_information">Информације о ажурирању</string>
     <string name="show_upcoming_videos">Прикажи предстојеће видео снимке</string>
-    <string name="mode_of_operation">Режим рада</string>
     <string name="updating_feed">Ажурирање фида…</string>
-    <string name="full_local_mode">Потпуни локални режим</string>
-    <string name="full_local_mode_desc">Директно преузимајте све са YouTube-а, без коришћења Piped-а.</string>
-    <string name="authentication">Аутентификација</string>
     <string name="createNewPlaylist">Направи нову плејлисту</string>
     <string name="playback_pitch_semitone_error_input">Вредност мора бити између -%1$.1f (минимално) и %1$.1f (максимално)</string>
     <string name="gaming">Игре</string>

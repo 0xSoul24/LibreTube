@@ -89,8 +89,6 @@
     <string name="data_saver_mode">માહિતી-સંગ્રહકર્તા સ્થિતિ</string>
     <string name="data_saver_mode_summary">થમ્બનેઈલ અને બીજા ચિત્રો છોડો</string>
     <string name="search_history_summary">શોધો યાદ રાખો</string>
-    <string name="history_summary">ઇતિહાસ જુઓ અને શોધો</string>
-    <string name="reset_watch_positions">રીસેટ કરો</string>
     <string name="captions">કેપ્શનો</string>
     <string name="none">કંઇ નહિં</string>
     <string name="caption_settings">કેપ્શનો</string>
@@ -161,7 +159,6 @@
     <string name="loggedIn">લોગ ઇન કર્યું.</string>
     <string name="loggedout">લોગ આઉટ કર્યું.</string>
     <string name="registered">રજીસ્ટર્ડ. હવે તમે ચેનલ્સ સબસ્ક્રાઇબ કરી શકો છો.</string>
-    <string name="instances">પસંદ કરો…</string>
     <string name="customInstance">રિવાજ</string>
     <string name="region">વિસ્તાર</string>
     <string name="login_register">પ્રવેશ કરો/રજીસ્ટર કરો</string>
@@ -172,7 +169,6 @@
     <string name="unknown_error">નેટવર્ક ભૂલ.</string>
     <string name="error">કંઈક ખોટું થયું.</string>
     <string name="empty">તમારે વપરાશકર્તાનામ અને પાસવર્ડ દાખલ કરવો પડશે.</string>
-    <string name="notgmail">આ પાઇપ એકાઉન્ટ માટે છે</string>
     <string name="grid">જાળી સ્તંભો</string>
     <string name="emptyList">અહીં કશું જ નથી.</string>
     <string name="deletePlaylist">પ્લેલીસ્ટ કાઢી નાંખો</string>
@@ -201,7 +197,6 @@
     <string name="username_email">ઇ-મેઇલ સરનામાં સાથે આગળ વધવું કે જેની ભલામણ કરવામાં આવતી નથી?</string>
     <string name="play_latest_videos">તાજેતરની વિડિયોને વગાડો</string>
     <string name="settings">સુયોજનો</string>
-    <string name="instance">નમૂનો</string>
     <string name="website">વેબસાઇટ</string>
     <string name="videoCount">%1$d વિડિયો</string>
     <string name="retry">પુન:પ્રયત્ન કરો</string>
@@ -243,7 +238,6 @@
     <string name="category_filler_summary">ફક્ત ફિલર અથવા રમૂજ માટે ઉમેરવામાં આવેલા સ્પર્શકીય દ્રશ્યો માટે વિડિઓની મુખ્ય સામગ્રીને સમજવાની જરૂર નથી</string>
     <string name="category_preview_summary">તેની શ્રેણીમાં આ અથવા ભાવિ વિડિઓઝમાં આગામી સામગ્રીની વિગતો આપતા સેગમેન્ટ્સ માટે, પરંતુ વધારાની માહિતી પ્રદાન કરતા નથી. જો તેમાં માત્ર અહીં જ દેખાતી ક્લિપ્સ નો સમાવેશ થાય છે, તો આ ખોટી કેટેગરી હોવાની સંભાવના છે</string>
     <string name="update_available">અપડેટ ઉપલબ્ધ છે</string>
-    <string name="customInstance_summary">ઉમેરો…</string>
     <string name="instance_name">નમૂના નામ</string>
     <string name="invalid_url">મહેરબાની કરીને URL દાખલ કરો જે કામ કરે છે</string>
     <string name="version">આવૃત્તિ %1$s</string>
@@ -251,7 +245,6 @@
     <string name="quality">ગુણવત્તા</string>
     <string name="player_summary">મૂળભૂતો અને વર્તણૂક</string>
     <string name="watch_positions">સ્થિતિ યાદ રાખો</string>
-    <string name="auth_instance_summary">સત્તાધિકરણ થયેલ કોલ માટે અલગ દાખલો વાપરો</string>
     <string name="auth_instances">ઑથ નમૂનો પસંદ કરો</string>
     <string name="auto_rotation">આપોઆપ-ફેરવો</string>
     <string name="landscape">લેન્ડસ્કેપ</string>
@@ -261,7 +254,6 @@
     <string name="watch_history_summary">સ્થાનિક રીતે જોયેલી વિડિયો પર નજર રાખો</string>
     <string name="watch_positions_title">યાદ રાખેલ પ્લેબેક સ્થાનો</string>
     <string name="clonePlaylist">ક્લોન પ્લેલીસ્ટ</string>
-    <string name="deleteAccount_summary">તમારું પાઇપ થયેલ ખાતું કાઢી નાંખો</string>
     <string name="autoRotatePlayer_summary">જ્યારે ઉપકરણ ચાલુ થાય ત્યારે સંપૂર્ણસ્ક્રીન પ્લેબેક</string>
     <string name="default_subtitle_language">ઉપશીર્ષક ભાષા</string>
     <string name="irreversible">શું તમને ખાતરી છે\? આને પૂર્વવત્ કરી શકાતું નથી!</string>
@@ -296,6 +288,5 @@
     <string name="time_code">સમય કોડ (સેકંડો)</string>
     <string name="bookmarks">બુકમાર્કો</string>
     <string name="bookmark">બુકમાર્ક</string>
-    <string name="clear_bookmarks">બુકમાર્કો સાફ કરો</string>
     <string name="pip">PiP</string>
 </resources>

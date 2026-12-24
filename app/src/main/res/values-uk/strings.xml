@@ -29,7 +29,6 @@
     <string name="loggedout">Виконано вихід.</string>
     <string name="registered">Зареєстровано. Тепер ви можете підписатися на канали.</string>
     <string name="already_logged_in">Ви вже авторизовані. Ви можете вийти зі свого облікового запису.</string>
-    <string name="instances">Виберіть…</string>
     <string name="customInstance">Особисте</string>
     <string name="region">Регіон</string>
     <string name="login_register">Увійти/зареєструватися</string>
@@ -39,7 +38,6 @@
     <string name="app_theme">Тема</string>
     <string name="unknown_error">Помилка мережі.</string>
     <string name="error">Щось пішло не так.</string>
-    <string name="notgmail">Це для облікового запису Piped</string>
     <string name="defres">Дозвіл відео</string>
     <string name="grid">Колонки сітки (портретна орієнтація)</string>
     <string name="deletePlaylist">Видалити список відтворення</string>
@@ -61,7 +59,6 @@
     <string name="subscribers">%1$s підписників</string>
     <string name="settings">Налаштування</string>
     <string name="location">Розташування</string>
-    <string name="instance">Сервер</string>
     <string name="customization">Коригування</string>
     <string name="website">Вебсайт</string>
     <string name="videoCount">%1$d відео</string>
@@ -144,13 +141,11 @@
     <string name="reset">Відновити налаштування за замовчуванням</string>
     <string name="reset_message">Скинути всі налаштування та вийти з облікового запису?</string>
     <string name="deleteAccount">Видалити обліковий запис</string>
-    <string name="deleteAccount_summary">Видалити ваш обліковий запис Piped</string>
     <string name="restore">Відновити</string>
     <string name="require_restart_message">Перезапустіть застосунок, щоб застосувати нові зміни.</string>
     <string name="player_summary">Значення за замовчуванням та поведінка</string>
     <string name="pauseOnScreenOff">Автопауза</string>
     <string name="pauseOnScreenOff_summary">Призупиняти відтворення, коли екран вимкнено</string>
-    <string name="customInstance_summary">Додати…</string>
     <string name="addInstance">Додати сервер</string>
     <string name="watch_history">Історія переглядів</string>
     <string name="watch_positions">Пам\'ятати позицію</string>
@@ -163,7 +158,6 @@
     <string name="portrait">Портрет</string>
     <string name="instance_name">Назва сервера</string>
     <string name="auth_instance">Сервер автентифікації</string>
-    <string name="auth_instance_summary">Використовувати інший сервер для автентифікації</string>
     <string name="aspect_ratio">Співвідношення сторін відео</string>
     <string name="auto_rotation">Авто-обертання</string>
     <string name="chapters">Епізоди</string>
@@ -238,9 +232,7 @@
     <string name="copied_to_clipboard">Скопійовано в буфер обміну</string>
     <string name="open_copied">Відкрити</string>
     <string name="watch_history_summary">Слідкуйте за переглянутими відео</string>
-    <string name="history_summary">Історія переглядів та пошуку</string>
     <string name="watch_positions_title">Запам\'ятовування позицій відтворення</string>
-    <string name="reset_watch_positions">Скинути</string>
     <string name="system_caption_style">Системний стиль субтитрів</string>
     <string name="captions">Субтитри</string>
     <string name="none">Відсутня</string>
@@ -271,7 +263,6 @@
     <string name="trends">Тренди</string>
     <string name="bookmarks">Закладки</string>
     <string name="bookmark">Закладка</string>
-    <string name="clear_bookmarks">Очистити закладки</string>
     <string name="local_playlists">Локальні добірки</string>
     <string name="brightness">Яскравість</string>
     <string name="auto">Авто</string>
@@ -347,14 +338,12 @@
         <item quantity="many">%d нових трансляцій</item>
         <item quantity="other">%d нових трансляцій</item>
     </plurals>
-    <string name="unlimited_search_history">Необмежена історія запитів</string>
     <string name="duration">Тривалість</string>
     <string name="duration_reversed">Тривалість (у зворотному порядку)</string>
     <string name="shorts_notifications">Сповіщення для shorts</string>
     <string name="alphabetic">Абетковий</string>
     <string name="alphabetic_reversed">Абетковий (зворотний)</string>
     <string name="creation_date">Дата створення</string>
-    <string name="creation_date_reversed">Дата створення (зворотна)</string>
     <string name="export_subscriptions_to">Експорт підписок із</string>
     <string name="import_subscriptions_from">Імпорт підписок із</string>
     <string name="import_playlists_from">Імпорт списків відтворення з</string>
@@ -477,8 +466,6 @@
     <string name="external_download_provider_summary">Введіть назву пакету застосунку, який потрібно використовувати для завантаження відео. Залиште порожнім, щоб використовувати вбудований завантажувач LibreTube.</string>
     <string name="screenshot">Знімок екрана</string>
     <string name="pip">PiP</string>
-    <string name="local_stream_extraction">Видобування локального потоку</string>
-    <string name="local_stream_extraction_summary">Безпосередньо отримувати інформацію про відтворення відео з YouTube без використання Piped.</string>
     <string name="local_ryd">Локальний видобувач «Повернення дизлайків на Youtube»</string>
     <string name="local_ryd_summary">Безпосередньо отримайте інформацію про дизлайки на сайті https://returnyoutubedislikeapi.com</string>
     <string name="import_watch_history">Імпорт історії перегляду</string>
@@ -491,16 +478,10 @@
     <string name="delete_only_watched_videos">Видаляти лише вже переглянуті відео</string>
     <string name="import_format_list_of_urls">Список URL-адрес або відеоідентифікаторів</string>
     <string name="export_playlist">Експорт списку відтворення</string>
-    <string name="local_feed_extraction">Видобування локального джерела</string>
-    <string name="local_feed_extraction_summary">Безпосередньо отримати стрічку з YouTube. Це може бути значно повільніше.</string>
     <string name="never_show_again">Ніколи більше не показувати</string>
     <string name="update_information">Оновити інформацію</string>
     <string name="show_upcoming_videos">Показати наступні відео</string>
     <string name="updating_feed">Оновлення стрічки …</string>
-    <string name="full_local_mode_desc">Безпосередньо завантажувати все з YouTube, не використовуючи Piped.</string>
-    <string name="mode_of_operation">Режим роботи</string>
-    <string name="full_local_mode">Повний локальний режим</string>
-    <string name="authentication">Автентифікація</string>
     <string name="playback_pitch_semitone_error_input">Значення повинно бути в діапазоні від -%1$.1f (мінімум) до %1$.1f (максимум)</string>
     <string name="gaming">Ігри</string>
     <string name="podcasts">Подкасти</string>
@@ -548,11 +529,6 @@
     <string name="comment_pinned">Закріплено</string>
     <string name="courses">Курси</string>
     <string name="welcome">Ласкаво просимо до LibreTube! Щоб розпочати, виберіть режим синхронізації нижче, щоб вирішити, чи синхронізувати дані користувача на різних пристроях.</string>
-    <string name="choose_instance">Будь ласка, спочатку виберіть екземпляр!</string>
-    <string name="choose_instance_long">Будь ласка, виберіть екземпляр Piped для використання з наведених нижче. Екземпляр Piped виступатиме посередником між вами та YouTube. Ці екземпляри розташовані в різних фізичних місцях – позначених прапором(ами) їхніх країн. Екземпляри, фізично розташовані ближче до вас, ймовірно, працюють швидше, ніж ті, що не розташовані ближче. Ви можете будь-коли змінити екземпляр, який використовуєте, в налаштуваннях.</string>
-    <string name="load_data_from">Завантажити дані YouTube з</string>
-    <string name="load_data_from_local">Безпосередньо з YouTube</string>
-    <string name="load_data_from_piped">через Piped (застаріло)</string>
     <string name="libretube_sync_server">Сервер (sync) LibreTube</string>
     <string name="data_synchronization">Синхронізація даних</string>
     <string name="sync_server_type">Синхронізувати дані користувача (підписки, списки відтворення) через</string>

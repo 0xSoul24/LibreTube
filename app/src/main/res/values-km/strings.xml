@@ -9,7 +9,6 @@
     <string name="sponsorblock_notifications">ការជូនដំណឹង</string>
     <string name="password">ពាក្យសម្ងាត់</string>
     <string name="music_playlists">កម្រងចាក់ យូធូបតន្ត្រី</string>
-    <string name="notgmail">នេះគឺជាគណនី Piped</string>
     <string name="createPlaylist">បង្កើតកម្រងវីដេអូ</string>
     <string name="playOnBackground">ចាក់នៅផ្ទៃខាងក្រោយ</string>
     <string name="music_albums">អាល់ប៊ុម យូធូបតន្ត្រី</string>
@@ -50,7 +49,6 @@
     <string name="retry">ព្យាយាមម្តងទៀត</string>
     <string name="playback_speed">ល្បឿនចាក់</string>
     <string name="customization">ការកែតម្រូវ</string>
-    <string name="instance">ឧបមា</string>
     <string name="areYouSure">លុបកម្រងវីដេអូឬ\?</string>
     <string name="download">ទាញយក</string>
     <string name="location">ទីតាំង</string>
@@ -67,7 +65,6 @@
     <string name="emptyList">គ្មានអ្វីនៅទីនេះឡើយ។</string>
     <string name="music_songs">ចម្រៀង យូធូបតន្ត្រី</string>
     <string name="cancel">បោះបង់</string>
-    <string name="instances">ជ្រើស…</string>
     <string name="category_sponsor">ឧបត្ថម្ភក</string>
     <string name="importsuccess">បានជាវ</string>
     <string name="lightTheme">ពន្លឺ</string>
@@ -126,14 +123,11 @@
     <string name="default_subtitle_language">ភាសាអក្សររត់</string>
     <string name="network_metered">ម៉ែត្រ</string>
     <string name="instance_api_url">URL ទៅ API ឧបមា</string>
-    <string name="customInstance_summary">បន្ថែម…</string>
     <string name="portrait">បញ្ឈរ</string>
-    <string name="history_summary">ប្រវត្តិមើល និងស្វែងរក</string>
     <string name="auto_rotation">ស្វ័យបង្វិល</string>
     <string name="downloading">កំពុងទាញយក…</string>
     <string name="category_preview_summary">សម្រាប់ចម្រៀកដែលអនាគតមាតិកាលម្អិតដោយគ្មានព័ត៌មានលម្អិតបន្ថែម។ បើសិនវារួមបញ្ចូលឃ្លីបដែលបង្ហាញតែរូបរាងនៅទីនេះ នេះទំនងជាខុសចំណាត់ថ្នាក់</string>
     <string name="translate">ការបកប្រែ</string>
-    <string name="deleteAccount_summary">លុបគណនី Piped របស់អ្នក</string>
     <string name="unknown">មិនស្គាល់ប្រភព</string>
     <string name="required_network">ទាមទារតភ្ជាប់សិន</string>
     <string name="autoRotatePlayer">ស្វ័យអេក្រង់ពេញ</string>
@@ -172,7 +166,6 @@
     <string name="export_subscriptions">នាំចេញការជាវ</string>
     <string name="network_all">ទាំងអស់</string>
     <string name="download_paused">ការទាញយកបានផ្អាក</string>
-    <string name="reset_watch_positions">កំណត់ជាថ្មី</string>
     <string name="add_to_queue">បន្ថែមទៅជួរ</string>
     <string name="captions">អក្សររត់</string>
     <string name="caption_settings">អក្សររត់</string>
@@ -199,7 +192,6 @@
     <string name="irreversible">តើអ្នកប្រាកដឬអត់\? នេះមិនអាចត្រឡប់វិញបានទេ!</string>
     <string name="general">ជាទូទៅ</string>
     <string name="player_summary">បុរេជម្រើស និងឥរិយាបថ</string>
-    <string name="auth_instance_summary">ប្រើតាមឧបមាផ្សេងសម្រាប់ហៅយថាភូតកម្ម។</string>
     <string name="require_restart">តម្រូវឱ្យរីស្តាតកម្មវិធី</string>
     <string name="gradientIcon">ជម្រាល</string>
     <string name="most_views">ពេញនិយមមើល</string>

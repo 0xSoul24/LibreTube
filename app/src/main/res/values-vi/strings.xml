@@ -20,7 +20,6 @@
     <string name="region">Khu vực</string>
     <string name="login_register">Đăng nhập/đăng ký</string>
     <string name="importsuccess">Đã đăng ký</string>
-    <string name="instances">Chọn…</string>
     <string name="customInstance">Tùy chọn</string>
     <string name="import_from_yt">Phục hồi danh sách đăng ký</string>
     <string name="import_from_yt_summary">Từ YouTube hay NewPipe</string>
@@ -42,7 +41,6 @@
     <string name="subscribers">%1$s người đăng ký</string>
     <string name="changeLanguage">Ngôn ngữ</string>
     <string name="systemLanguage">Ngôn ngữ hệ thống</string>
-    <string name="instance">Máy chủ</string>
     <string name="videoCount">%1$d đoạn phim</string>
     <string name="website">Trang web</string>
     <string name="noInternet">Kết nối với mạng trước.</string>
@@ -82,7 +80,6 @@
     <string name="appearance_summary">Tinh chỉnh ứng dụng theo ý thích của bạn</string>
     <string name="live">Trực tiếp</string>
     <string name="defaultIcon">Mặc định</string>
-    <string name="notgmail">Dành cho tài khoản Piped</string>
     <string name="playlistCreated">Danh sách phát đã được tạo.</string>
     <string name="playlistName">Tên danh sách phát</string>
     <string name="systemDefault">Hệ thống</string>
@@ -133,7 +130,6 @@
     <string name="related_streams_summary">Hiển thị các đoạn phim tương tự cùng với nội dung bạn xem</string>
     <string name="torchIcon">Ngọn đuốc thời thượng</string>
     <string name="shapedIcon">Hình dạng ngớ ngẩn</string>
-    <string name="customInstance_summary">Thêm…</string>
     <string name="birdIcon">Chim cách điệu</string>
     <string name="instance_name">Tên máy chủ</string>
     <string name="related_streams">Các nội dung liên quan</string>
@@ -154,7 +150,6 @@
     <string name="pauseOnScreenOff_summary">Tạm ngừng phát lại khi màn hình tắt</string>
     <string name="clonePlaylist">Nhân bản danh sách phát</string>
     <string name="deleteAccount">Xóa tài khoản</string>
-    <string name="deleteAccount_summary">Xóa tài khoản Piped của bạn</string>
     <string name="restore">Khôi phục</string>
     <string name="turnInternetOn">Vui lòng bật Wi-Fi hoặc dữ liệu di động để kết nối với mạng.</string>
     <string name="open">Mở…</string>
@@ -191,7 +186,6 @@
     <string name="data_saver_mode_summary">Bỏ qua hình thu nhỏ và các hình ảnh khác</string>
     <string name="search_history_summary">Nhớ hoạt động tìm kiếm</string>
     <string name="watch_history_summary">Theo dõi các đoạn phim đã xem</string>
-    <string name="history_summary">Lịch sử xem và tìm kiếm</string>
     <string name="watch_positions_title">Nhớ vị trí phát lại</string>
     <string name="open_copied">Mở</string>
     <string name="audio_video">Âm thanh và đoạn phim</string>
@@ -199,7 +193,6 @@
     <string name="always">Luôn luôn</string>
     <string name="never">Không</string>
     <string name="autoRotatePlayer">Tự động toàn màn hình</string>
-    <string name="reset_watch_positions">Đặt lại</string>
     <string name="system_caption_style">Kiểu phụ đề hệ thống</string>
     <string name="captions">Phụ đề</string>
     <string name="none">Không</string>
@@ -231,7 +224,6 @@
     <string name="resize_mode_fill">Đầy</string>
     <string name="resize_mode_zoom">Phóng to</string>
     <string name="repeat_mode_none">Không</string>
-    <string name="auth_instance_summary">Dùng một máy chủ khác để xác minh người dùng</string>
     <string name="network_wifi">Chỉ trên Wi-Fi</string>
     <string name="copied">Đã sao chép</string>
     <string name="export_subscriptions">Xuất danh sách đăng ký</string>
@@ -270,7 +262,6 @@
     <string name="featured">Nội dung mới nhất</string>
     <string name="trending">Xu hướng hiện tại</string>
     <string name="bookmarks">Dấu trang</string>
-    <string name="clear_bookmarks">Dọn dẹp dấu trang</string>
     <string name="local_playlists">Danh sách phát cục bộ</string>
     <string name="brightness">Độ sáng</string>
     <string name="volume">Âm lượng</string>
@@ -328,7 +319,6 @@
     <string name="mark_as_unwatched">Đánh dấu là chưa xem</string>
     <string name="duration">Thời lượng</string>
     <string name="duration_reversed">Thời lượng (đảo ngược)</string>
-    <string name="unlimited_search_history">Lịch sử tìm kiếm không giới hạn</string>
     <string name="import_subscriptions_from">Nhập danh sách đăng ký từ</string>
     <string name="export_subscriptions_to">Xuất danh sách đăng ký sang</string>
     <string name="rewind">Tua lại</string>
@@ -354,7 +344,6 @@
     <string name="creation_date">Ngày tạo</string>
     <string name="alphabetic">Theo chữ cái</string>
     <string name="alphabetic_reversed">Theo chữ cái (ngược lên)</string>
-    <string name="creation_date_reversed">Ngày tạo (đảo ngược)</string>
     <plurals name="channel_new_streams">
         <item quantity="other">%d đoạn phim mới</item>
     </plurals>
@@ -498,7 +487,6 @@
     <string name="screenshot_saved">Đã lưu ảnh chụp màn hình</string>
     <string name="never_show_again">Không hiện lại</string>
     <string name="update_information">Cập nhật thông tin</string>
-    <string name="mode_of_operation">Chế độ vận hành</string>
     <string name="delete_playlist_include_vidoes">Đồng thời xóa tất cả đoạn phim từ danh sách phát?</string>
     <string name="import_format_list_of_urls">Danh sách các đường dẫn hoặc mã ID của đoạn phim</string>
     <plurals name="minutes_left">
@@ -509,18 +497,11 @@
     </plurals>
     <string name="external_download_provider">Dịch vụ tải đoạn phim bên ngoài</string>
     <string name="external_download_provider_summary">Điền id ứng dụng mà bạn muốn dùng để tải đoạn phim. Bỏ trống để dùng dịch vụ tải đoạn phim có sẵn của LibreTube.</string>
-    <string name="local_stream_extraction">Trính xuất đoạn phim từ nguồn</string>
-    <string name="local_stream_extraction_summary">Trực tiếp trích xuất thông tin phát lại của đoạn phim từ YouTube mà không dùng đến Piped.</string>
     <string name="local_ryd">Trích xuất từ Return Youtube Dislike</string>
     <string name="local_ryd_summary">Hiện số lượt không thích trên một đoạn phim từ https://returnyoutubedislikeapi.com</string>
     <string name="dialog_play_offline_title">Một phiên bản đã tải trước của đoạn phim này đang có sẵn.</string>
-    <string name="local_feed_extraction">Trích xuất nội dung theo dõi từ nguồn</string>
-    <string name="local_feed_extraction_summary">Trực tiếp trích xuất nội dung đã theo dõi từ YouTube. Việc này có thể diễn ra chậm hơn rất nhiều.</string>
     <string name="show_upcoming_videos">Hiện đoạn phim sắp công chiếu</string>
     <string name="updating_feed">Đang cập nhật …</string>
-    <string name="full_local_mode">Chế độ thuần cục bộ</string>
-    <string name="full_local_mode_desc">Trực tiếp trích xuất tất cả mọi thứ từ YouTube, mà không dùng đến Piped.</string>
-    <string name="authentication">Xác minh</string>
     <string name="gaming">Trò chơi</string>
     <string name="trailers">Đoạn quảng cáo</string>
     <string name="music">Âm nhạc</string>
@@ -538,11 +519,6 @@
     <string name="comment_pinned">Đã ghim</string>
     <string name="courses">Các khoá học</string>
     <string name="welcome">Chào mừng đến với LibreTube! Để bắt đầu, vui lòng chọn một chế độ đồng bộ bên dưới để quyết định xem sẽ đồng bộ dữ liệu sử dụng của bạn trên khắp các thiết bị khác nhau như thế nào.</string>
-    <string name="choose_instance">Vui lòng chọn một máy chủ trước!</string>
-    <string name="choose_instance_long">Vui lòng chọn một máy chủ Piped bên dưới để sử dụng. Máy chủ Piped sẽ đóng vai trò như bên trung gian giữa bạn và YouTube. Những máy chủ này có vị trí vật lý ở nhiều nơi khác nhau - được biểu thị bởi cờ quốc gia của chúng. Máy chủ có vị trí gần với bạn sẽ có khả năng truyền tải nhanh hơn. Bạn cũng có thể thay đổi cài đặt này bất cứ khi nào bạn muốn.</string>
-    <string name="load_data_from">Tải dữ liệu YouTube từ</string>
-    <string name="load_data_from_local">Trực tiếp từ YouTube</string>
-    <string name="load_data_from_piped">Qua Piped (đã lỗi thời)</string>
     <string name="libretube_sync_server">Máy chủ đồng bộ của LibreTube</string>
     <string name="data_synchronization">Đồng bộ dữ liệu</string>
     <string name="sync_server_type">Đồng bộ dữ liệu sử dụng (các danh sách đăng ký, danh sách phát) qua</string>
